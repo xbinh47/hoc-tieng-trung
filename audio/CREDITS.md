@@ -2,718 +2,149 @@
 
 Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 vocabulary list (943 unique clips, MP3 `22050 Hz`, mono, `40 kbps`):
 
-- **Wikimedia Commons — Shtooka Project** (699 clips): Wei Gao & Vion Nicolas (`CC BY 2.0 FR`), Yue Tan (`CC BY-SA 3.0 US`), plus `File:Zh-zhī.ogg` by Xudong Yang (`CC BY 2.0`).
-- **Wikimedia Commons — Lingua Libre & Chinese pronunciation** (48 clips): Luilui6666 (`CC BY-SA 4.0`), CanonNi (`CC0`), and Wikimedia Commons (`CC BY-SA`).
-- **Qwen3-TTS 1.7B CustomVoice (`Serena`)** (196 clips): generated locally via `mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit` (`Apache 2.0`).
+- **Wikimedia Commons — Shtooka Project** (132 clips): Wei Gao & Vion Nicolas (`CC BY 2.0 FR`), Yue Tan (`CC BY-SA 3.0 US`), plus `File:Zh-zhī.ogg` by Xudong Yang (`CC BY 2.0`).
+- **Wikimedia Commons — Lingua Libre & Chinese pronunciation** (43 clips): Luilui6666 (`CC BY-SA 4.0`), CanonNi (`CC0`), and Wikimedia Commons (`CC BY-SA`).
+- **Qwen3-TTS 1.7B CustomVoice (`Serena`)** (768 clips): generated locally via `mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit` (`Apache 2.0`).
 
 44 multi-reading and neutral-tone syllables (including `过 guo` and `子 zi`) are embedded inline as base64 in `index.html` / `hsk3-on-tap.html` for standalone offline use; the remaining 899 clips are stored in `audio/*.mp3`.
 
-## Wikimedia Commons — Shtooka Project (699)
+## Wikimedia Commons — Shtooka Project (132)
 
 - inline `REC["a"]` (啊 a): [File:Zh-a.ogg](https://commons.wikimedia.org/wiki/File:Zh-a.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/a1nji4ng.mp3` (安静 ānjìng): [File:Zh-ānjìng.ogg](https://commons.wikimedia.org/wiki/File:Zh-%C4%81nj%C3%ACng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/a1nqua2n.mp3` (安全 ānquán): [File:Zh-anquán.ogg](https://commons.wikimedia.org/wiki/File:Zh-anqu%C3%A1n.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/a1yi2.mp3` (阿姨 āyí): [File:Zh-ayí.ogg](https://commons.wikimedia.org/wiki/File:Zh-ay%C3%AD.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/a3i.mp3` (矮 ǎi): [File:Zh-ǎi.ogg](https://commons.wikimedia.org/wiki/File:Zh-%C7%8Ei.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/a4i.mp3` (爱 ài): [File:Zh-ài.ogg](https://commons.wikimedia.org/wiki/File:Zh-%C3%A0i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/a4iha4o.mp3` (爱好 àihào): [File:Zh-àihào.ogg](https://commons.wikimedia.org/wiki/File:Zh-%C3%A0ih%C3%A0o.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/a4iren.mp3` (爱人 àiren): [File:Zh-àiren.ogg](https://commons.wikimedia.org/wiki/File:Zh-%C3%A0iren.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - inline `REC["ba"]` (吧 ba): [File:Zh-ba.ogg](https://commons.wikimedia.org/wiki/File:Zh-ba.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/ba1.mp3` (八 bā): [File:Zh-bā.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C4%81.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ba1n.mp3` (班 bān, 搬 bān): [File:Zh-bān.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C4%81n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ba1ngma2ng.mp3` (帮忙 bāngmáng): [File:Zh-bāngmáng.oga](https://commons.wikimedia.org/wiki/File:Zh-b%C4%81ngm%C3%A1ng.oga), Yue Tan, CC BY-SA 3.0 us
-- `audio/ba1ngzhu4.mp3` (帮助 bāngzhù): [File:Zh-bāngzhù.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C4%81ngzh%C3%B9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ba1o.mp3` (包 bāo): [File:Zh-bāo.oga](https://commons.wikimedia.org/wiki/File:Zh-b%C4%81o.oga), Yue Tan, CC BY-SA 3.0 us
 - `audio/ba1ozi.mp3` (包子 bāozi): [File:Zh-bāozi.oga](https://commons.wikimedia.org/wiki/File:Zh-b%C4%81ozi.oga), Yue Tan, CC BY-SA 3.0 us
-- `audio/ba3.mp3` (把 bǎ): [File:Zh-bǎ.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C7%8E.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ba3i.mp3` (百 bǎi): [File:Zh-bǎi.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C7%8Ei.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ba3o.mp3` (饱 bǎo): [File:Zh-bǎo.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C7%8Eo.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ba4ba.mp3` (爸爸 bàba): [File:Zh-bàba.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C3%A0ba.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ba4nfa3.mp3` (办法 bànfǎ): [File:Zh-bànfǎ.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C3%A0nf%C7%8E.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ba4ntia1n.mp3` (半天 bàntiān): [File:Zh-bàntiān.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C3%A0nti%C4%81n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ba4ozhi3.mp3` (报纸 bàozhǐ): [File:Zh-bàozhi.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C3%A0ozhi.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/be1izi.mp3` (杯子 bēizi): [File:Zh-bēizi.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C4%93izi.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/be3i.mp3` (北 běi): [File:Zh-běi.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C4%9Bi.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/be3ifa1ng.mp3` (北方 běifāng): [File:Zh-beifang.ogg](https://commons.wikimedia.org/wiki/File:Zh-beifang.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/be3n.mp3` (本 běn): [File:Zh-běn.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C4%9Bn.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/be3nzi.mp3` (本子 běnzi): [File:Zh-běnzi.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C4%9Bnzi.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/be4i.mp3` (被 bèi): [File:Zh-bèi.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C3%A8i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/bi1ngua3n.mp3` (宾馆 bīnguǎn): [File:Zh-binguan.ogg](https://commons.wikimedia.org/wiki/File:Zh-binguan.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/bi3.mp3` (比 bǐ, 笔 bǐ): [File:Zh-bǐ.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C7%90.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/bi3jia4o.mp3` (比较 bǐjiào): [File:Zh-bǐjiào.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C7%90ji%C3%A0o.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/bi3ru2.mp3` (比如 bǐrú): [File:Zh-birú.ogg](https://commons.wikimedia.org/wiki/File:Zh-bir%C3%BA.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/bi3sa4i.mp3` (比赛 bǐsài): [File:Zh-bǐsài.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C7%90s%C3%A0i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/bi4ng.mp3` (病 bìng): [File:Zh-bìng.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C3%ACng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/bi4xu1.mp3` (必须 bìxū): [File:Zh-bìxū.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C3%ACx%C5%AB.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/bia1n.mp3` (边 biān): [File:Zh-biān.ogg](https://commons.wikimedia.org/wiki/File:Zh-bi%C4%81n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/bia3oya3n.mp3` (表演 biǎoyǎn): [File:Zh-biǎoyǎn.ogg](https://commons.wikimedia.org/wiki/File:Zh-bi%C7%8Eoy%C7%8En.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/bia4nche2ng.mp3` (变成 biànchéng): [File:Zh-biànchéng.ogg](https://commons.wikimedia.org/wiki/File:Zh-bi%C3%A0nch%C3%A9ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/bia4nhua4.mp3` (变化 biànhuà): [File:Zh-biànhuà.ogg](https://commons.wikimedia.org/wiki/File:Zh-bi%C3%A0nhu%C3%A0.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- inline `REC["bie2"]` (别 bié): [File:Zh-bié.ogg](https://commons.wikimedia.org/wiki/File:Zh-bi%C3%A9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/bie2de.mp3` (别的 biéde): [File:Zh-biéde.ogg](https://commons.wikimedia.org/wiki/File:Zh-bi%C3%A9de.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/bie2re2n.mp3` (别人 biérén): [File:Zh-biérén.oga](https://commons.wikimedia.org/wiki/File:Zh-bi%C3%A9r%C3%A9n.oga), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/bu2cuo4.mp3` (不错 búcuò): [File:Zh-búcuò.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C3%BAcu%C3%B2.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/bu2da4n.mp3` (不但 búdàn): [File:Zh-búdàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C3%BAd%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/bu2ya4o.mp3` (不要 búyào): [File:Zh-búyào.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C3%BAy%C3%A0o.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/bu2yo4ng.mp3` (不用 búyòng): [File:Zh-búyòng.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C3%BAy%C3%B2ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/bu4.mp3` (不 bù): [File:Zh-bù.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C3%B9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/bu4ha3oyi4si.mp3` (不好意思 bù hǎoyìsi): [File:Zh-bùhaoyìsi.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C3%B9haoy%C3%ACsi.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/bu4jiu3.mp3` (不久 bùjiǔ): [File:Zh-bùjiǔ.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C3%B9ji%C7%94.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/bu4to2ng.mp3` (不同 bù tóng): [File:Zh-bùtóng.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C3%B9t%C3%B3ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ca1njia1.mp3` (参加 cānjiā): [File:Zh-cānjiā.ogg](https://commons.wikimedia.org/wiki/File:Zh-c%C4%81nji%C4%81.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ca2i.mp3` (才 cái): [File:Zh-cái.ogg](https://commons.wikimedia.org/wiki/File:Zh-c%C3%A1i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ca3o.mp3` (草 cǎo): [File:Zh-cǎo.ogg](https://commons.wikimedia.org/wiki/File:Zh-c%C7%8Eo.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ca4i.mp3` (菜 cài): [File:Zh-cài.ogg](https://commons.wikimedia.org/wiki/File:Zh-c%C3%A0i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ca4ida1n.mp3` (菜单 càidān): [File:Zh-càidan.ogg](https://commons.wikimedia.org/wiki/File:Zh-c%C3%A0idan.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/ce2ng.mp3` (层 céng): [File:Zh-céng.ogg](https://commons.wikimedia.org/wiki/File:Zh-c%C3%A9ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/cha2.mp3` (茶 chá, 查 chá): [File:Zh-chá.ogg](https://commons.wikimedia.org/wiki/File:Zh-ch%C3%A1.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- inline `REC["cha2ng"]` (长 cháng, 尝 cháng, 常 cháng): [File:Zh-cháng.ogg](https://commons.wikimedia.org/wiki/File:Zh-ch%C3%A1ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/cha2ngcha2ng.mp3` (常常 chángcháng): [File:Zh-chángcháng.ogg](https://commons.wikimedia.org/wiki/File:Zh-ch%C3%A1ngch%C3%A1ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- inline `REC["cha4"]` (差 chà): [File:Zh-chà.ogg](https://commons.wikimedia.org/wiki/File:Zh-ch%C3%A0.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/cha4ng.mp3` (唱 chàng): [File:Zh-chàng.ogg](https://commons.wikimedia.org/wiki/File:Zh-ch%C3%A0ng.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/che1.mp3` (车 chē): [File:Zh-chē.ogg](https://commons.wikimedia.org/wiki/File:Zh-ch%C4%93.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/che1zha4n.mp3` (车站 chēzhàn): [File:Zh-chēzhàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-ch%C4%93zh%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/che2ngji4.mp3` (成绩 chéngjì): [File:Zh-chéngjì.oga](https://commons.wikimedia.org/wiki/File:Zh-ch%C3%A9ngj%C3%AC.oga), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/che2ngshi4.mp3` (城市 chéngshì): [File:Zh-chéngshì.ogg](https://commons.wikimedia.org/wiki/File:Zh-ch%C3%A9ngsh%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/che4nsha1n.mp3` (衬衫 chènshān): [File:Zh-chènshan.ogg](https://commons.wikimedia.org/wiki/File:Zh-ch%C3%A8nshan.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/chi1.mp3` (吃 chī): [File:Zh-chī.ogg](https://commons.wikimedia.org/wiki/File:Zh-ch%C4%AB.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/chi2da4o.mp3` (迟到 chídào): [File:Zh-chídào.ogg](https://commons.wikimedia.org/wiki/File:Zh-ch%C3%ADd%C3%A0o.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/chu1.mp3` (出 chū): [File:Zh-chū.ogg](https://commons.wikimedia.org/wiki/File:Zh-ch%C5%AB.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/chu1fa1.mp3` (出发 chūfā): [File:Zh-chūfā.ogg](https://commons.wikimedia.org/wiki/File:Zh-ch%C5%ABf%C4%81.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/chu1la2i.mp3` (出来 chūlái): [File:Zh-chūlái.ogg](https://commons.wikimedia.org/wiki/File:Zh-ch%C5%ABl%C3%A1i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/chu1ntia1n.mp3` (春天 chūntiān): [File:Zh-chūntiān.ogg](https://commons.wikimedia.org/wiki/File:Zh-ch%C5%ABnti%C4%81n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/chu1qu4.mp3` (出去 chūqù): [File:Zh-chūqù.ogg](https://commons.wikimedia.org/wiki/File:Zh-ch%C5%ABq%C3%B9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/chu1she1ng.mp3` (出生 chūshēng): [File:Zh-chusheng.ogg](https://commons.wikimedia.org/wiki/File:Zh-chusheng.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/chua1n.mp3` (穿 chuān): [File:Zh-chuān.ogg](https://commons.wikimedia.org/wiki/File:Zh-chu%C4%81n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/chua2n.mp3` (船 chuán): [File:Zh-chuán.ogg](https://commons.wikimedia.org/wiki/File:Zh-chu%C3%A1n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/chua2ng.mp3` (床 chuáng): [File:Zh-chuáng.ogg](https://commons.wikimedia.org/wiki/File:Zh-chu%C3%A1ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ci2.mp3` (词 cí): [File:Zh-cí.ogg](https://commons.wikimedia.org/wiki/File:Zh-c%C3%AD.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ci2dia3n.mp3` (词典 cídiǎn): [File:Zh-cídiǎn.ogg](https://commons.wikimedia.org/wiki/File:Zh-c%C3%ADdi%C7%8En.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ci4.mp3` (次 cì): [File:Zh-cì.ogg](https://commons.wikimedia.org/wiki/File:Zh-c%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/co2ng.mp3` (从 cóng): [File:Zh-cóng.ogg](https://commons.wikimedia.org/wiki/File:Zh-c%C3%B3ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/cuo4.mp3` (错 cuò): [File:Zh-cuò.ogg](https://commons.wikimedia.org/wiki/File:Zh-cu%C3%B2.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/da1ngra2n.mp3` (当然 dāngrán): [File:Zh-dāngrán.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C4%81ngr%C3%A1n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/da1nxi1n.mp3` (担心 dānxīn): [File:Zh-danxin.ogg](https://commons.wikimedia.org/wiki/File:Zh-danxin.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/da3.mp3` (打 dǎ): [File:Zh-dǎ.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C7%8E.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/da3sa3o.mp3` (打扫 dǎsǎo): [File:Zh-dasao.ogg](https://commons.wikimedia.org/wiki/File:Zh-dasao.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/da3sua4n.mp3` (打算 dǎsuàn): [File:Zh-dǎsuàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C7%8Esu%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/da4.mp3` (大 dà): [File:Zh-dà.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C3%A0.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/da4ga4i.mp3` (大概 dàgài): [File:Zh-dàgài.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C3%A0g%C3%A0i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/da4jia1.mp3` (大家 dàjiā): [File:Zh-dàjiā.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C3%A0ji%C4%81.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/da4n.mp3` (但 dàn): [File:Zh-dàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C3%A0n.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/da4nshi4.mp3` (但是 dànshì): [File:Zh-dànshì.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C3%A0nsh%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/da4o.mp3` (到 dào): [File:Zh-dào.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C3%A0o.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/da4ochu4.mp3` (到处 dàochù): [File:Zh-dàochù.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C3%A0och%C3%B9.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/da4xue2.mp3` (大学 dàxué): [File:Zh-dàxué.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C3%A0xu%C3%A9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - inline `REC["de"]` (的 de, 得 de, 地 de): [File:Zh-de.ogg](https://commons.wikimedia.org/wiki/File:Zh-de.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/de1ng.mp3` (灯 dēng): [File:Zh-dēng.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C4%93ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- inline `REC["de2"]` (得 dé): [File:Zh-dé.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C3%A9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/de2da4o.mp3` (得到 dédào): [File:Zh-dédào.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C3%A9d%C3%A0o.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - inline `REC["de3i"]` (得 děi): [File:Zh-děi.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C4%9Bi.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/de3ng.mp3` (等 děng): [File:Zh-děng.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C4%9Bng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- inline `REC["di4"]` (第 dì, 地 dì): [File:Zh-dì.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/di4di.mp3` (弟弟 dìdi): [File:Zh-dìdi.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C3%ACdi.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/di4fang.mp3` (地方 dìfang): [File:Zh-dìfang.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C3%ACfang.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/di4tie3.mp3` (地铁 dìtiě): [File:Zh-dìtie.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C3%ACtie.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/di4tu2.mp3` (地图 dìtú): [File:Zh-dìtú.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C3%ACt%C3%BA.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/dia3n.mp3` (点 diǎn): [File:Zh-diǎn.ogg](https://commons.wikimedia.org/wiki/File:Zh-di%C7%8En.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/dia4nhua4.mp3` (电话 diànhuà): [File:Zh-diànhuà.ogg](https://commons.wikimedia.org/wiki/File:Zh-di%C3%A0nhu%C3%A0.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/dia4nna3o.mp3` (电脑 diànnǎo): [File:Zh-diànnao.ogg](https://commons.wikimedia.org/wiki/File:Zh-di%C3%A0nnao.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/dia4nshi4.mp3` (电视 diànshì): [File:Zh-diànshì.ogg](https://commons.wikimedia.org/wiki/File:Zh-di%C3%A0nsh%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/dia4nti1.mp3` (电梯 diàntī): [File:Zh-diànti.ogg](https://commons.wikimedia.org/wiki/File:Zh-di%C3%A0nti.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/dia4nyi3ng.mp3` (电影 diànyǐng): [File:Zh-diànyǐng.ogg](https://commons.wikimedia.org/wiki/File:Zh-di%C3%A0ny%C7%90ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/diu1.mp3` (丢 diū): [File:Zh-diū.ogg](https://commons.wikimedia.org/wiki/File:Zh-di%C5%AB.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/do1ng.mp3` (东 dōng): [File:Zh-dōng.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C5%8Dng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/do1ngtia1n.mp3` (冬天 dōngtiān): [File:Zh-dōngtiān.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C5%8Dngti%C4%81n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/do1ngxi.mp3` (东西 dōngxi): [File:Zh-dōngxi.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C5%8Dngxi.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- inline `REC["do1u"]` (都 dōu): [File:Zh-dōu.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C5%8Du.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/do3ng.mp3` (懂 dǒng): [File:Zh-dǒng.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C7%92ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/do4ng.mp3` (动 dòng): [File:Zh-dòng.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C3%B2ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/do4ngwu4.mp3` (动物 dòngwù): [File:Zh-dòngwù.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C3%B2ngw%C3%B9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/du2.mp3` (读 dú): [File:Zh-dú.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C3%BA.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/dua3n.mp3` (短 duǎn): [File:Zh-duǎn.ogg](https://commons.wikimedia.org/wiki/File:Zh-du%C7%8En.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/dui4.mp3` (对 duì): [File:Zh-duì.ogg](https://commons.wikimedia.org/wiki/File:Zh-du%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/dui4buqi3.mp3` (对不起 duìbuqǐ): [File:Zh-duìbuqǐ.ogg](https://commons.wikimedia.org/wiki/File:Zh-du%C3%ACbuq%C7%90.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/dui4hua4.mp3` (对话 duìhuà): [File:Zh-duìhuà.ogg](https://commons.wikimedia.org/wiki/File:Zh-du%C3%AChu%C3%A0.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/duo1.mp3` (多 duō): [File:Zh-duō.ogg](https://commons.wikimedia.org/wiki/File:Zh-du%C5%8D.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/duo1shao.mp3` (多少 duōshao): [File:Zh-duōshao.ogg](https://commons.wikimedia.org/wiki/File:Zh-du%C5%8Dshao.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/e2rqie3.mp3` (而且 érqiě): [File:Zh-érqiě.ogg](https://commons.wikimedia.org/wiki/File:Zh-%C3%A9rqi%C4%9B.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/e2rzi.mp3` (儿子 érzi): [File:Zh-érzi.ogg](https://commons.wikimedia.org/wiki/File:Zh-%C3%A9rzi.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/e3rduo.mp3` (耳朵 ěrduo): [File:Zh-erduo.ogg](https://commons.wikimedia.org/wiki/File:Zh-erduo.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/e4.mp3` (饿 è): [File:Zh-è.ogg](https://commons.wikimedia.org/wiki/File:Zh-%C3%A8.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/e4r.mp3` (二 èr): [File:Zh-èr.ogg](https://commons.wikimedia.org/wiki/File:Zh-%C3%A8r.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- inline `REC["fa1"]` (发 fā): [File:Zh-fā.ogg](https://commons.wikimedia.org/wiki/File:Zh-f%C4%81.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/fa1ngbia4n.mp3` (方便 fāngbiàn): [File:Zh-fāngbiàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-f%C4%81ngbi%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/fa1ngfa3.mp3` (方法 fāngfǎ): [File:Zh-fāngfǎ.ogg](https://commons.wikimedia.org/wiki/File:Zh-f%C4%81ngf%C7%8E.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/fa1ngxia4ng.mp3` (方向 fāngxiàng): [File:Zh-fāngxiàng.ogg](https://commons.wikimedia.org/wiki/File:Zh-f%C4%81ngxi%C3%A0ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/fa1sha1o.mp3` (发烧 fāshāo): [File:Zh-fāshāo.ogg](https://commons.wikimedia.org/wiki/File:Zh-f%C4%81sh%C4%81o.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/fa1she1ng.mp3` (发生 fāshēng): [File:Zh-fāshēng.ogg](https://commons.wikimedia.org/wiki/File:Zh-f%C4%81sh%C4%93ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/fa1zha3n.mp3` (发展 fāzhǎn): [File:Zh-fāzhǎn.ogg](https://commons.wikimedia.org/wiki/File:Zh-f%C4%81zh%C7%8En.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/fa2ngjia1n.mp3` (房间 fángjiān): [File:Zh-fángjiān.ogg](https://commons.wikimedia.org/wiki/File:Zh-f%C3%A1ngji%C4%81n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/fa4ndia4n.mp3` (饭店 fàndiàn): [File:Zh-fàndiàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-f%C3%A0ndi%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/fa4ngjia4.mp3` (放假 fàngjià): [File:Zh-fàngjià.ogg](https://commons.wikimedia.org/wiki/File:Zh-f%C3%A0ngji%C3%A0.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/fa4ngua3n.mp3` (饭馆 fànguǎn): [File:Zh-fànguan.ogg](https://commons.wikimedia.org/wiki/File:Zh-f%C3%A0nguan.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/fa4ngxi1n.mp3` (放心 fàngxīn): [File:Zh-fàngxin.ogg](https://commons.wikimedia.org/wiki/File:Zh-f%C3%A0ngxin.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/fe1i.mp3` (飞 fēi): [File:Zh-fēi.ogg](https://commons.wikimedia.org/wiki/File:Zh-f%C4%93i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/fe1icha2ng.mp3` (非常 fēicháng): [File:Zh-fēicháng.ogg](https://commons.wikimedia.org/wiki/File:Zh-f%C4%93ich%C3%A1ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/fe1iji1.mp3` (飞机 fēijī): [File:Zh-fēijī.ogg](https://commons.wikimedia.org/wiki/File:Zh-f%C4%93ij%C4%AB.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- inline `REC["fe1n"]` (分 fēn): [File:Zh-fēn.ogg](https://commons.wikimedia.org/wiki/File:Zh-f%C4%93n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/fe1ng.mp3` (风 fēng, 封 fēng): [File:Zh-fēng.ogg](https://commons.wikimedia.org/wiki/File:Zh-f%C4%93ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/fe1nzho1ng.mp3` (分钟 fēnzhōng): [File:Zh-fēnzhōng.ogg](https://commons.wikimedia.org/wiki/File:Zh-f%C4%93nzh%C5%8Dng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/fu2wu4.mp3` (服务 fúwù): [File:Zh-fúwù.ogg](https://commons.wikimedia.org/wiki/File:Zh-f%C3%BAw%C3%B9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/fu4ji4n.mp3` (附近 fùjìn): [File:Zh-fùjìn.ogg](https://commons.wikimedia.org/wiki/File:Zh-f%C3%B9j%C3%ACn.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/fu4xi2.mp3` (复习 fùxí): [File:Zh-fùxí.ogg](https://commons.wikimedia.org/wiki/File:Zh-f%C3%B9x%C3%AD.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ga1i.mp3` (该 gāi): [File:Zh-gāi.ogg](https://commons.wikimedia.org/wiki/File:Zh-g%C4%81i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ga1ng.mp3` (刚 gāng): [File:Zh-gāng.ogg](https://commons.wikimedia.org/wiki/File:Zh-g%C4%81ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ga1ngca2i.mp3` (刚才 gāngcái): [File:Zh-gāngcái.ogg](https://commons.wikimedia.org/wiki/File:Zh-g%C4%81ngc%C3%A1i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ga1ngga1ng.mp3` (刚刚 gānggāng): [File:Zh-ganggang.ogg](https://commons.wikimedia.org/wiki/File:Zh-ganggang.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/ga1nji4ng.mp3` (干净 gānjìng): [File:Zh-gānjìng.ogg](https://commons.wikimedia.org/wiki/File:Zh-g%C4%81nj%C3%ACng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ga1o.mp3` (高 gāo): [File:Zh-gāo.ogg](https://commons.wikimedia.org/wiki/File:Zh-g%C4%81o.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ga1oxi4ng.mp3` (高兴 gāoxìng): [File:Zh-gāoxìng.ogg](https://commons.wikimedia.org/wiki/File:Zh-g%C4%81ox%C3%ACng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ga3nda4o.mp3` (感到 gǎndào): [File:Zh-gǎndào.ogg](https://commons.wikimedia.org/wiki/File:Zh-g%C7%8End%C3%A0o.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ga3nma4o.mp3` (感冒 gǎnmào): [File:Zh-gǎnmào.ogg](https://commons.wikimedia.org/wiki/File:Zh-g%C7%8Enm%C3%A0o.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ga4osu.mp3` (告诉 gàosu): [File:Zh-gàosu.ogg](https://commons.wikimedia.org/wiki/File:Zh-g%C3%A0osu.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ge1.mp3` (歌 gē): [File:Zh-gē.oga](https://commons.wikimedia.org/wiki/File:Zh-g%C4%93.oga), Yue Tan, CC BY-SA 3.0 us
-- `audio/ge1ge.mp3` (哥哥 gēge): [File:Zh-gēge.ogg](https://commons.wikimedia.org/wiki/File:Zh-g%C4%93ge.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ge1n.mp3` (跟 gēn): [File:Zh-gēn.ogg](https://commons.wikimedia.org/wiki/File:Zh-g%C4%93n.ogg), Wei Gao, 易， Vion Nicolas, CC BY 2.0 fr
 - `audio/ge1nju4.mp3` (根据 gēnjù): [File:Zh-genjù.ogg](https://commons.wikimedia.org/wiki/File:Zh-genj%C3%B9.ogg), Yue Tan, CC BY-SA 3.0 us
-- inline `REC["ge3i"]` (给 gěi): [File:Zh-gěi.ogg](https://commons.wikimedia.org/wiki/File:Zh-g%C4%9Bi.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ge4.mp3` (个 gè): [File:Zh-gè.ogg](https://commons.wikimedia.org/wiki/File:Zh-g%C3%A8.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- inline `REC["ge4ng"]` (更 gèng): [File:Zh-gèng.ogg](https://commons.wikimedia.org/wiki/File:Zh-g%C3%A8ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ge4zi.mp3` (个子 gèzi): [File:Zh-gèzi.ogg](https://commons.wikimedia.org/wiki/File:Zh-g%C3%A8zi.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/go1ngji1n.mp3` (公斤 gōngjīn): [File:Zh-gōngjīn.ogg](https://commons.wikimedia.org/wiki/File:Zh-g%C5%8Dngj%C4%ABn.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/go1ngyua2n.mp3` (公园 gōngyuán): [File:Zh-gōngyuán.ogg](https://commons.wikimedia.org/wiki/File:Zh-g%C5%8Dngyu%C3%A1n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/go1ngzuo4.mp3` (工作 gōngzuò): [File:Zh-gōngzuò.ogg](https://commons.wikimedia.org/wiki/File:Zh-g%C5%8Dngzu%C3%B2.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/gu4shi.mp3` (故事 gùshi): [File:Zh-gùshi.ogg](https://commons.wikimedia.org/wiki/File:Zh-g%C3%B9shi.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/gua1.mp3` (刮 guā): [File:Zh-guā.ogg](https://commons.wikimedia.org/wiki/File:Zh-gu%C4%81.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/gua1n.mp3` (关 guān): [File:Zh-guān.ogg](https://commons.wikimedia.org/wiki/File:Zh-gu%C4%81n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/gua1nxi.mp3` (关系 guānxì): [File:Zh-guānxi.ogg](https://commons.wikimedia.org/wiki/File:Zh-gu%C4%81nxi.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/gua1nxi1n.mp3` (关心 guānxīn): [File:Zh-guānxīn.ogg](https://commons.wikimedia.org/wiki/File:Zh-gu%C4%81nx%C4%ABn.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/gua1nyu2.mp3` (关于 guānyú): [File:Zh-guanyú.ogg](https://commons.wikimedia.org/wiki/File:Zh-guany%C3%BA.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/gui4.mp3` (贵 guì): [File:Zh-guì.ogg](https://commons.wikimedia.org/wiki/File:Zh-gu%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/guo2.mp3` (国 guó): [File:Zh-guó.ogg](https://commons.wikimedia.org/wiki/File:Zh-gu%C3%B3.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/guo2jia1.mp3` (国家 guójiā): [File:Zh-guójiā.ogg](https://commons.wikimedia.org/wiki/File:Zh-gu%C3%B3ji%C4%81.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- inline `REC["guo4"]` (过 guò): [File:Zh-guò.ogg](https://commons.wikimedia.org/wiki/File:Zh-gu%C3%B2.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/guo4la2i.mp3` (过来 guòlái): [File:Zh-guòlái.ogg](https://commons.wikimedia.org/wiki/File:Zh-gu%C3%B2l%C3%A1i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/guo4qu4.mp3` (过去 guòqù): [File:Zh-guòqù.ogg](https://commons.wikimedia.org/wiki/File:Zh-gu%C3%B2q%C3%B9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- inline `REC["ha2i"]` (还 hái): [File:Zh-hái.ogg](https://commons.wikimedia.org/wiki/File:Zh-h%C3%A1i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ha2ishi4.mp3` (还是 háishi): [File:Zh-háishì.ogg](https://commons.wikimedia.org/wiki/File:Zh-h%C3%A1ish%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ha2izi.mp3` (孩子 háizi): [File:Zh-háizi.ogg](https://commons.wikimedia.org/wiki/File:Zh-h%C3%A1izi.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ha3i.mp3` (海 hǎi): [File:Zh-hǎi.ogg](https://commons.wikimedia.org/wiki/File:Zh-h%C7%8Ei.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- inline `REC["ha3o"]` (好 hǎo): [File:Zh-hǎo.ogg](https://commons.wikimedia.org/wiki/File:Zh-h%C7%8Eo.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ha3ochi1.mp3` (好吃 hǎochī): [File:Zh-hǎochī.ogg](https://commons.wikimedia.org/wiki/File:Zh-h%C7%8Eoch%C4%AB.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ha3oka4n.mp3` (好看 hǎokàn): [File:Zh-hǎokàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-h%C7%8Eok%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ha3oxia4ng.mp3` (好像 hǎoxiàng): [File:Zh-hǎoxiàng.ogg](https://commons.wikimedia.org/wiki/File:Zh-h%C7%8Eoxi%C3%A0ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ha4ipa4.mp3` (害怕 hàipà): [File:Zh-hàipà.ogg](https://commons.wikimedia.org/wiki/File:Zh-h%C3%A0ip%C3%A0.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/ha4nyu3.mp3` (汉语 Hànyǔ): [File:Zh-hànyǔ.ogg](https://commons.wikimedia.org/wiki/File:Zh-h%C3%A0ny%C7%94.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ha4nzi4.mp3` (汉字 Hànzì): [File:Zh-hànzì.ogg](https://commons.wikimedia.org/wiki/File:Zh-h%C3%A0nz%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ha4o.mp3` (号 hào): [File:Zh-hào.ogg](https://commons.wikimedia.org/wiki/File:Zh-h%C3%A0o.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ha4oma3.mp3` (号码 hàomǎ): [File:Zh-hàoma.ogg](https://commons.wikimedia.org/wiki/File:Zh-h%C3%A0oma.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/he1.mp3` (喝 hē): [File:Zh-hē.ogg](https://commons.wikimedia.org/wiki/File:Zh-h%C4%93.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- inline `REC["he2"]` (和 hé, 河 hé): [File:Zh-hé.ogg](https://commons.wikimedia.org/wiki/File:Zh-h%C3%A9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/he2shi4.mp3` (合适 héshì): [File:Zh-héshì.ogg](https://commons.wikimedia.org/wiki/File:Zh-h%C3%A9sh%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/he3n.mp3` (很 hěn): [File:Zh-hěn.ogg](https://commons.wikimedia.org/wiki/File:Zh-h%C4%9Bn.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ho4u.mp3` (后 hòu): [File:Zh-hòu.ogg](https://commons.wikimedia.org/wiki/File:Zh-h%C3%B2u.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ho4ula2i.mp3` (后来 hòulái): [File:Zh-hòulái.ogg](https://commons.wikimedia.org/wiki/File:Zh-h%C3%B2ul%C3%A1i.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/hu4zha4o.mp3` (护照 hùzhào): [File:Zh-hùzhào.ogg](https://commons.wikimedia.org/wiki/File:Zh-h%C3%B9zh%C3%A0o.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/hua1.mp3` (花 huā): [File:Zh-huā.ogg](https://commons.wikimedia.org/wiki/File:Zh-hu%C4%81.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/hua1nyi2ng.mp3` (欢迎 huānyíng): [File:Zh-huānyíng.ogg](https://commons.wikimedia.org/wiki/File:Zh-hu%C4%81ny%C3%ADng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/hua1yua2n.mp3` (花园 huāyuán): [File:Zh-huayuán.ogg](https://commons.wikimedia.org/wiki/File:Zh-huayu%C3%A1n.ogg), Yue Tan, CC BY-SA 3.0 us
 - inline `REC["hua2n"]` (还 huán): [File:Zh-huán.ogg](https://commons.wikimedia.org/wiki/File:Zh-hu%C3%A1n.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/hua2nji4ng.mp3` (环境 huánjìng): [File:Zh-huánjìng.ogg](https://commons.wikimedia.org/wiki/File:Zh-hu%C3%A1nj%C3%ACng.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/hua4.mp3` (画 huà): [File:Zh-huà.ogg](https://commons.wikimedia.org/wiki/File:Zh-hu%C3%A0.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/hui2.mp3` (回 huí): [File:Zh-huí.ogg](https://commons.wikimedia.org/wiki/File:Zh-hu%C3%AD.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/hui2da2.mp3` (回答 huídá): [File:Zh-huídá.ogg](https://commons.wikimedia.org/wiki/File:Zh-hu%C3%ADd%C3%A1.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/hui2la2i.mp3` (回来 huílái): [File:Zh-huílái.ogg](https://commons.wikimedia.org/wiki/File:Zh-hu%C3%ADl%C3%A1i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/hui2qu4.mp3` (回去 huíqù): [File:Zh-huíqù.ogg](https://commons.wikimedia.org/wiki/File:Zh-hu%C3%ADq%C3%B9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- inline `REC["hui4"]` (会 huì): [File:Zh-huì.ogg](https://commons.wikimedia.org/wiki/File:Zh-hu%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/hui4yi4.mp3` (会议 huìyì): [File:Zh-huìyì.ogg](https://commons.wikimedia.org/wiki/File:Zh-hu%C3%ACy%C3%AC.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/huo3che1.mp3` (火车 huǒchē): [File:Zh-huǒchē.ogg](https://commons.wikimedia.org/wiki/File:Zh-hu%C7%92ch%C4%93.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/huo4zhe3.mp3` (或者 huòzhě): [File:Zh-huòzhě.ogg](https://commons.wikimedia.org/wiki/File:Zh-hu%C3%B2zh%C4%9B.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ji1.mp3` (鸡 jī): [File:Zh-jī.ogg](https://commons.wikimedia.org/wiki/File:Zh-j%C4%AB.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ji1cha3ng.mp3` (机场 jīchǎng): [File:Zh-jīchǎng.ogg](https://commons.wikimedia.org/wiki/File:Zh-j%C4%ABch%C7%8Eng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ji1da4n.mp3` (鸡蛋 jīdàn): [File:Zh-jīdàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-j%C4%ABd%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ji1hu1.mp3` (几乎 jīhū): [File:Zh-jihu.ogg](https://commons.wikimedia.org/wiki/File:Zh-jihu.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/ji1hui4.mp3` (机会 jīhuì): [File:Zh-jīhuì.ogg](https://commons.wikimedia.org/wiki/File:Zh-j%C4%ABhu%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ji1n.mp3` (斤 jīn): [File:Zh-jīn.ogg](https://commons.wikimedia.org/wiki/File:Zh-j%C4%ABn.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ji1ngcha2ng.mp3` (经常 jīngcháng): [File:Zh-jīngcháng.ogg](https://commons.wikimedia.org/wiki/File:Zh-j%C4%ABngch%C3%A1ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ji1ngguo4.mp3` (经过 jīngguò): [File:Zh-jīngguò.ogg](https://commons.wikimedia.org/wiki/File:Zh-j%C4%ABnggu%C3%B2.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ji1ngli3.mp3` (经理 jīnglǐ): [File:Zh-jingli.ogg](https://commons.wikimedia.org/wiki/File:Zh-jingli.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/ji1nnia2n.mp3` (今年 jīnnián): [File:Zh-jīnnián.ogg](https://commons.wikimedia.org/wiki/File:Zh-j%C4%ABnni%C3%A1n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ji1ntia1n.mp3` (今天 jīntiān): [File:Zh-jīntiān.ogg](https://commons.wikimedia.org/wiki/File:Zh-j%C4%ABnti%C4%81n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ji2.mp3` (极 jí, 急 jí): [File:Zh-jí.ogg](https://commons.wikimedia.org/wiki/File:Zh-j%C3%AD.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ji3.mp3` (几 jǐ): [File:Zh-jǐ.ogg](https://commons.wikimedia.org/wiki/File:Zh-j%C7%90.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ji4.mp3` (记 jì, 季 jì): [File:Zh-jì.ogg](https://commons.wikimedia.org/wiki/File:Zh-j%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ji4de.mp3` (记得 jìde): [File:Zh-jìde.ogg](https://commons.wikimedia.org/wiki/File:Zh-j%C3%ACde.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/ji4jie2.mp3` (季节 jìjié): [File:Zh-jìjié.ogg](https://commons.wikimedia.org/wiki/File:Zh-j%C3%ACji%C3%A9.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/ji4n.mp3` (进 jìn, 近 jìn): [File:Zh-jìn.ogg](https://commons.wikimedia.org/wiki/File:Zh-j%C3%ACn.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ji4nla2i.mp3` (进来 jìnlái): [File:Zh-jìnlái.ogg](https://commons.wikimedia.org/wiki/File:Zh-j%C3%ACnl%C3%A1i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ji4nqu4.mp3` (进去 jìnqù): [File:Zh-jìnqù.ogg](https://commons.wikimedia.org/wiki/File:Zh-j%C3%ACnq%C3%B9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/jia1.mp3` (家 jiā, 加 jiā): [File:Zh-jiā.ogg](https://commons.wikimedia.org/wiki/File:Zh-ji%C4%81.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- inline `REC["jia1n"]` (间 jiān): [File:Zh-jiān.ogg](https://commons.wikimedia.org/wiki/File:Zh-ji%C4%81n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/jia1nchi2.mp3` (坚持 jiānchí): [File:Zh-jiānchí.ogg](https://commons.wikimedia.org/wiki/File:Zh-ji%C4%81nch%C3%AD.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- inline `REC["jia1o"]` (教 jiāo): [File:Zh-jiāo.ogg](https://commons.wikimedia.org/wiki/File:Zh-ji%C4%81o.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/jia3ncha2.mp3` (检查 jiǎnchá): [File:Zh-jiǎnchá.ogg](https://commons.wikimedia.org/wiki/File:Zh-ji%C7%8Ench%C3%A1.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/jia3nda1n.mp3` (简单 jiǎndān): [File:Zh-jiǎndān.ogg](https://commons.wikimedia.org/wiki/File:Zh-ji%C7%8End%C4%81n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/jia3ng.mp3` (讲 jiǎng): [File:Zh-jiǎng.ogg](https://commons.wikimedia.org/wiki/File:Zh-ji%C7%8Eng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- inline `REC["jia3o"]` (角 jiǎo, 脚 jiǎo): [File:Zh-jiǎo.ogg](https://commons.wikimedia.org/wiki/File:Zh-ji%C7%8Eo.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/jia3ozi.mp3` (饺子 jiǎozi): [File:Zh-jiǎozi.ogg](https://commons.wikimedia.org/wiki/File:Zh-ji%C7%8Eozi.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/jia4nka1ng.mp3` (健康 jiànkāng): [File:Zh-jiànkāng.ogg](https://commons.wikimedia.org/wiki/File:Zh-ji%C3%A0nk%C4%81ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/jia4nmia4n.mp3` (见面 jiànmiàn): [File:Zh-jiànmiàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-ji%C3%A0nmi%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/jia4o.mp3` (叫 jiào): [File:Zh-jiào.ogg](https://commons.wikimedia.org/wiki/File:Zh-ji%C3%A0o.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/jia4oshi4.mp3` (教室 jiàoshì): [File:Zh-jiàoshì.ogg](https://commons.wikimedia.org/wiki/File:Zh-ji%C3%A0osh%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/jie1.mp3` (接 jiē, 街 jiē): [File:Zh-jiē.ogg](https://commons.wikimedia.org/wiki/File:Zh-ji%C4%93.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/jie2.mp3` (节 jié): [File:Zh-jié.ogg](https://commons.wikimedia.org/wiki/File:Zh-ji%C3%A9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/jie2hu1n.mp3` (结婚 jiéhūn): [File:Zh-jiéhun.ogg](https://commons.wikimedia.org/wiki/File:Zh-ji%C3%A9hun.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/jie2mu4.mp3` (节目 jiémù): [File:Zh-jiémù.ogg](https://commons.wikimedia.org/wiki/File:Zh-ji%C3%A9m%C3%B9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/jie2ri4.mp3` (节日 jiérì): [File:Zh-jiérì.ogg](https://commons.wikimedia.org/wiki/File:Zh-ji%C3%A9r%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/jie2shu4.mp3` (结束 jiéshù): [File:Zh-jiéshù.ogg](https://commons.wikimedia.org/wiki/File:Zh-ji%C3%A9sh%C3%B9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/jie3jie.mp3` (姐姐 jiějie): [File:Zh-jiějie.ogg](https://commons.wikimedia.org/wiki/File:Zh-ji%C4%9Bjie.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/jie3jue2.mp3` (解决 jiějué): [File:Zh-jiějué.ogg](https://commons.wikimedia.org/wiki/File:Zh-ji%C4%9Bju%C3%A9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/jie4.mp3` (借 jiè): [File:Zh-jiè.ogg](https://commons.wikimedia.org/wiki/File:Zh-ji%C3%A8.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/jie4sha4o.mp3` (介绍 jièshào): [File:Zh-jièshào.ogg](https://commons.wikimedia.org/wiki/File:Zh-ji%C3%A8sh%C3%A0o.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/jiu3.mp3` (九 jiǔ, 久 jiǔ, 酒 jiǔ): [File:Zh-jiǔ.ogg](https://commons.wikimedia.org/wiki/File:Zh-ji%C7%94.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/jiu4.mp3` (就 jiù, 旧 jiù): [File:Zh-jiù.ogg](https://commons.wikimedia.org/wiki/File:Zh-ji%C3%B9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ju4.mp3` (句 jù): [File:Zh-jù.ogg](https://commons.wikimedia.org/wiki/File:Zh-j%C3%B9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ju4zi.mp3` (句子 jùzi): [File:Zh-jùzi.ogg](https://commons.wikimedia.org/wiki/File:Zh-j%C3%B9zi.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/jue2de.mp3` (觉得 juéde): [File:Zh-juéde.ogg](https://commons.wikimedia.org/wiki/File:Zh-ju%C3%A9de.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/jue2di4ng.mp3` (决定 juédìng): [File:Zh-juédìng.ogg](https://commons.wikimedia.org/wiki/File:Zh-ju%C3%A9d%C3%ACng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ka1fe1i.mp3` (咖啡 kāfēi): [File:Zh-kāfēi.ogg](https://commons.wikimedia.org/wiki/File:Zh-k%C4%81f%C4%93i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ka1i.mp3` (开 kāi): [File:Zh-kāi.ogg](https://commons.wikimedia.org/wiki/File:Zh-k%C4%81i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ka1ishi3.mp3` (开始 kāishǐ): [File:Zh-kāishǐ.ogg](https://commons.wikimedia.org/wiki/File:Zh-k%C4%81ish%C7%90.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ka1ixi1n.mp3` (开心 kāixīn): [File:Zh-kaixin.ogg](https://commons.wikimedia.org/wiki/File:Zh-kaixin.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/ka1ixue2.mp3` (开学 kāixué): [File:Zh-kāixué.ogg](https://commons.wikimedia.org/wiki/File:Zh-k%C4%81ixu%C3%A9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ka3.mp3` (卡 kǎ): [File:Zh-ka.ogg](https://commons.wikimedia.org/wiki/File:Zh-ka.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/ka3o.mp3` (考 kǎo): [File:Zh-kao.ogg](https://commons.wikimedia.org/wiki/File:Zh-kao.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/ka3oshi4.mp3` (考试 kǎoshì): [File:Zh-kǎoshì.ogg](https://commons.wikimedia.org/wiki/File:Zh-k%C7%8Eosh%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ka4nbi4ng.mp3` (看病 kànbìng): [File:Zh-kànbìng.ogg](https://commons.wikimedia.org/wiki/File:Zh-k%C3%A0nb%C3%ACng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ka4njia4n.mp3` (看见 kànjiàn): [File:Zh-kànjiàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-k%C3%A0nji%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ke3.mp3` (可 kě, 渴 kě): [File:Zh-kě.ogg](https://commons.wikimedia.org/wiki/File:Zh-k%C4%9B.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ke3_a4i.mp3` (可爱 kě’ài): [File:Zh-ke'ài.ogg](https://commons.wikimedia.org/wiki/File:Zh-ke%27%C3%A0i.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/ke3ne2ng.mp3` (可能 kěnéng): [File:Zh-kěnéng.ogg](https://commons.wikimedia.org/wiki/File:Zh-k%C4%9Bn%C3%A9ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ke3shi4.mp3` (可是 kěshì): [File:Zh-kěshì.ogg](https://commons.wikimedia.org/wiki/File:Zh-k%C4%9Bsh%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ke3yi3.mp3` (可以 kěyǐ): [File:Zh-kěyǐ.ogg](https://commons.wikimedia.org/wiki/File:Zh-k%C4%9By%C7%90.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ke4.mp3` (课 kè, 刻 kè): [File:Zh-kè.ogg](https://commons.wikimedia.org/wiki/File:Zh-k%C3%A8.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ke4we2n.mp3` (课文 kèwén): [File:Zh-kèwén.ogg](https://commons.wikimedia.org/wiki/File:Zh-k%C3%A8w%C3%A9n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ko3u.mp3` (口 kǒu): [File:Zh-kǒu.ogg](https://commons.wikimedia.org/wiki/File:Zh-k%C7%92u.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ku1.mp3` (哭 kū): [File:Zh-kū.ogg](https://commons.wikimedia.org/wiki/File:Zh-k%C5%AB.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ku4zi.mp3` (裤子 kùzi): [File:Zh-kùzi.ogg](https://commons.wikimedia.org/wiki/File:Zh-k%C3%B9zi.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/kua4ile4.mp3` (快乐 kuàilè): [File:Zh-kuàilè.ogg](https://commons.wikimedia.org/wiki/File:Zh-ku%C3%A0il%C3%A8.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/kua4izi.mp3` (筷子 kuàizi): [File:Zh-kuàizi.ogg](https://commons.wikimedia.org/wiki/File:Zh-ku%C3%A0izi.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/la2i.mp3` (来 lái): [File:Zh-lái.ogg](https://commons.wikimedia.org/wiki/File:Zh-l%C3%A1i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/la2izi4.mp3` (来自 láizì): [File:Zh-láizì.ogg](https://commons.wikimedia.org/wiki/File:Zh-l%C3%A1iz%C3%AC.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/la2n.mp3` (蓝 lán): [File:Zh-lán.ogg](https://commons.wikimedia.org/wiki/File:Zh-l%C3%A1n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/la2nqiu2.mp3` (篮球 lánqiú): [File:Zh-lánqiú.ogg](https://commons.wikimedia.org/wiki/File:Zh-l%C3%A1nqi%C3%BA.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/la3o.mp3` (老 lǎo): [File:Zh-lǎo.ogg](https://commons.wikimedia.org/wiki/File:Zh-l%C7%8Eo.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/la3oshi1.mp3` (老师 lǎoshī): [File:Zh-lǎoshī.ogg](https://commons.wikimedia.org/wiki/File:Zh-l%C7%8Eosh%C4%AB.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - inline `REC["le"]` (了 le): [File:Zh-le.ogg](https://commons.wikimedia.org/wiki/File:Zh-le.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/le3ng.mp3` (冷 lěng): [File:Zh-lěng.ogg](https://commons.wikimedia.org/wiki/File:Zh-l%C4%9Bng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/le4i.mp3` (累 lèi): [File:Zh-lèi.ogg](https://commons.wikimedia.org/wiki/File:Zh-l%C3%A8i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/li2.mp3` (离 lí): [File:Zh-lí.ogg](https://commons.wikimedia.org/wiki/File:Zh-l%C3%AD.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/li2ka1i.mp3` (离开 líkāi): [File:Zh-líkāi.ogg](https://commons.wikimedia.org/wiki/File:Zh-l%C3%ADk%C4%81i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/li2ng.mp3` (零 líng): [File:Zh-líng.ogg](https://commons.wikimedia.org/wiki/File:Zh-l%C3%ADng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/li2nju1.mp3` (邻居 línjū): [File:Zh-línju.ogg](https://commons.wikimedia.org/wiki/File:Zh-l%C3%ADnju.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/li3.mp3` (里 lǐ): [File:Zh-lǐ.ogg](https://commons.wikimedia.org/wiki/File:Zh-l%C7%90.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/li3wu4.mp3` (礼物 lǐwù): [File:Zh-lǐwù.ogg](https://commons.wikimedia.org/wiki/File:Zh-l%C7%90w%C3%B9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/li4shi3.mp3` (历史 lìshǐ): [File:Zh-lìshǐ.ogg](https://commons.wikimedia.org/wiki/File:Zh-l%C3%ACsh%C7%90.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/lia2ngkuai.mp3` (凉快 liángkuai): [File:Zh-liángkuai.ogg](https://commons.wikimedia.org/wiki/File:Zh-li%C3%A1ngkuai.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/lia2o.mp3` (聊 liáo): [File:Zh-liáo.ogg](https://commons.wikimedia.org/wiki/File:Zh-li%C3%A1o.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/lia3n.mp3` (脸 liǎn): [File:Zh-liǎn.ogg](https://commons.wikimedia.org/wiki/File:Zh-li%C7%8En.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/lia3ng.mp3` (两 liǎng): [File:Zh-liǎng.ogg](https://commons.wikimedia.org/wiki/File:Zh-li%C7%8Eng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/lia3ojie3.mp3` (了解 liǎojiě): [File:Zh-liǎojiě.ogg](https://commons.wikimedia.org/wiki/File:Zh-li%C7%8Eoji%C4%9B.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/lia4n.mp3` (练 liàn): [File:Zh-liàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-li%C3%A0n.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/lia4nxi2.mp3` (练习 liànxí): [File:Zh-liànxí.ogg](https://commons.wikimedia.org/wiki/File:Zh-li%C3%A0nx%C3%AD.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/liu2xue2.mp3` (留学 liúxué): [File:Zh-liúxué.ogg](https://commons.wikimedia.org/wiki/File:Zh-li%C3%BAxu%C3%A9.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/liu2xue2she1ng.mp3` (留学生 liúxuéshēng): [File:Zh-liúxuéshēng.ogg](https://commons.wikimedia.org/wiki/File:Zh-li%C3%BAxu%C3%A9sh%C4%93ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/liu4.mp3` (六 liù): [File:Zh-liù.ogg](https://commons.wikimedia.org/wiki/File:Zh-li%C3%B9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/lo2u.mp3` (楼 lóu): [File:Zh-lóu.ogg](https://commons.wikimedia.org/wiki/File:Zh-l%C3%B3u.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/lu4.mp3` (路 lù): [File:Zh-lù.ogg](https://commons.wikimedia.org/wiki/File:Zh-l%C3%B9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/lv3yo2u.mp3` (旅游 lǚyóu): [File:Zh-luyóu.ogg](https://commons.wikimedia.org/wiki/File:Zh-luy%C3%B3u.ogg), Yue Tan, CC BY-SA 3.0 us
 - inline `REC["ma"]` (吗 ma): [File:Zh-ma.ogg](https://commons.wikimedia.org/wiki/File:Zh-ma.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ma1ma.mp3` (妈妈 māma): [File:Zh-māma.ogg](https://commons.wikimedia.org/wiki/File:Zh-m%C4%81ma.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ma1o.mp3` (猫 māo): [File:Zh-māo.oga](https://commons.wikimedia.org/wiki/File:Zh-m%C4%81o.oga), Yue Tan, CC BY-SA 3.0 us
-- `audio/ma2ng.mp3` (忙 máng): [File:Zh-máng.ogg](https://commons.wikimedia.org/wiki/File:Zh-m%C3%A1ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ma2o.mp3` (毛 máo): [File:Zh-máo.ogg](https://commons.wikimedia.org/wiki/File:Zh-m%C3%A1o.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ma3.mp3` (马 mǎ): [File:Zh-mǎ.ogg](https://commons.wikimedia.org/wiki/File:Zh-m%C7%8E.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ma3i.mp3` (买 mǎi): [File:Zh-mǎi.ogg](https://commons.wikimedia.org/wiki/File:Zh-m%C7%8Ei.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ma3nyi4.mp3` (满意 mǎnyì): [File:Zh-mǎnyì.ogg](https://commons.wikimedia.org/wiki/File:Zh-m%C7%8Eny%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ma3sha4ng.mp3` (马上 mǎshàng): [File:Zh-mǎshàng.ogg](https://commons.wikimedia.org/wiki/File:Zh-m%C7%8Esh%C3%A0ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/me2igua1nxi.mp3` (没关系 méi guānxi): [File:Zh-méiguānxi.ogg](https://commons.wikimedia.org/wiki/File:Zh-m%C3%A9igu%C4%81nxi.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/me2iyi4si.mp3` (没意思 méi yìsi): [File:Zh-méiyìsi.ogg](https://commons.wikimedia.org/wiki/File:Zh-m%C3%A9iy%C3%ACsi.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/me2iyo3u.mp3` (没有 méiyǒu): [File:Zh-méiyǒu.ogg](https://commons.wikimedia.org/wiki/File:Zh-m%C3%A9iy%C7%92u.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/me2n.mp3` (门 mén): [File:Zh-mén.ogg](https://commons.wikimedia.org/wiki/File:Zh-m%C3%A9n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/me2nko3u.mp3` (门口 ménkǒu): [File:Zh-ménkǒu.ogg](https://commons.wikimedia.org/wiki/File:Zh-m%C3%A9nk%C7%92u.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/me3i.mp3` (每 měi): [File:Zh-měi.ogg](https://commons.wikimedia.org/wiki/File:Zh-m%C4%9Bi.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/me4imei.mp3` (妹妹 mèimei): [File:Zh-mèimei.ogg](https://commons.wikimedia.org/wiki/File:Zh-m%C3%A8imei.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - inline `REC["men"]` (们 men): [File:Zh-men.ogg](https://commons.wikimedia.org/wiki/File:Zh-men.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/mi2ng.mp3` (名 míng): [File:Zh-míng.ogg](https://commons.wikimedia.org/wiki/File:Zh-m%C3%ADng.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/mi2ngnia2n.mp3` (明年 míngnián): [File:Zh-míngnián.ogg](https://commons.wikimedia.org/wiki/File:Zh-m%C3%ADngni%C3%A1n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/mi2ngtia1n.mp3` (明天 míngtiān): [File:Zh-míngtiān.ogg](https://commons.wikimedia.org/wiki/File:Zh-m%C3%ADngti%C4%81n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/mi2ngzi.mp3` (名字 míngzi): [File:Zh-míngzi.ogg](https://commons.wikimedia.org/wiki/File:Zh-m%C3%ADngzi.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/mi3.mp3` (米 mǐ): [File:Zh-mǐ.ogg](https://commons.wikimedia.org/wiki/File:Zh-m%C7%90.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/mi3fa4n.mp3` (米饭 mǐfàn): [File:Zh-mǐfàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-m%C7%90f%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/mia4n.mp3` (面 miàn): [File:Zh-miàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-mi%C3%A0n.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/mia4nba1o.mp3` (面包 miànbāo): [File:Zh-miànbāo.ogg](https://commons.wikimedia.org/wiki/File:Zh-mi%C3%A0nb%C4%81o.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/mia4ntia2or.mp3` (面条儿 miàntiáor): [File:Zh-miàntiáor.ogg](https://commons.wikimedia.org/wiki/File:Zh-mi%C3%A0nti%C3%A1or.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/na2.mp3` (拿 ná): [File:Zh-ná.ogg](https://commons.wikimedia.org/wiki/File:Zh-n%C3%A1.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- inline `REC["na2n"]` (男 nán, 南 nán, 难 nán): [File:Zh-nán.ogg](https://commons.wikimedia.org/wiki/File:Zh-n%C3%A1n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/na2nguo4.mp3` (难过 nánguò): [File:Zh-nánguò.ogg](https://commons.wikimedia.org/wiki/File:Zh-n%C3%A1ngu%C3%B2.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/na2nka4n.mp3` (难看 nánkàn): [File:Zh-nánkàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-n%C3%A1nk%C3%A0n.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/na2nre2n.mp3` (男人 nánrén): [File:Zh-nánrén.ogg](https://commons.wikimedia.org/wiki/File:Zh-n%C3%A1nr%C3%A9n.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/na3.mp3` (哪 nǎ): [File:Zh-nǎ.ogg](https://commons.wikimedia.org/wiki/File:Zh-n%C7%8E.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/na3inai.mp3` (奶奶 nǎinai): [File:Zh-nainai.ogg](https://commons.wikimedia.org/wiki/File:Zh-nainai.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/na3li3.mp3` (哪里 nǎlǐ): [File:Zh-nǎlǐ.ogg](https://commons.wikimedia.org/wiki/File:Zh-n%C7%8El%C7%90.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/na3r.mp3` (哪儿 nǎr): [File:Zh-nǎr.ogg](https://commons.wikimedia.org/wiki/File:Zh-n%C7%8Er.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/na4.mp3` (那 nà): [File:Zh-nà.ogg](https://commons.wikimedia.org/wiki/File:Zh-n%C3%A0.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/na4ge.mp3` (那个 nàge): [File:Zh-nàge.ogg](https://commons.wikimedia.org/wiki/File:Zh-n%C3%A0ge.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/na4li.mp3` (那里 nàlǐ): [File:Zh-nàli.ogg](https://commons.wikimedia.org/wiki/File:Zh-n%C3%A0li.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/na4me.mp3` (那么 nàme): [File:Zh-nàme.ogg](https://commons.wikimedia.org/wiki/File:Zh-n%C3%A0me.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/na4xie1.mp3` (那些 nàxiē): [File:Zh-nàxiē.ogg](https://commons.wikimedia.org/wiki/File:Zh-n%C3%A0xi%C4%93.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/na4ya4ng.mp3` (那样 nàyàng): [File:Zh-nàyàng.ogg](https://commons.wikimedia.org/wiki/File:Zh-n%C3%A0y%C3%A0ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - inline `REC["ne"]` (呢 ne): [File:Zh-ne.ogg](https://commons.wikimedia.org/wiki/File:Zh-ne.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ne2ng.mp3` (能 néng): [File:Zh-néng.ogg](https://commons.wikimedia.org/wiki/File:Zh-n%C3%A9ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ni2n.mp3` (您 nín): [File:Zh-nín.ogg](https://commons.wikimedia.org/wiki/File:Zh-n%C3%ADn.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ni3.mp3` (你 nǐ): [File:Zh-nǐ.ogg](https://commons.wikimedia.org/wiki/File:Zh-n%C7%90.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ni3men.mp3` (你们 nǐmen): [File:Zh-nǐmen.ogg](https://commons.wikimedia.org/wiki/File:Zh-n%C7%90men.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/nia2n.mp3` (年 nián): [File:Zh-nián.ogg](https://commons.wikimedia.org/wiki/File:Zh-ni%C3%A1n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/nia2nji2.mp3` (年级 niánjí): [File:Zh-niánjí.ogg](https://commons.wikimedia.org/wiki/File:Zh-ni%C3%A1nj%C3%AD.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/nia2nqi1ng.mp3` (年轻 niánqīng): [File:Zh-niánqīng.ogg](https://commons.wikimedia.org/wiki/File:Zh-ni%C3%A1nq%C4%ABng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/nia3o.mp3` (鸟 niǎo): [File:Zh-niao.ogg](https://commons.wikimedia.org/wiki/File:Zh-niao.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/niu2.mp3` (牛 niú): [File:Zh-niú.ogg](https://commons.wikimedia.org/wiki/File:Zh-ni%C3%BA.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/niu2na3i.mp3` (牛奶 niúnǎi): [File:Zh-niúnǎi.ogg](https://commons.wikimedia.org/wiki/File:Zh-ni%C3%BAn%C7%8Ei.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/nu3li4.mp3` (努力 nǔlì): [File:Zh-nǔlì.ogg](https://commons.wikimedia.org/wiki/File:Zh-n%C7%94l%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/nv3.mp3` (女 nǚ): [File:Zh-nǚ.ogg](https://commons.wikimedia.org/wiki/File:Zh-n%C7%9A.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/nv3e2r.mp3` (女儿 nǚ’ér): [File:Zh-nǚér.ogg](https://commons.wikimedia.org/wiki/File:Zh-n%C7%9A%C3%A9r.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/nv3re2n.mp3` (女人 nǚrén): [File:Zh-nurén.ogg](https://commons.wikimedia.org/wiki/File:Zh-nur%C3%A9n.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/nv3shi4.mp3` (女士 nǚshì): [File:Zh-nushì.ogg](https://commons.wikimedia.org/wiki/File:Zh-nush%C3%AC.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/pa2.mp3` (爬 pá): [File:Zh-pá.ogg](https://commons.wikimedia.org/wiki/File:Zh-p%C3%A1.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/pa2ngbia1n.mp3` (旁边 pángbiān): [File:Zh-pángbiān.ogg](https://commons.wikimedia.org/wiki/File:Zh-p%C3%A1ngbi%C4%81n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/pa2nzi.mp3` (盘子 pánzi): [File:Zh-pánzi.ogg](https://commons.wikimedia.org/wiki/File:Zh-p%C3%A1nzi.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/pa3o.mp3` (跑 pǎo): [File:Zh-pǎo.ogg](https://commons.wikimedia.org/wiki/File:Zh-p%C7%8Eo.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/pa3obu4.mp3` (跑步 pǎobù): [File:Zh-pǎobù.ogg](https://commons.wikimedia.org/wiki/File:Zh-p%C7%8Eob%C3%B9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/pa4.mp3` (怕 pà): [File:Zh-pà.ogg](https://commons.wikimedia.org/wiki/File:Zh-p%C3%A0.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/pa4ng.mp3` (胖 pàng): [File:Zh-pàng.ogg](https://commons.wikimedia.org/wiki/File:Zh-p%C3%A0ng.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/pe2ngyou.mp3` (朋友 péngyou): [File:Zh-péngyou.ogg](https://commons.wikimedia.org/wiki/File:Zh-p%C3%A9ngyou.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/pi2jiu3.mp3` (啤酒 píjiǔ): [File:Zh-píjiǔ.ogg](https://commons.wikimedia.org/wiki/File:Zh-p%C3%ADji%C7%94.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/pi2ngguo3.mp3` (苹果 píngguǒ): [File:Zh-píngguǒ.ogg](https://commons.wikimedia.org/wiki/File:Zh-p%C3%ADnggu%C7%92.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/pi2ngshi2.mp3` (平时 píngshí): [File:Zh-píngshí.ogg](https://commons.wikimedia.org/wiki/File:Zh-p%C3%ADngsh%C3%AD.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/pi2ngzi.mp3` (瓶子 píngzi): [File:Zh-píngzi.ogg](https://commons.wikimedia.org/wiki/File:Zh-p%C3%ADngzi.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/pia2nyi.mp3` (便宜 piányi): [File:Zh-piányi.ogg](https://commons.wikimedia.org/wiki/File:Zh-pi%C3%A1nyi.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/pia4o.mp3` (票 piào): [File:Zh-piào.ogg](https://commons.wikimedia.org/wiki/File:Zh-pi%C3%A0o.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/pia4oliang.mp3` (漂亮 piàoliang): [File:Zh-piàoliang.ogg](https://commons.wikimedia.org/wiki/File:Zh-pi%C3%A0oliang.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/qi1.mp3` (七 qī): [File:Zh-qī.ogg](https://commons.wikimedia.org/wiki/File:Zh-q%C4%AB.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/qi1ngchu.mp3` (清楚 qīngchu): [File:Zh-qīngchu.ogg](https://commons.wikimedia.org/wiki/File:Zh-q%C4%ABngchu.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/qi1zi.mp3` (妻子 qīzi): [File:Zh-qizi.ogg](https://commons.wikimedia.org/wiki/File:Zh-qizi.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/qi2.mp3` (骑 qí): [File:Zh-qí.ogg](https://commons.wikimedia.org/wiki/File:Zh-q%C3%AD.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/qi2gua4i.mp3` (奇怪 qíguài): [File:Zh-qíguài.ogg](https://commons.wikimedia.org/wiki/File:Zh-q%C3%ADgu%C3%A0i.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/qi2ng.mp3` (晴 qíng): [File:Zh-qíng.ogg](https://commons.wikimedia.org/wiki/File:Zh-q%C3%ADng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/qi2shi2.mp3` (其实 qíshí): [File:Zh-qíshí.ogg](https://commons.wikimedia.org/wiki/File:Zh-q%C3%ADsh%C3%AD.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/qi2ta1.mp3` (其他 qítā): [File:Zh-qíta.ogg](https://commons.wikimedia.org/wiki/File:Zh-q%C3%ADta.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/qi3.mp3` (起 qǐ): [File:Zh-qǐ.ogg](https://commons.wikimedia.org/wiki/File:Zh-q%C7%90.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/qi3chua2ng.mp3` (起床 qǐchuáng): [File:Zh-qǐchuáng.ogg](https://commons.wikimedia.org/wiki/File:Zh-q%C7%90chu%C3%A1ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/qi3fe1i.mp3` (起飞 qǐfēi): [File:Zh-qifei.ogg](https://commons.wikimedia.org/wiki/File:Zh-qifei.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/qi3la2i.mp3` (起来 qǐlái): [File:Zh-qǐlái.ogg](https://commons.wikimedia.org/wiki/File:Zh-q%C7%90l%C3%A1i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/qi3ng.mp3` (请 qǐng): [File:Zh-qǐng.ogg](https://commons.wikimedia.org/wiki/File:Zh-q%C7%90ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/qi3ngjia4.mp3` (请假 qǐngjià): [File:Zh-qǐngjià.ogg](https://commons.wikimedia.org/wiki/File:Zh-q%C7%90ngji%C3%A0.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/qi3ngke4.mp3` (请客 qǐngkè): [File:Zh-qingkè.ogg](https://commons.wikimedia.org/wiki/File:Zh-qingk%C3%A8.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/qi4che1.mp3` (汽车 qìchē): [File:Zh-qìchē.ogg](https://commons.wikimedia.org/wiki/File:Zh-q%C3%ACch%C4%93.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/qia1n.mp3` (千 qiān): [File:Zh-qiān.ogg](https://commons.wikimedia.org/wiki/File:Zh-qi%C4%81n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/qia1nbi3.mp3` (铅笔 qiānbǐ): [File:Zh-qiānbǐ.ogg](https://commons.wikimedia.org/wiki/File:Zh-qi%C4%81nb%C7%90.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/qia2n.mp3` (前 qián, 钱 qián): [File:Zh-qián.ogg](https://commons.wikimedia.org/wiki/File:Zh-qi%C3%A1n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/qiu1tia1n.mp3` (秋天 qiūtiān): [File:Zh-qiūtiān.ogg](https://commons.wikimedia.org/wiki/File:Zh-qi%C5%ABti%C4%81n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/qiu2.mp3` (球 qiú): [File:Zh-qiú.ogg](https://commons.wikimedia.org/wiki/File:Zh-qi%C3%BA.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/qu2nzi.mp3` (裙子 qúnzi): [File:Zh-qúnzi.ogg](https://commons.wikimedia.org/wiki/File:Zh-q%C3%BAnzi.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/qu4.mp3` (去 qù): [File:Zh-qù.ogg](https://commons.wikimedia.org/wiki/File:Zh-q%C3%B9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/qu4nia2n.mp3` (去年 qùnián): [File:Zh-qùnián.ogg](https://commons.wikimedia.org/wiki/File:Zh-q%C3%B9ni%C3%A1n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ra2nho4u.mp3` (然后 ránhòu): [File:Zh-ránhòu.ogg](https://commons.wikimedia.org/wiki/File:Zh-r%C3%A1nh%C3%B2u.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/re2n.mp3` (人 rén): [File:Zh-rén.ogg](https://commons.wikimedia.org/wiki/File:Zh-r%C3%A9n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/re4.mp3` (热 rè): [File:Zh-rè.ogg](https://commons.wikimedia.org/wiki/File:Zh-r%C3%A8.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/re4nshi.mp3` (认识 rènshi): [File:Zh-rènshi.ogg](https://commons.wikimedia.org/wiki/File:Zh-r%C3%A8nshi.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/re4nwe2i.mp3` (认为 rènwéi): [File:Zh-rènwéi.ogg](https://commons.wikimedia.org/wiki/File:Zh-r%C3%A8nw%C3%A9i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/re4nzhe1n.mp3` (认真 rènzhēn): [File:Zh-rènzhēn.ogg](https://commons.wikimedia.org/wiki/File:Zh-r%C3%A8nzh%C4%93n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/re4qi2ng.mp3` (热情 rèqíng): [File:Zh-rèqíng.ogg](https://commons.wikimedia.org/wiki/File:Zh-r%C3%A8q%C3%ADng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ri4.mp3` (日 rì): [File:Zh-rì.ogg](https://commons.wikimedia.org/wiki/File:Zh-r%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ro2ngyi4.mp3` (容易 róngyì): [File:Zh-róngyì.ogg](https://commons.wikimedia.org/wiki/File:Zh-r%C3%B3ngy%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ro4u.mp3` (肉 ròu): [File:Zh-ròu.ogg](https://commons.wikimedia.org/wiki/File:Zh-r%C3%B2u.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/sa1n.mp3` (三 sān): [File:Zh-sān.ogg](https://commons.wikimedia.org/wiki/File:Zh-s%C4%81n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/sa3n.mp3` (伞 sǎn): [File:Zh-san.ogg](https://commons.wikimedia.org/wiki/File:Zh-san.ogg), Yue Tan, CC BY-SA 3.0 us
 - inline `REC["sa3o"]` (扫 sǎo): [File:Zh-sǎo.oga](https://commons.wikimedia.org/wiki/File:Zh-s%C7%8Eo.oga), Yue Tan, CC BY-SA 3.0 us
 - `audio/sha1fa1.mp3` (沙发 shāfā): [File:Zh-shafa.ogg](https://commons.wikimedia.org/wiki/File:Zh-shafa.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/sha1n.mp3` (山 shān): [File:Zh-shān.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C4%81n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/sha1ngdia4n.mp3` (商店 shāngdiàn): [File:Zh-shāngdiàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C4%81ngdi%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/sha2ozi.mp3` (勺子 sháozi): [File:Zh-sháozi.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C3%A1ozi.ogg), Yue Tan, CC BY-SA 3.0 us
-- inline `REC["sha3o"]` (少 shǎo): [File:Zh-shǎo.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C7%8Eo.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/sha4ngba1n.mp3` (上班 shàngbān): [File:Zh-shàngban.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C3%A0ngban.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/sha4ngke4.mp3` (上课 shàngkè): [File:Zh-shàngkè.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C3%A0ngk%C3%A8.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/sha4ngla2i.mp3` (上来 shànglái): [File:Zh-shànglái.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C3%A0ngl%C3%A1i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/sha4ngqu4.mp3` (上去 shàngqù): [File:Zh-shàngqù.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C3%A0ngq%C3%B9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/sha4ngwu3.mp3` (上午 shàngwǔ): [File:Zh-shàngwǔ.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C3%A0ngw%C7%94.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/sha4ngxue2.mp3` (上学 shàngxué): [File:Zh-shàngxué.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C3%A0ngxu%C3%A9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/she1ng.mp3` (声 shēng): [File:Zh-shēng.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C4%93ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/she1ngbi4ng.mp3` (生病 shēngbìng): [File:Zh-shengbìng.ogg](https://commons.wikimedia.org/wiki/File:Zh-shengb%C3%ACng.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/she1nghuo2.mp3` (生活 shēnghuó): [File:Zh-shēnghuó.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C4%93nghu%C3%B3.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/she1ngqi4.mp3` (生气 shēngqì): [File:Zh-shengqì.ogg](https://commons.wikimedia.org/wiki/File:Zh-shengq%C3%AC.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/she1ngri.mp3` (生日 shēngrì): [File:Zh-shēngri.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C4%93ngri.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/she1ngyi1n.mp3` (声音 shēngyīn): [File:Zh-shēngyīn.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C4%93ngy%C4%ABn.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/she1nti3.mp3` (身体 shēntǐ): [File:Zh-shēntǐ.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C4%93nt%C7%90.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/she2nme.mp3` (什么 shénme): [File:Zh-shénme.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C3%A9nme.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- inline `REC["shei2"]` (谁 shéi/shuí): [File:Zh-sheí.ogg](https://commons.wikimedia.org/wiki/File:Zh-she%C3%AD.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/shi2.mp3` (十 shí, 时 shí): [File:Zh-shí.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C3%AD.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/shi2hou.mp3` (时候 shíhou): [File:Zh-shíhou.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C3%ADhou.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/shi2jia1n.mp3` (时间 shíjiān): [File:Zh-shíjiān.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C3%ADji%C4%81n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/shi4.mp3` (事 shì, 是 shì, 市 shì, 试 shì, 室 shì): [File:Zh-shì.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/shi4jie4.mp3` (世界 shìjiè): [File:Zh-shìjiè.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C3%ACji%C3%A8.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/shi4qing.mp3` (事情 shìqing): [File:Zh-shìqing.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C3%ACqing.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/sho1u.mp3` (收 shōu): [File:Zh-shōu.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C5%8Du.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/sho3u.mp3` (手 shǒu): [File:Zh-shǒu.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C7%92u.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/sho3ubia3o.mp3` (手表 shǒubiǎo): [File:Zh-shǒubiǎo.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C7%92ubi%C7%8Eo.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/sho4u.mp3` (受 shòu, 瘦 shòu): [File:Zh-shòu.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C3%B2u.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/shu1.mp3` (书 shū): [File:Zh-shū.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C5%AB.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/shu1fu.mp3` (舒服 shūfu): [File:Zh-shūfu.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C5%ABfu.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/shu1shu.mp3` (叔叔 shūshu): [File:Zh-shushu.ogg](https://commons.wikimedia.org/wiki/File:Zh-shushu.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/shu4.mp3` (树 shù): [File:Zh-shù.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C3%B9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/shu4xue2.mp3` (数学 shùxué): [File:Zh-shùxué.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C3%B9xu%C3%A9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/shua1.mp3` (刷 shuā): [File:Zh-shuā.oga](https://commons.wikimedia.org/wiki/File:Zh-shu%C4%81.oga), Yue Tan, CC BY-SA 3.0 us
-- `audio/shua1ng.mp3` (双 shuāng): [File:Zh-shuāng.ogg](https://commons.wikimedia.org/wiki/File:Zh-shu%C4%81ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/shui3.mp3` (水 shuǐ): [File:Zh-shuǐ.ogg](https://commons.wikimedia.org/wiki/File:Zh-shu%C7%90.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/shui3guo3.mp3` (水果 shuǐguǒ): [File:Zh-shuǐguǒ.ogg](https://commons.wikimedia.org/wiki/File:Zh-shu%C7%90gu%C7%92.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/shui3pi2ng.mp3` (水平 shuǐpíng): [File:Zh-shuǐpíng.ogg](https://commons.wikimedia.org/wiki/File:Zh-shu%C7%90p%C3%ADng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/shui4.mp3` (睡 shuì): [File:Zh-shuì.ogg](https://commons.wikimedia.org/wiki/File:Zh-shu%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/shui4jia4o.mp3` (睡觉 shuìjiào): [File:Zh-shuìjiào.ogg](https://commons.wikimedia.org/wiki/File:Zh-shu%C3%ACji%C3%A0o.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/shuo1.mp3` (说 shuō): [File:Zh-shuō.ogg](https://commons.wikimedia.org/wiki/File:Zh-shu%C5%8D.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/si1ji1.mp3` (司机 sījī): [File:Zh-siji.ogg](https://commons.wikimedia.org/wiki/File:Zh-siji.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/si4.mp3` (四 sì): [File:Zh-sì.ogg](https://commons.wikimedia.org/wiki/File:Zh-s%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/so4ng.mp3` (送 sòng): [File:Zh-sòng.ogg](https://commons.wikimedia.org/wiki/File:Zh-s%C3%B2ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/sui1ra2n.mp3` (虽然 suīrán): [File:Zh-suīrán.ogg](https://commons.wikimedia.org/wiki/File:Zh-su%C4%ABr%C3%A1n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/sui4.mp3` (岁 suì): [File:Zh-suì.ogg](https://commons.wikimedia.org/wiki/File:Zh-su%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/suo3yi3.mp3` (所以 suǒyǐ): [File:Zh-suǒyǐ.ogg](https://commons.wikimedia.org/wiki/File:Zh-su%C7%92y%C7%90.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ta1.mp3` (他 tā, 它 tā, 她 tā): [File:Zh-tā.ogg](https://commons.wikimedia.org/wiki/File:Zh-t%C4%81.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ta1men.mp3` (他们 tāmen, 它们 tāmen, 她们 tāmen): [File:Zh-tāmen.ogg](https://commons.wikimedia.org/wiki/File:Zh-t%C4%81men.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ta2ng.mp3` (糖 táng): [File:Zh-táng.ogg](https://commons.wikimedia.org/wiki/File:Zh-t%C3%A1ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ta4iya2ng.mp3` (太阳 tàiyáng): [File:Zh-tàiyáng.ogg](https://commons.wikimedia.org/wiki/File:Zh-t%C3%A0iy%C3%A1ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/te2ng.mp3` (疼 téng): [File:Zh-téng.ogg](https://commons.wikimedia.org/wiki/File:Zh-t%C3%A9ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/te4bie2.mp3` (特别 tèbié): [File:Zh-tèbié.ogg](https://commons.wikimedia.org/wiki/File:Zh-t%C3%A8bi%C3%A9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ti1.mp3` (踢 tī): [File:Zh-tī.ogg](https://commons.wikimedia.org/wiki/File:Zh-t%C4%AB.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ti1ng.mp3` (听 tīng): [File:Zh-tīng.ogg](https://commons.wikimedia.org/wiki/File:Zh-t%C4%ABng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ti1ngjia4n.mp3` (听见 tīngjiàn): [File:Zh-tīngjiàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-t%C4%ABngji%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ti1ngshuo1.mp3` (听说 tīngshuō): [File:Zh-tīngshuō.ogg](https://commons.wikimedia.org/wiki/File:Zh-t%C4%ABngshu%C5%8D.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ti2.mp3` (题 tí): [File:Zh-tí.ogg](https://commons.wikimedia.org/wiki/File:Zh-t%C3%AD.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ti2ga1o.mp3` (提高 tígāo): [File:Zh-tígāo.ogg](https://commons.wikimedia.org/wiki/File:Zh-t%C3%ADg%C4%81o.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ti3ng.mp3` (挺 tǐng): [File:Zh-tǐng.ogg](https://commons.wikimedia.org/wiki/File:Zh-t%C7%90ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ti3yu4.mp3` (体育 tǐyù): [File:Zh-tǐyù.ogg](https://commons.wikimedia.org/wiki/File:Zh-t%C7%90y%C3%B9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/tia1n.mp3` (天 tiān): [File:Zh-tiān.ogg](https://commons.wikimedia.org/wiki/File:Zh-ti%C4%81n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/tia1nqi4.mp3` (天气 tiānqì): [File:Zh-tiānqì.ogg](https://commons.wikimedia.org/wiki/File:Zh-ti%C4%81nq%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/tia2n.mp3` (甜 tián): [File:Zh-tián.ogg](https://commons.wikimedia.org/wiki/File:Zh-ti%C3%A1n.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/tia2o.mp3` (条 tiáo): [File:Zh-tiáo.ogg](https://commons.wikimedia.org/wiki/File:Zh-ti%C3%A1o.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/tia4o.mp3` (跳 tiào): [File:Zh-tiào.ogg](https://commons.wikimedia.org/wiki/File:Zh-ti%C3%A0o.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/tia4owu3.mp3` (跳舞 tiàowǔ): [File:Zh-tiàowǔ.ogg](https://commons.wikimedia.org/wiki/File:Zh-ti%C3%A0ow%C7%94.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/to2ngshi4.mp3` (同事 tóngshì): [File:Zh-tóngshì.ogg](https://commons.wikimedia.org/wiki/File:Zh-t%C3%B3ngsh%C3%AC.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/to2ngxue2.mp3` (同学 tóngxué): [File:Zh-tóngxué.ogg](https://commons.wikimedia.org/wiki/File:Zh-t%C3%B3ngxu%C3%A9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/to2ngyi4.mp3` (同意 tóngyì): [File:Zh-tóngyì.ogg](https://commons.wikimedia.org/wiki/File:Zh-t%C3%B3ngy%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/to2u.mp3` (头 tóu): [File:Zh-tóu.ogg](https://commons.wikimedia.org/wiki/File:Zh-t%C3%B3u.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/to2ufa4.mp3` (头发 tóufa): [File:Cmn-tóufà.ogg](https://commons.wikimedia.org/wiki/File:Cmn-t%C3%B3uf%C3%A0.ogg), Yan, CC BY-SA 3.0 us
-- `audio/tu1ra2n.mp3` (突然 tūrán): [File:Zh-tūrán.ogg](https://commons.wikimedia.org/wiki/File:Zh-t%C5%ABr%C3%A1n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/tu2shu1gua3n.mp3` (图书馆 túshūguǎn): [File:Zh-túshūguǎn.ogg](https://commons.wikimedia.org/wiki/File:Zh-t%C3%BAsh%C5%ABgu%C7%8En.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/tui3.mp3` (腿 tuǐ): [File:Zh-tuǐ.ogg](https://commons.wikimedia.org/wiki/File:Zh-tu%C7%90.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/wa2n.mp3` (玩 wán, 完 wán): [File:Zh-wán.ogg](https://commons.wikimedia.org/wiki/File:Zh-w%C3%A1n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/wa2nche2ng.mp3` (完成 wánchéng): [File:Zh-wánchéng.ogg](https://commons.wikimedia.org/wiki/File:Zh-w%C3%A1nch%C3%A9ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/wa3n.mp3` (晚 wǎn, 碗 wǎn): [File:Zh-wǎn.ogg](https://commons.wikimedia.org/wiki/File:Zh-w%C7%8En.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/wa3nfa4n.mp3` (晚饭 wǎnfàn): [File:Zh-wǎnfàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-w%C7%8Enf%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/wa3ng.mp3` (往 wǎng): [File:Zh-wǎng.ogg](https://commons.wikimedia.org/wiki/File:Zh-w%C7%8Eng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/wa3ngqiu2.mp3` (网球 wǎngqiú): [File:Zh-wǎngqiú.oga](https://commons.wikimedia.org/wiki/File:Zh-w%C7%8Engqi%C3%BA.oga), Yue Tan, CC BY-SA 3.0 us
-- `audio/wa3nhui4.mp3` (晚会 wǎnhuì): [File:Zh-wǎnhuì.ogg](https://commons.wikimedia.org/wiki/File:Zh-w%C7%8Enhu%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/wa3nshang.mp3` (晚上 wǎnshang): [File:Zh-wǎnshang.ogg](https://commons.wikimedia.org/wiki/File:Zh-w%C7%8Enshang.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/wa4ibia1n.mp3` (外边 wàibian): [File:Zh-wàibiān.ogg](https://commons.wikimedia.org/wiki/File:Zh-w%C3%A0ibi%C4%81n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/wa4iguo2.mp3` (外国 wàiguó): [File:Zh-wàiguó.ogg](https://commons.wikimedia.org/wiki/File:Zh-w%C3%A0igu%C3%B3.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/wa4iyu3.mp3` (外语 wàiyǔ): [File:Zh-wàiyǔ.ogg](https://commons.wikimedia.org/wiki/File:Zh-w%C3%A0iy%C7%94.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/wa4ngji4.mp3` (忘记 wàngjì): [File:Zh-wàngjì.ogg](https://commons.wikimedia.org/wiki/File:Zh-w%C3%A0ngj%C3%AC.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/we2nhua4.mp3` (文化 wénhuà): [File:Zh-wénhuà.ogg](https://commons.wikimedia.org/wiki/File:Zh-w%C3%A9nhu%C3%A0.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- inline `REC["we4i"]` (喂 wèi, 位 wèi, 为 wèi): [File:Zh-wèi.ogg](https://commons.wikimedia.org/wiki/File:Zh-w%C3%A8i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/we4ile.mp3` (为了 wèile): [File:Zh-wèile.ogg](https://commons.wikimedia.org/wiki/File:Zh-w%C3%A8ile.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/we4ishe2nme.mp3` (为什么 wèi shénme): [File:Zh-wèishénme.ogg](https://commons.wikimedia.org/wiki/File:Zh-w%C3%A8ish%C3%A9nme.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/we4n.mp3` (问 wèn): [File:Zh-wèn.ogg](https://commons.wikimedia.org/wiki/File:Zh-w%C3%A8n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/we4nti2.mp3` (问题 wèntí): [File:Zh-wèntí.ogg](https://commons.wikimedia.org/wiki/File:Zh-w%C3%A8nt%C3%AD.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/wo3.mp3` (我 wǒ): [File:Zh-wǒ.ogg](https://commons.wikimedia.org/wiki/File:Zh-w%C7%92.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/wo3men.mp3` (我们 wǒmen): [File:Zh-wǒmen.ogg](https://commons.wikimedia.org/wiki/File:Zh-w%C7%92men.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/wu1zi.mp3` (屋子 wūzi): [File:Zh-wūzi.ogg](https://commons.wikimedia.org/wiki/File:Zh-w%C5%ABzi.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/wu3.mp3` (五 wǔ): [File:Zh-wǔ.ogg](https://commons.wikimedia.org/wiki/File:Zh-w%C7%94.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/wu3fa4n.mp3` (午饭 wǔfàn): [File:Zh-wǔfàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-w%C7%94f%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/xi1.mp3` (西 xī): [File:Zh-xī.ogg](https://commons.wikimedia.org/wiki/File:Zh-x%C4%AB.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/xi1gua1.mp3` (西瓜 xīguā): [File:Zh-xigua.ogg](https://commons.wikimedia.org/wiki/File:Zh-xigua.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/xi1n.mp3` (新 xīn): [File:Zh-xīn.ogg](https://commons.wikimedia.org/wiki/File:Zh-x%C4%ABn.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/xi1ngqi1.mp3` (星期 xīngqī): [File:Zh-xīngqī.ogg](https://commons.wikimedia.org/wiki/File:Zh-x%C4%ABngq%C4%AB.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/xi1ngqi1ri4.mp3` (星期日 xīngqīrì): [File:Zh-xīngqīrì.ogg](https://commons.wikimedia.org/wiki/File:Zh-x%C4%ABngq%C4%ABr%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/xi1nli3.mp3` (心里 xīnlǐ): [File:Zh-xinli.ogg](https://commons.wikimedia.org/wiki/File:Zh-xinli.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/xi1nnia2n.mp3` (新年 xīnnián): [File:Zh-xīnnián.ogg](https://commons.wikimedia.org/wiki/File:Zh-x%C4%ABnni%C3%A1n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/xi1nwe2n.mp3` (新闻 xīnwén): [File:Zh-xīnwén.ogg](https://commons.wikimedia.org/wiki/File:Zh-x%C4%ABnw%C3%A9n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/xi1nxia1n.mp3` (新鲜 xīnxiān): [File:Zh-xinxian.ogg](https://commons.wikimedia.org/wiki/File:Zh-xinxian.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/xi1wa4ng.mp3` (希望 xīwàng): [File:Zh-xīwàng.ogg](https://commons.wikimedia.org/wiki/File:Zh-x%C4%ABw%C3%A0ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/xi2gua4n.mp3` (习惯 xíguàn): [File:Zh-xíguàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-x%C3%ADgu%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- inline `REC["xi2ng"]` (行 xíng): [File:Zh-xíng.ogg](https://commons.wikimedia.org/wiki/File:Zh-x%C3%ADng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/xi3.mp3` (洗 xǐ): [File:Zh-xǐ.ogg](https://commons.wikimedia.org/wiki/File:Zh-x%C7%90.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/xi3huan.mp3` (喜欢 xǐhuan): [File:Zh-xǐhuan.ogg](https://commons.wikimedia.org/wiki/File:Zh-x%C7%90huan.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/xi3yi1ji1.mp3` (洗衣机 xǐyījī): [File:Zh-xiyiji.ogg](https://commons.wikimedia.org/wiki/File:Zh-xiyiji.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/xi3za3o.mp3` (洗澡 xǐzǎo): [File:Zh-xǐzǎo.ogg](https://commons.wikimedia.org/wiki/File:Zh-x%C7%90z%C7%8Eo.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/xi4n.mp3` (信 xìn): [File:Zh-xìn.ogg](https://commons.wikimedia.org/wiki/File:Zh-x%C3%ACn.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/xi4ng.mp3` (姓 xìng): [File:Zh-xìng.ogg](https://commons.wikimedia.org/wiki/File:Zh-x%C3%ACng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/xi4ngqu4.mp3` (兴趣 xìngqù): [File:Zh-xìngqù.ogg](https://commons.wikimedia.org/wiki/File:Zh-x%C3%ACngq%C3%B9.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/xia1n.mp3` (先 xiān): [File:Zh-xiān.ogg](https://commons.wikimedia.org/wiki/File:Zh-xi%C4%81n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/xia1ngjia1o.mp3` (香蕉 xiāngjiāo): [File:Zh-xiāngjiāo.ogg](https://commons.wikimedia.org/wiki/File:Zh-xi%C4%81ngji%C4%81o.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/xia1ngxi4n.mp3` (相信 xiāngxìn): [File:Zh-xiāngxìn.ogg](https://commons.wikimedia.org/wiki/File:Zh-xi%C4%81ngx%C3%ACn.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/xia1nsheng.mp3` (先生 xiānsheng): [File:Zh-xiānsheng.ogg](https://commons.wikimedia.org/wiki/File:Zh-xi%C4%81nsheng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/xia3ng.mp3` (想 xiǎng): [File:Zh-xiǎng.ogg](https://commons.wikimedia.org/wiki/File:Zh-xi%C7%8Eng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/xia3o.mp3` (小 xiǎo): [File:Zh-xiǎo.ogg](https://commons.wikimedia.org/wiki/File:Zh-xi%C7%8Eo.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/xia3oha2ir.mp3` (小孩儿 xiǎoháir): [File:Zh-xiǎoháir.ogg](https://commons.wikimedia.org/wiki/File:Zh-xi%C7%8Eoh%C3%A1ir.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/xia3oshi2.mp3` (小时 xiǎoshí): [File:Zh-xiǎoshí.ogg](https://commons.wikimedia.org/wiki/File:Zh-xi%C7%8Eosh%C3%AD.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/xia3oxi1n.mp3` (小心 xiǎoxīn): [File:Zh-xiaoxin.ogg](https://commons.wikimedia.org/wiki/File:Zh-xiaoxin.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/xia4.mp3` (下 xià): [File:Zh-xià.ogg](https://commons.wikimedia.org/wiki/File:Zh-xi%C3%A0.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/xia4ke4.mp3` (下课 xiàkè): [File:Zh-xiàkè.ogg](https://commons.wikimedia.org/wiki/File:Zh-xi%C3%A0k%C3%A8.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/xia4la2i.mp3` (下来 xiàlái): [File:Zh-xiàlái.ogg](https://commons.wikimedia.org/wiki/File:Zh-xi%C3%A0l%C3%A1i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/xia4nza4i.mp3` (现在 xiànzài): [File:Zh-xiànzài.ogg](https://commons.wikimedia.org/wiki/File:Zh-xi%C3%A0nz%C3%A0i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/xia4ozha3ng.mp3` (校长 xiàozhǎng): [File:Zh-xiàozhang.ogg](https://commons.wikimedia.org/wiki/File:Zh-xi%C3%A0ozhang.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/xia4qu4.mp3` (下去 xiàqù): [File:Zh-xiàqù.ogg](https://commons.wikimedia.org/wiki/File:Zh-xi%C3%A0q%C3%B9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/xia4tia1n.mp3` (夏天 xiàtiān): [File:Zh-xiàtiān.ogg](https://commons.wikimedia.org/wiki/File:Zh-xi%C3%A0ti%C4%81n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/xia4wu3.mp3` (下午 xiàwǔ): [File:Zh-xiàwǔ.ogg](https://commons.wikimedia.org/wiki/File:Zh-xi%C3%A0w%C7%94.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/xie1.mp3` (些 xiē): [File:Zh-xiē.ogg](https://commons.wikimedia.org/wiki/File:Zh-xi%C4%93.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/xie2.mp3` (鞋 xié): [File:Zh-xié.ogg](https://commons.wikimedia.org/wiki/File:Zh-xi%C3%A9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/xie3.mp3` (写 xiě): [File:Zh-xiě.ogg](https://commons.wikimedia.org/wiki/File:Zh-xi%C4%9B.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/xie4xie.mp3` (谢谢 xièxie): [File:Zh-xièxie.ogg](https://commons.wikimedia.org/wiki/File:Zh-xi%C3%A8xie.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/xiu1xi.mp3` (休息 xiūxi): [File:Zh-xiūxi.ogg](https://commons.wikimedia.org/wiki/File:Zh-xi%C5%ABxi.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/xu1ya4o.mp3` (需要 xūyào): [File:Zh-xūyào.ogg](https://commons.wikimedia.org/wiki/File:Zh-x%C5%ABy%C3%A0o.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/xua3n.mp3` (选 xuǎn): [File:Zh-xuǎn.oga](https://commons.wikimedia.org/wiki/File:Zh-xu%C7%8En.oga), Yue Tan, CC BY-SA 3.0 us
 - `audio/xua3nze2.mp3` (选择 xuǎnzé): [File:Zh-xuanzé.ogg](https://commons.wikimedia.org/wiki/File:Zh-xuanz%C3%A9.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/xue2.mp3` (学 xué): [File:Zh-xué.ogg](https://commons.wikimedia.org/wiki/File:Zh-xu%C3%A9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/xue2sheng.mp3` (学生 xuéshēng): [File:Zh-xuésheng.ogg](https://commons.wikimedia.org/wiki/File:Zh-xu%C3%A9sheng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/xue2xi2.mp3` (学习 xuéxí): [File:Zh-xuéxí.ogg](https://commons.wikimedia.org/wiki/File:Zh-xu%C3%A9x%C3%AD.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/xue2xia4o.mp3` (学校 xuéxiào): [File:Zh-xuéxiào.ogg](https://commons.wikimedia.org/wiki/File:Zh-xu%C3%A9xi%C3%A0o.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/xue3.mp3` (雪 xuě): [File:Zh-xuě.ogg](https://commons.wikimedia.org/wiki/File:Zh-xu%C4%9B.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ya1oqiu2.mp3` (要求 yāoqiú): [File:Zh-yāoqiú.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C4%81oqi%C3%BA.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ya2.mp3` (牙 yá): [File:Zh-yá.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C3%A1.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/ya2ng.mp3` (羊 yáng): [File:Zh-yáng.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C3%A1ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ya2nse4.mp3` (颜色 yánsè): [File:Zh-yánsè.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C3%A1ns%C3%A8.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ya3ng.mp3` (养 yǎng): [File:Zh-yǎng.oga](https://commons.wikimedia.org/wiki/File:Zh-y%C7%8Eng.oga), Yue Tan, CC BY-SA 3.0 us
-- `audio/ya3njing.mp3` (眼睛 yǎnjing): [File:Zh-yǎnjing.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C7%8Enjing.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ya4o.mp3` (要 yào, 药 yào): [File:Zh-yào.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C3%A0o.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ye2ye.mp3` (爷爷 yéye): [File:Zh-yéye.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C3%A9ye.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/ye3.mp3` (也 yě): [File:Zh-yě.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C4%9B.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ye4.mp3` (页 yè): [File:Zh-yè.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C3%A8.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yi1.mp3` (一 yī): [File:Zh-yī.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C4%AB.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/yi1bia1n.mp3` (一边 yìbiān): [File:Zh-yibian.ogg](https://commons.wikimedia.org/wiki/File:Zh-yibian.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/yi1fu.mp3` (衣服 yīfu): [File:Zh-yīfu.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C4%ABfu.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yi1n.mp3` (阴 yīn): [File:Zh-yīn.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C4%ABn.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yi1ngga1i.mp3` (应该 yīnggāi): [File:Zh-yīnggāi.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C4%ABngg%C4%81i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yi1nyue4.mp3` (音乐 yīnyuè): [File:Zh-yīnyuè.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C4%ABnyu%C3%A8.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yi1she1ng.mp3` (医生 yīshēng): [File:Zh-yīshēng.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C4%ABsh%C4%93ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yi1yua4n.mp3` (医院 yīyuàn): [File:Zh-yīyuàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C4%AByu%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yi2di4ng.mp3` (一定 yídìng): [File:Zh-yídìng.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C3%ADd%C3%ACng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yi2go4ng.mp3` (一共 yígòng): [File:Zh-yígòng.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C3%ADg%C3%B2ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yi2hui4r.mp3` (一会儿 yíhuìr): [File:Zh-yíhuìr.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C3%ADhu%C3%ACr.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yi2kua4ir.mp3` (一块儿 yíkuàir): [File:Zh-yíkuàir.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C3%ADku%C3%A0ir.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yi2nha2ng.mp3` (银行 yínháng): [File:Zh-yínháng.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C3%ADnh%C3%A1ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yi2ya4ng.mp3` (一样 yíyàng): [File:Zh-yíyàng.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C3%ADy%C3%A0ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yi3ho4u.mp3` (以后 yǐhòu): [File:Zh-yǐhòu.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C7%90h%C3%B2u.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yi3jing.mp3` (已经 yǐjīng): [File:Zh-yǐjing.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C7%90jing.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yi3ngxia3ng.mp3` (影响 yǐngxiǎng): [File:Zh-yǐngxiǎng.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C7%90ngxi%C7%8Eng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/yi3nlia4o.mp3` (饮料 yǐnliào): [File:Zh-yinliào.ogg](https://commons.wikimedia.org/wiki/File:Zh-yinli%C3%A0o.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/yi3qia2n.mp3` (以前 yǐqián): [File:Zh-yǐqián.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C7%90qi%C3%A1n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yi3we2i.mp3` (以为 yǐwéi): [File:Zh-yǐwéi.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C7%90w%C3%A9i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yi3zi.mp3` (椅子 yǐzi): [File:Zh-yǐzi.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C7%90zi.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yi4ba1n.mp3` (一般 yìbān): [File:Zh-yìbān.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C3%ACb%C4%81n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yi4dia3nr.mp3` (一点儿 yìdiǎnr): [File:Zh-yìdiǎnr.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C3%ACdi%C7%8Enr.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yi4qi3.mp3` (一起 yìqǐ): [File:Zh-yìqǐ.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C3%ACq%C7%90.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yi4si.mp3` (意思 yìsi): [File:Zh-yìsi.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C3%ACsi.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yi4xie1.mp3` (一些 yìxiē): [File:Zh-yìxiē.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C3%ACxi%C4%93.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yi4zhi2.mp3` (一直 yìzhí): [File:Zh-yìzhí.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C3%ACzh%C3%AD.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/yo2u.mp3` (游 yóu): [File:Zh-yóu.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C3%B3u.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/yo2uxi4.mp3` (游戏 yóuxì): [File:Zh-yóuxì.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C3%B3ux%C3%AC.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/yo2uyo3ng.mp3` (游泳 yóuyǒng): [File:Zh-yóuyǒng.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C3%B3uy%C7%92ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yo3u.mp3` (有 yǒu): [File:Zh-yǒu.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C7%92u.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yo3ude.mp3` (有的 yǒude): [File:Zh-yǒude.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C7%92ude.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yo3umi2ng.mp3` (有名 yǒumíng): [File:Zh-yǒumíng.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C7%92um%C3%ADng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yo3uxie1.mp3` (有些 yǒuxiē): [File:Zh-yǒuxiē.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C7%92uxi%C4%93.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yo3uyi4si.mp3` (有意思 yǒu yìsi): [File:Zh-yǒuyìsi.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C7%92uy%C3%ACsi.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yo4ng.mp3` (用 yòng): [File:Zh-yòng.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C3%B2ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yo4u.mp3` (右 yòu, 又 yòu): [File:Zh-yòu.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C3%B2u.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yu2.mp3` (鱼 yú): [File:Zh-yú.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C3%BA.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yu3.mp3` (雨 yǔ): [File:Zh-yǔ.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C7%94.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/yu3ma2oqiu2.mp3` (羽毛球 yǔmáoqiú): [File:Zh-yumáoqiú.ogg](https://commons.wikimedia.org/wiki/File:Zh-yum%C3%A1oqi%C3%BA.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/yu3ya2n.mp3` (语言 yǔyán): [File:Zh-yǔyán.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C7%94y%C3%A1n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yu4da4o.mp3` (遇到 yùdào): [File:Zh-yùdào.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C3%B9d%C3%A0o.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yu4ndo4ng.mp3` (运动 yùndòng): [File:Zh-yùndòng.ogg](https://commons.wikimedia.org/wiki/File:Zh-y%C3%B9nd%C3%B2ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yua2n.mp3` (元 yuán, 园 yuán, 员 yuán): [File:Zh-yuán.ogg](https://commons.wikimedia.org/wiki/File:Zh-yu%C3%A1n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yua3n.mp3` (远 yuǎn): [File:Zh-yuǎn.ogg](https://commons.wikimedia.org/wiki/File:Zh-yu%C7%8En.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yua4nyi4.mp3` (愿意 yuànyì): [File:Zh-yuànyì.ogg](https://commons.wikimedia.org/wiki/File:Zh-yu%C3%A0ny%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yue4.mp3` (月 yuè, 越 yuè): [File:Zh-yuè.ogg](https://commons.wikimedia.org/wiki/File:Zh-yu%C3%A8.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/yue4liang.mp3` (月亮 yuèliang): [File:Zh-yuèliang.ogg](https://commons.wikimedia.org/wiki/File:Zh-yu%C3%A8liang.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- inline `REC["za1ng"]` (脏 zāng): [File:Zh-zāng.ogg](https://commons.wikimedia.org/wiki/File:Zh-z%C4%81ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/za2nmen.mp3` (咱们 zánmen): [File:Zh-zánmen.ogg](https://commons.wikimedia.org/wiki/File:Zh-z%C3%A1nmen.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/za3o.mp3` (早 zǎo): [File:Zh-zǎo.ogg](https://commons.wikimedia.org/wiki/File:Zh-z%C7%8Eo.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/za3ofa4n.mp3` (早饭 zǎofàn): [File:Zh-zǎofàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-z%C7%8Eof%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/za4i.mp3` (再 zài, 在 zài): [File:Zh-zài.ogg](https://commons.wikimedia.org/wiki/File:Zh-z%C3%A0i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/za4ijia4n.mp3` (再见 zàijiàn): [File:Zh-zàijiàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-z%C3%A0iji%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ze3nme.mp3` (怎么 zěnme): [File:Zh-zěnme.ogg](https://commons.wikimedia.org/wiki/File:Zh-z%C4%9Bnme.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ze3nmeya4ng.mp3` (怎么样 zěnmeyàng): [File:Zh-zěnmeyàng.ogg](https://commons.wikimedia.org/wiki/File:Zh-z%C4%9Bnmey%C3%A0ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ze3nya4ng.mp3` (怎样 zěnyàng): [File:Zh-zěnyàng.ogg](https://commons.wikimedia.org/wiki/File:Zh-z%C4%9Bny%C3%A0ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/zha1ng.mp3` (张 zhāng): [File:Zh-zhāng.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C4%81ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/zha2oji2.mp3` (着急 zháojí): [File:Zh-zháojí.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C3%A1oj%C3%AD.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- inline `REC["zha3ng"]` (长 zhǎng): [File:Zh-zhǎng.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C7%8Eng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/zha3o.mp3` (找 zhǎo): [File:Zh-zhǎo.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C7%8Eo.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/zha4o.mp3` (照 zhào): [File:Zh-zhào.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C3%A0o.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/zha4ogu4.mp3` (照顾 zhàogù): [File:Zh-zhàogù.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C3%A0og%C3%B9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/zha4opia4n.mp3` (照片 zhàopiàn): [File:Zh-zhàopiàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C3%A0opi%C3%A0n.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/zha4oxia4ng.mp3` (照相 zhàoxiàng): [File:Zh-zhàoxiàng.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C3%A0oxi%C3%A0ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - inline `REC["zhe"]` (着 zhe): [File:Zh-zhe.ogg](https://commons.wikimedia.org/wiki/File:Zh-zhe.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/zhe1n.mp3` (真 zhēn): [File:Zh-zhēn.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C4%93n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/zhe4.mp3` (这 zhè): [File:Zh-zhè.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C3%A8.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/zhe4ge.mp3` (这个 zhège): [File:Zh-zhège.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C3%A8ge.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/zhe4li.mp3` (这里 zhèlǐ): [File:Zh-zhèli.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C3%A8li.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/zhe4me.mp3` (这么 zhème): [File:Zh-zhème.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C3%A8me.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/zhe4ng.mp3` (正 zhèng): [File:Zh-zhèng.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C3%A8ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/zhe4ngza4i.mp3` (正在 zhèngzài): [File:Zh-zhèngzài.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C3%A8ngz%C3%A0i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/zhe4xie1.mp3` (这些 zhèxiē): [File:Zh-zhèxiē.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C3%A8xi%C4%93.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/zhe4ya4ng.mp3` (这样 zhèyàng): [File:Zh-zhèyàng.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C3%A8y%C3%A0ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - inline `REC["zhi1"]` (只 zhī): [File:Zh-zhī.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C4%AB.ogg), Xudong Yang, CC BY 2.0
-- `audio/zhi1da4o.mp3` (知道 zhīdào): [File:Zh-zhīdào.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C4%ABd%C3%A0o.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- inline `REC["zhi3"]` (只 zhǐ, 纸 zhǐ): [File:Zh-zhǐ.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C7%90.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/zhi3shi4.mp3` (只是 zhǐshì): [File:Zh-zhishì.ogg](https://commons.wikimedia.org/wiki/File:Zh-zhish%C3%AC.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/zhi3ya4o.mp3` (只要 zhǐyào): [File:Zh-zhiyào.ogg](https://commons.wikimedia.org/wiki/File:Zh-zhiy%C3%A0o.ogg), Yue Tan, CC BY-SA 3.0 us
-- inline `REC["zho1ng"]` (中 zhōng): [File:Zh-zhōng.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C5%8Dng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/zho1ngjia1n.mp3` (中间 zhōngjiān): [File:Zh-zhōngjiān.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C5%8Dngji%C4%81n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/zho1ngwe2n.mp3` (中文 Zhōngwén): [File:Zh-zhōngwén.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C5%8Dngw%C3%A9n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/zho1ngwu3.mp3` (中午 zhōngwǔ): [File:Zh-zhōngwǔ.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C5%8Dngw%C7%94.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/zho1ngxue2.mp3` (中学 zhōngxué): [File:Zh-zhōngxué.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C5%8Dngxu%C3%A9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/zho1ngyu2.mp3` (终于 zhōngyú): [File:Zh-zhongyú.ogg](https://commons.wikimedia.org/wiki/File:Zh-zhongy%C3%BA.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/zho1u.mp3` (周 zhōu): [File:Zh-zhōu.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C5%8Du.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/zho1umo4.mp3` (周末 zhōumò): [File:Zh-zhoumò.ogg](https://commons.wikimedia.org/wiki/File:Zh-zhoum%C3%B2.ogg), Yue Tan, CC BY-SA 3.0 us
 - inline `REC["zho3ng"]` (种 zhǒng): [File:Zh-zhǒng.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C7%92ng.ogg), Yue Tan, CC BY 2.0 fr
-- `audio/zho4ngya4o.mp3` (重要 zhòngyào): [File:Zh-zhòngyào.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C3%B2ngy%C3%A0o.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/zhu3nbe4i.mp3` (准备 zhǔnbèi): [File:Zh-zhǔnbèi.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C7%94nb%C3%A8i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/zhu3ya4o.mp3` (主要 zhǔyào): [File:Zh-zhǔyào.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C7%94y%C3%A0o.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/zhu4.mp3` (住 zhù): [File:Zh-zhù.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C3%B9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/zhu4yi4.mp3` (注意 zhùyì): [File:Zh-zhùyì.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C3%B9y%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/zhuo1zi.mp3` (桌子 zhuōzi): [File:Zh-zhuōzi.ogg](https://commons.wikimedia.org/wiki/File:Zh-zhu%C5%8Dzi.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - inline `REC["zi"]` (子 zi): [File:Zh-bēizi.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C4%93izi.ogg), Wei Gao, Vion Nicolas (neutral syllable extracted from 杯子), CC BY 2.0 fr
-- `audio/zi4.mp3` (字 zì): [File:Zh-zì.ogg](https://commons.wikimedia.org/wiki/File:Zh-z%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/zi4dia3n.mp3` (字典 zìdiǎn): [File:Zh-zìdian.ogg](https://commons.wikimedia.org/wiki/File:Zh-z%C3%ACdian.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/zi4ji3.mp3` (自己 zìjǐ): [File:Zh-zìjǐ.ogg](https://commons.wikimedia.org/wiki/File:Zh-z%C3%ACj%C7%90.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/zi4xi2ngche1.mp3` (自行车 zìxíngchē): [File:Zh-zìxíngchē.ogg](https://commons.wikimedia.org/wiki/File:Zh-z%C3%ACx%C3%ADngch%C4%93.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/zo3ngshi4.mp3` (总是 zǒngshì): [File:Zh-zǒngshì.ogg](https://commons.wikimedia.org/wiki/File:Zh-z%C7%92ngsh%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/zo3u.mp3` (走 zǒu): [File:Zh-zǒu.ogg](https://commons.wikimedia.org/wiki/File:Zh-z%C7%92u.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/zu2qiu2.mp3` (足球 zúqiú): [File:Zh-zúqiú.ogg](https://commons.wikimedia.org/wiki/File:Zh-z%C3%BAqi%C3%BA.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/zui3.mp3` (嘴 zuǐ): [File:Zh-zuǐ.ogg](https://commons.wikimedia.org/wiki/File:Zh-zu%C7%90.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/zui4.mp3` (最 zuì): [File:Zh-zuì.ogg](https://commons.wikimedia.org/wiki/File:Zh-zu%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/zui4ha3o.mp3` (最好 zuìhǎo): [File:Zh-zuìhao.ogg](https://commons.wikimedia.org/wiki/File:Zh-zu%C3%AChao.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/zui4ho4u.mp3` (最后 zuìhòu): [File:Zh-zuìhòu.ogg](https://commons.wikimedia.org/wiki/File:Zh-zu%C3%ACh%C3%B2u.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/zui4ji4n.mp3` (最近 zuìjìn): [File:Zh-zuìjìn.ogg](https://commons.wikimedia.org/wiki/File:Zh-zu%C3%ACj%C3%ACn.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/zuo2tia1n.mp3` (昨天 zuótiān): [File:Zh-zuótiān.ogg](https://commons.wikimedia.org/wiki/File:Zh-zu%C3%B3ti%C4%81n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/zuo3.mp3` (左 zuǒ): [File:Zh-zuǒ.ogg](https://commons.wikimedia.org/wiki/File:Zh-zu%C7%92.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/zuo4.mp3` (坐 zuò, 做 zuò): [File:Zh-zuò.ogg](https://commons.wikimedia.org/wiki/File:Zh-zu%C3%B2.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/zuo4ye4.mp3` (作业 zuòyè): [File:Zh-zuòyè.ogg](https://commons.wikimedia.org/wiki/File:Zh-zu%C3%B2y%C3%A8.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 
-## Wikimedia Commons — Lingua Libre & extras (48)
+## Wikimedia Commons — Lingua Libre & extras (43)
 
-- `audio/bi1ng.mp3` (冰 bīng): [File:Zh-bing1.ogg](https://commons.wikimedia.org/wiki/File:Zh-bing1.ogg), Wikimedia Commons, CC BY-SA 2.0 uk
-- `audio/bi1ngji1li2ng.mp3` (冰激凌 bīngjīlíng): [File:LL-Q9192 (cmn)-CanonNi-冰激凌.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-CanonNi-%E5%86%B0%E6%BF%80%E5%87%8C.wav), CanonNi (Lingua Libre), CC0
 - `audio/bi1ngxia1ng.mp3` (冰箱 bīngxiāng): [File:LL-Q9192 (cmn)-CanonNi-冰箱.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-CanonNi-%E5%86%B0%E7%AE%B1.wav), CanonNi (Lingua Libre), CC0
 - `audio/bi3ji4.mp3` (笔记 bǐjì): [File:LL-Q9192 (cmn)-Luilui6666-笔记.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-Luilui6666-%E7%AC%94%E8%AE%B0.wav), Luilui6666 (Lingua Libre), CC BY-SA 4.0
 - `audio/bi3ji4be3n.mp3` (笔记本 bǐjìběn): [File:LL-Q9192 (cmn)-Luilui6666-笔记本.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-Luilui6666-%E7%AC%94%E8%AE%B0%E6%9C%AC.wav), Luilui6666 (Lingua Libre), CC BY-SA 4.0
@@ -729,13 +160,11 @@ Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 voca
 - `audio/go3u.mp3` (狗 gǒu): [File:LL-Q9192 (cmn)-Luilui6666-狗.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-Luilui6666-%E7%8B%97.wav), Luilui6666 (Lingua Libre), CC BY-SA 4.0
 - `audio/ha3ojiu3.mp3` (好久 hǎojiǔ): [File:LL-Q9192 (cmn)-Luilui6666-好久.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-Luilui6666-%E5%A5%BD%E4%B9%85.wav), Luilui6666 (Lingua Libre), CC BY-SA 4.0
 - `audio/ho2ngse4.mp3` (红色 hóngsè): [File:LL-Q9192 (cmn)-Luilui6666-红色.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-Luilui6666-%E7%BA%A2%E8%89%B2.wav), Luilui6666 (Lingua Libre), CC BY-SA 4.0
-- `audio/ho4utia1n.mp3` (后天 hòutiān): [File:Zh-hou4tian1.ogg](https://commons.wikimedia.org/wiki/File:Zh-hou4tian1.ogg), Wikimedia Commons, CC BY-SA 3.0
 - `audio/hua4jia1.mp3` (画家 huàjiā): [File:LL-Q9192 (cmn)-Luilui6666-画家.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-Luilui6666-%E7%94%BB%E5%AE%B6.wav), Luilui6666 (Lingua Libre), CC BY-SA 4.0
 - `audio/huo4.mp3` (或 huò): [File:LL-Q9192 (cmn)-Luilui6666-或.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-Luilui6666-%E6%88%96.wav), Luilui6666 (Lingua Libre), CC BY-SA 4.0
 - `audio/jia1re2n.mp3` (家人 jiārén): [File:LL-Q9192 (cmn)-Luilui6666-家人.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-Luilui6666-%E5%AE%B6%E4%BA%BA.wav), Luilui6666 (Lingua Libre), CC BY-SA 4.0
 - `audio/ka1iche1.mp3` (开车 kāichē): [File:LL-Q9192 (cmn)-Luilui6666-开车.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-Luilui6666-%E5%BC%80%E8%BD%A6.wav), Luilui6666 (Lingua Libre), CC BY-SA 4.0
 - `audio/ke4re2n.mp3` (客人 kèrén): [File:LL-Q9192 (cmn)-Luilui6666-客人.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-Luilui6666-%E5%AE%A2%E4%BA%BA.wav), Luilui6666 (Lingua Libre), CC BY-SA 4.0
-- `audio/kua4ngqua2nshui3.mp3` (矿泉水 kuàngquánshuǐ): [File:LL-Q9192 (cmn)-CanonNi-矿泉水.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-CanonNi-%E7%9F%BF%E6%B3%89%E6%B0%B4.wav), CanonNi (Lingua Libre), CC0
 - `audio/li3mia4n.mp3` (里面 lǐmiàn): [File:LL-Q9192 (cmn)-Luilui6666-里面.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-Luilui6666-%E9%87%8C%E9%9D%A2.wav), Luilui6666 (Lingua Libre), CC BY-SA 4.0
 - `audio/lv4cha2.mp3` (绿茶 lǜchá): [File:LL-Q9192 (cmn)-Luilui6666-绿茶.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-Luilui6666-%E7%BB%BF%E8%8C%B6.wav), Luilui6666 (Lingua Libre), CC BY-SA 4.0
 - `audio/na2nfa1ng.mp3` (南方 nánfāng): [File:LL-Q9192 (cmn)-Luilui6666-南方.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-Luilui6666-%E5%8D%97%E6%96%B9.wav), Luilui6666 (Lingua Libre), CC BY-SA 4.0
@@ -749,7 +178,6 @@ Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 voca
 - `audio/shu1dia4n.mp3` (书店 shūdiàn): [File:LL-Q9192 (cmn)-Luilui6666-书店.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-Luilui6666-%E4%B9%A6%E5%BA%97.wav), Luilui6666 (Lingua Libre), CC BY-SA 4.0
 - `audio/shuo1hua4.mp3` (说话 shuōhuà): [File:LL-Q9192 (cmn)-CanonNi-说话.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-CanonNi-%E8%AF%B4%E8%AF%9D.wav), CanonNi (Lingua Libre), CC0
 - `audio/wa4imia4n.mp3` (外面 wàimiàn): [File:LL-Q9192 (cmn)-Luilui6666-外面.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-Luilui6666-%E5%A4%96%E9%9D%A2.wav), Luilui6666 (Lingua Libre), CC BY-SA 4.0
-- `audio/we4ishe1ngjia1n.mp3` (卫生间 wèishēngjiān): [File:LL-Q9192 (cmn)-CanonNi-卫生间.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-CanonNi-%E5%8D%AB%E7%94%9F%E9%97%B4.wav), CanonNi (Lingua Libre), CC0
 - `audio/xi4nyo4ngka3.mp3` (信用卡 xìnyòngkǎ): [File:LL-Q9192 (cmn)-Luilui6666-信用卡.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-Luilui6666-%E4%BF%A1%E7%94%A8%E5%8D%A1.wav), Luilui6666 (Lingua Libre), CC BY-SA 4.0
 - `audio/xia4_yu3.mp3` (下雨 xià yǔ): [File:LL-Q9192 (cmn)-CanonNi-下雨.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-CanonNi-%E4%B8%8B%E9%9B%A8.wav), CanonNi (Lingua Libre), CC0
 - `audio/xia4ba1n.mp3` (下班 xiàbān): [File:LL-Q9192 (cmn)-Luilui6666-下班.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-Luilui6666-%E4%B8%8B%E7%8F%AD.wav), Luilui6666 (Lingua Libre), CC BY-SA 4.0
@@ -761,204 +189,776 @@ Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 voca
 - `audio/zho1ngguo2.mp3` (中国 Zhōngguó): [File:LL-Q9192 (cmn)-Luilui6666-中国.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-Luilui6666-%E4%B8%AD%E5%9B%BD.wav), Luilui6666 (Lingua Libre), CC BY-SA 4.0
 - `audio/zuo3bian.mp3` (左边 zuǒbian): [File:LL-Q9192 (cmn)-Luilui6666-左边.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-Luilui6666-%E5%B7%A6%E8%BE%B9.wav), Luilui6666 (Lingua Libre), CC BY-SA 4.0
 
-## Qwen3-TTS 1.7B CustomVoice (196)
+## Qwen3-TTS 1.7B CustomVoice (768)
 
+- `audio/a1nji4ng.mp3` (安静 ānjìng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/a3i.mp3` (矮 ǎi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/a4i.mp3` (爱 ài): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/a4iren.mp3` (爱人 àiren): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ba1.mp3` (八 bā): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ba1n.mp3` (班 bān, 搬 bān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ba1ng.mp3` (帮 bāng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ba1ngzhu4.mp3` (帮助 bāngzhù): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ba1nji2.mp3` (班级 bānjí): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ba1njia1.mp3` (搬家 bānjiā): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ba2ise4.mp3` (白色 báisè): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ba2itia1n.mp3` (白天 báitiān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ba3.mp3` (把 bǎ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ba3i.mp3` (百 bǎi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ba3o.mp3` (饱 bǎo): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ba4ba.mp3` (爸爸 bàba): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ba4n.mp3` (半 bàn, 办 bàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ba4nfa3.mp3` (办法 bànfǎ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ba4ngo1ngshi4.mp3` (办公室 bàngōngshì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ba4ntia1n.mp3` (半天 bàntiān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/be1izi.mp3` (杯子 bēizi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/be3i.mp3` (北 běi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/be3n.mp3` (本 běn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/be3nzi.mp3` (本子 běnzi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/be4i.mp3` (被 bèi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/bi1ng.mp3` (冰 bīng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/bi1ngji1li2ng.mp3` (冰激凌 bīngjīlíng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/bi3.mp3` (比 bǐ, 笔 bǐ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/bi3jia4o.mp3` (比较 bǐjiào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/bi3sa4i.mp3` (比赛 bǐsài): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/bi4ng.mp3` (病 bìng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/bi4ngre2n.mp3` (病人 bìngrén): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/bi4xu1.mp3` (必须 bìxū): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/bia1n.mp3` (边 biān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/bia3oya3n.mp3` (表演 biǎoyǎn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/bia4n.mp3` (变 biàn, 遍 biàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/bia4nche2ng.mp3` (变成 biànchéng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/bia4nhua4.mp3` (变化 biànhuà): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- inline `REC["bie2"]` (别 bié): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/bie2de.mp3` (别的 biéde): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/bie2re2n.mp3` (别人 biérén): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/bu2cuo4.mp3` (不错 búcuò): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/bu2da4n.mp3` (不但 búdàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/bu2jia4n.mp3` (不见 bújiàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/bu2ya4o.mp3` (不要 búyào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/bu2yo4ng.mp3` (不用 búyòng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/bu4.mp3` (不 bù): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/bu4jiu3.mp3` (不久 bùjiǔ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/bu4to2ng.mp3` (不同 bù tóng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/bu4xi2ng.mp3` (不行 bùxíng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ca1njia1.mp3` (参加 cānjiā): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ca2i.mp3` (才 cái): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ca3o.mp3` (草 cǎo): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ca3odi4.mp3` (草地 cǎodì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ca4i.mp3` (菜 cài): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ce2ng.mp3` (层 céng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/cha1oshi4.mp3` (超市 chāoshì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/cha2.mp3` (茶 chá, 查 chá): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- inline `REC["cha2ng"]` (长 cháng, 尝 cháng, 常 cháng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/cha2ng_jia4n.mp3` (常见 cháng jiàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/cha2ng_yo4ng.mp3` (常用 cháng yòng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/cha2ngcha2ng.mp3` (常常 chángcháng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- inline `REC["cha4"]` (差 chà): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/che1.mp3` (车 chē): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/che1zha4n.mp3` (车站 chēzhàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/che2ngji4.mp3` (成绩 chéngjì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/che2ngshi4.mp3` (城市 chéngshì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/chi1.mp3` (吃 chī): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/chi2da4o.mp3` (迟到 chídào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/chu1.mp3` (出 chū): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/chu1fa1.mp3` (出发 chūfā): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/chu1guo2.mp3` (出国 chūguó): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/chu1la2i.mp3` (出来 chūlái): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/chu1me2n.mp3` (出门 chūmén): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/chu1ntia1n.mp3` (春天 chūntiān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/chu1qu4.mp3` (出去 chūqù): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/chu1yua4n.mp3` (出院 chūyuàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/chu1zho1ng.mp3` (初中 chūzhōng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/chu2le.mp3` (除了 chúle): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/chua1n.mp3` (穿 chuān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/chua2n.mp3` (船 chuán): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/chua2ng.mp3` (床 chuáng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ci2.mp3` (词 cí): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ci2dia3n.mp3` (词典 cídiǎn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ci4.mp3` (次 cì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/co1ngmi2ng.mp3` (聪明 cōngmíng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/co2ng.mp3` (从 cóng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/co2ngxia3o.mp3` (从小 cóngxiǎo): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/cuo4.mp3` (错 cuò): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/da1ngra2n.mp3` (当然 dāngrán): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/da3.mp3` (打 dǎ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/da3che1.mp3` (打车 dǎchē): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/da3ka1i.mp3` (打开 dǎkāi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/da3sua4n.mp3` (打算 dǎsuàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/da4.mp3` (大 dà): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/da4ga4i.mp3` (大概 dàgài): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/da4i.mp3` (带 dài): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/da4jia1.mp3` (大家 dàjiā): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/da4nshi4.mp3` (但是 dànshì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/da4o.mp3` (到 dào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/da4ren.mp3` (大人 dàren): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/da4xia3o.mp3` (大小 dàxiǎo): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/da4xio2ngma1o.mp3` (大熊猫 dàxióngmāo): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/da4xue2.mp3` (大学 dàxué): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/da4xue2she1ng.mp3` (大学生 dàxuéshēng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/de1ng.mp3` (灯 dēng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- inline `REC["de2"]` (得 dé): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/de2da4o.mp3` (得到 dédào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/de2fe1n.mp3` (得分 défēn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/de3ng.mp3` (等 děng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/dehua4.mp3` (的话 dehuà): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- inline `REC["di4"]` (第 dì, 地 dì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/di4di.mp3` (弟弟 dìdi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/di4fang.mp3` (地方 dìfang): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/dia3n.mp3` (点 diǎn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/dia4n.mp3` (店 diàn, 电 diàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/dia4nhua4.mp3` (电话 diànhuà): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/dia4nshi4.mp3` (电视 diànshì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/dia4nyi3ng.mp3` (电影 diànyǐng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/dia4nyi3ngyua4n.mp3` (电影院 diànyǐngyuàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/dia4nzi3shu1.mp3` (电子书 diànzǐshū): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/diu1.mp3` (丢 diū): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/do1ng.mp3` (东 dōng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/do1ngbe3i.mp3` (东北 dōngběi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/do1ngfa1ng.mp3` (东方 dōngfāng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/do1ngna2n.mp3` (东南 dōngnán): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/do1ngtia1n.mp3` (冬天 dōngtiān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/do1ngxi.mp3` (东西 dōngxi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- inline `REC["do1u"]` (都 dōu): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/do3ng.mp3` (懂 dǒng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/do3ngde.mp3` (懂得 dǒngde): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/do4ng.mp3` (动 dòng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/do4ngwu4.mp3` (动物 dòngwù): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/do4ngwu4yua2n.mp3` (动物园 dòngwùyuán): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/du2.mp3` (读 dú): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/du2shu1.mp3` (读书 dúshū): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/dua3n.mp3` (短 duǎn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/dua3nku4.mp3` (短裤 duǎnkù): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/dua4n.mp3` (段 duàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/dua4nlia4n.mp3` (锻炼 duànliàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/dui4.mp3` (对 duì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/dui4buqi3.mp3` (对不起 duìbuqǐ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/duo1.mp3` (多 duō): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/duo1shao.mp3` (多少 duōshao): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/e2rqie3.mp3` (而且 érqiě): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/e2rzi.mp3` (儿子 érzi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/e3rji1.mp3` (耳机 ěrjī): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/e4.mp3` (饿 è): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/e4r.mp3` (二 èr): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- inline `REC["fa1"]` (发 fā): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/fa1ngbia4n.mp3` (方便 fāngbiàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/fa1ngbia4nmia4n.mp3` (方便面 fāngbiànmiàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/fa1ngfa3.mp3` (方法 fāngfǎ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/fa1ngxia4ng.mp3` (方向 fāngxiàng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/fa1sha1o.mp3` (发烧 fāshāo): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/fa1she1ng.mp3` (发生 fāshēng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/fa1xia4n.mp3` (发现 fāxiàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/fa1zha3n.mp3` (发展 fāzhǎn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/fa2ngjia1n.mp3` (房间 fángjiān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/fa2ngzi.mp3` (房子 fángzi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/fa4n.mp3` (饭 fàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/fa4ndia4n.mp3` (饭店 fàndiàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/fa4ng.mp3` (放 fàng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/fa4ngjia4.mp3` (放假 fàngjià): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/fa4ngxue2.mp3` (放学 fàngxué): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/fe1i.mp3` (飞 fēi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/fe1icha2ng.mp3` (非常 fēicháng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/fe1iji1.mp3` (飞机 fēijī): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- inline `REC["fe1n"]` (分 fēn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/fe1ng.mp3` (风 fēng, 封 fēng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/fe1nzho1ng.mp3` (分钟 fēnzhōng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/fu1qi1.mp3` (夫妻 fūqī): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/fu2wu4.mp3` (服务 fúwù): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/fu4ji4n.mp3` (附近 fùjìn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/fu4xi2.mp3` (复习 fùxí): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ga1i.mp3` (该 gāi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ga1ng.mp3` (刚 gāng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ga1ngca2i.mp3` (刚才 gāngcái): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ga1nji4ng.mp3` (干净 gānjìng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ga1o.mp3` (高 gāo): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ga1otie3.mp3` (高铁 gāotiě): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ga1oxi4ng.mp3` (高兴 gāoxìng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ga1ozho1ng.mp3` (高中 gāozhōng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ga3n_xi4ngqu4.mp3` (感兴趣 gǎn xìngqù): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ga3nda4o.mp3` (感到 gǎndào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ga3nma4o.mp3` (感冒 gǎnmào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - inline `REC["ga4n"]` (干 gàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ga4osu.mp3` (告诉 gàosu): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ge1ge.mp3` (哥哥 gēge): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ge1n.mp3` (跟 gēn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- inline `REC["ge3i"]` (给 gěi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ge4.mp3` (个 gè): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- inline `REC["ge4ng"]` (更 gèng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/go1ngji1n.mp3` (公斤 gōngjīn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/go1ngjia1oche1.mp3` (公交车 gōngjiāochē): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/go1ngyua2n.mp3` (公园 gōngyuán): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/go1ngzuo4.mp3` (工作 gōngzuò): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/go1ngzuo4ri4.mp3` (工作日 gōngzuòrì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/gu4shi.mp3` (故事 gùshi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/gua1.mp3` (刮 guā): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/gua1n.mp3` (关 guān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/gua1nji1.mp3` (关机 guānjī): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/gua1nxi.mp3` (关系 guānxì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/gua1nxi1n.mp3` (关心 guānxīn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/gua1nzhu4.mp3` (关注 guānzhù): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/gui4.mp3` (贵 guì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - inline `REC["guo"]` (过 guo): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, neutral syllable from 去过), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/guo2.mp3` (国 guó): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/guo2jia1.mp3` (国家 guójiā): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- inline `REC["guo4"]` (过 guò): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/guo4jie2.mp3` (过节 guòjié): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/guo4la2i.mp3` (过来 guòlái): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/guo4nia2n.mp3` (过年 guònián): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/guo4qu4.mp3` (过去 guòqù): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- inline `REC["ha2i"]` (还 hái): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ha2ishi4.mp3` (还是 háishi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ha2izi.mp3` (孩子 háizi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ha3i.mp3` (海 hǎi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- inline `REC["ha3o"]` (好 hǎo): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ha3ochi1.mp3` (好吃 hǎochī): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ha3oduo1.mp3` (好多 hǎoduō): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ha3oka4n.mp3` (好看 hǎokàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ha3oti1ng.mp3` (好听 hǎotīng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ha3owa2nr.mp3` (好玩儿 hǎowánr): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ha3oxia4ng.mp3` (好像 hǎoxiàng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ha4nyu3.mp3` (汉语 Hànyǔ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ha4nzi4.mp3` (汉字 Hànzì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ha4o.mp3` (号 hào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/he1.mp3` (喝 hē): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/he1iba3n.mp3` (黑板 hēibǎn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/he1ise4.mp3` (黑色 hēisè): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- inline `REC["he2"]` (和 hé, 河 hé): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/he2shi4.mp3` (合适 héshì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/he3n.mp3` (很 hěn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ho2ng_lv4de1ng.mp3` (红绿灯 hóng-lǜdēng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ho2ngcha2.mp3` (红茶 hóngchá): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ho4u.mp3` (后 hòu): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ho4umia4n.mp3` (后面 hòumiàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ho4unia2n.mp3` (后年 hòunián): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ho4utia1n.mp3` (后天 hòutiān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/hua1.mp3` (花 huā): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/hua1nyi2ng.mp3` (欢迎 huānyíng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/hua2ngse4.mp3` (黄色 huángsè): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/hua4.mp3` (画 huà): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/hua4i.mp3` (坏 huài): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/hua4n.mp3` (换 huàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/hui2.mp3` (回 huí): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/hui2da2.mp3` (回答 huídá): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/hui2la2i.mp3` (回来 huílái): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/hui2qu4.mp3` (回去 huíqù): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- inline `REC["hui4"]` (会 huì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/huo3che1.mp3` (火车 huǒchē): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/huo4zhe3.mp3` (或者 huòzhě): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ji1.mp3` (鸡 jī): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ji1cha3ng.mp3` (机场 jīchǎng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ji1da4n.mp3` (鸡蛋 jīdàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ji1hui4.mp3` (机会 jīhuì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ji1n.mp3` (斤 jīn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ji1ngcha2ng.mp3` (经常 jīngcháng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ji1ngguo4.mp3` (经过 jīngguò): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ji1nnia2n.mp3` (今年 jīnnián): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ji1ntia1n.mp3` (今天 jīntiān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ji1pia4o.mp3` (机票 jīpiào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ji2.mp3` (极 jí, 急 jí): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ji3.mp3` (几 jǐ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ji4.mp3` (记 jì, 季 jì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ji4n.mp3` (进 jìn, 近 jìn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ji4nla2i.mp3` (进来 jìnlái): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ji4nqu4.mp3` (进去 jìnqù): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/jia1.mp3` (家 jiā, 加 jiā): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- inline `REC["jia1n"]` (间 jiān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/jia1nchi2.mp3` (坚持 jiānchí): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- inline `REC["jia1o"]` (教 jiāo): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/jia3ncha2.mp3` (检查 jiǎnchá): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/jia3nda1n.mp3` (简单 jiǎndān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/jia3ng.mp3` (讲 jiǎng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/jia3npia4o.mp3` (检票 jiǎnpiào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- inline `REC["jia3o"]` (角 jiǎo, 脚 jiǎo): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/jia3ozi.mp3` (饺子 jiǎozi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/jia4n.mp3` (见 jiàn, 件 jiàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/jia4nka1ng.mp3` (健康 jiànkāng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/jia4nmia4n.mp3` (见面 jiànmiàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/jia4o.mp3` (叫 jiào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/jia4oshi4.mp3` (教室 jiàoshì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/jia4qi1.mp3` (假期 jiàqī): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/jie1.mp3` (接 jiē, 街 jiē): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/jie2.mp3` (节 jié): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/jie2mu4.mp3` (节目 jiémù): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/jie2ri4.mp3` (节日 jiérì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/jie2shu4.mp3` (结束 jiéshù): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/jie3jie.mp3` (姐姐 jiějie): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/jie3jue2.mp3` (解决 jiějué): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/jie3me4i.mp3` (姐妹 jiěmèi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/jie4.mp3` (借 jiè): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/jie4sha4o.mp3` (介绍 jièshào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/jiu3.mp3` (九 jiǔ, 久 jiǔ, 酒 jiǔ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/jiu3dia4n.mp3` (酒店 jiǔdiàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/jiu4.mp3` (就 jiù, 旧 jiù): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ju4.mp3` (句 jù): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ju4zi.mp3` (句子 jùzi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/jue2de.mp3` (觉得 juéde): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/jue2di4ng.mp3` (决定 juédìng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ka1fe1i.mp3` (咖啡 kāfēi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ka1i.mp3` (开 kāi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ka1ihua1.mp3` (开花 kāihuā): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ka1ihui4.mp3` (开会 kāihuì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ka1iji1.mp3` (开机 kāijī): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ka1ishi3.mp3` (开始 kāishǐ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ka1ixue2.mp3` (开学 kāixué): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ka3oshi4.mp3` (考试 kǎoshì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - inline `REC["ka4n"]` (看 kàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ka4nbi4ng.mp3` (看病 kànbìng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ka4njia4n.mp3` (看见 kànjiàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ka4nla2i.mp3` (看来 kànlái): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ke3.mp3` (可 kě, 渴 kě): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ke3ne2ng.mp3` (可能 kěnéng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ke3shi4.mp3` (可是 kěshì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ke3yi3.mp3` (可以 kěyǐ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ke4.mp3` (课 kè, 刻 kè): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ke4be3n.mp3` (课本 kèběn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ke4we2n.mp3` (课文 kèwén): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ko1ngtia2o.mp3` (空调 kōngtiáo): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ko3u.mp3` (口 kǒu): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ku1.mp3` (哭 kū): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/kua4i.mp3` (块 kuài, 快 kuài): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/kua4iya4o.mp3` (快要 kuàiyào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/kua4ngqua2nshui3.mp3` (矿泉水 kuàngquánshuǐ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/la2i.mp3` (来 lái): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/la2n.mp3` (蓝 lán): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/la2nqiu2.mp3` (篮球 lánqiú): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/la3o.mp3` (老 lǎo): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/la3ore2n.mp3` (老人 lǎorén): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/la3oshi1.mp3` (老师 lǎoshī): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/le3ng.mp3` (冷 lěng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/le4i.mp3` (累 lèi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/li2.mp3` (离 lí): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/li2ka1i.mp3` (离开 líkāi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/li2ng.mp3` (零 líng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/li3.mp3` (里 lǐ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/li3wu4.mp3` (礼物 lǐwù): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/li4shi3.mp3` (历史 lìshǐ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/lia2ngkuai.mp3` (凉快 liángkuai): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/lia2otia1nr.mp3` (聊天儿 liáotiānr): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/lia3n.mp3` (脸 liǎn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/lia3ng.mp3` (两 liǎng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/lia3ojie3.mp3` (了解 liǎojiě): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/lia4ng.mp3` (辆 liàng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/liu2xue2she1ng.mp3` (留学生 liúxuéshēng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/liu4.mp3` (六 liù): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/lo2u.mp3` (楼 lóu): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/lo2uti1.mp3` (楼梯 lóutī): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/lu4.mp3` (路 lù): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/lu4bia1n.mp3` (路边 lùbiān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/lu4ko3u.mp3` (路口 lùkǒu): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/lu4shang.mp3` (路上 lùshang): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/lv4se4.mp3` (绿色 lǜsè): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ma1ma.mp3` (妈妈 māma): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ma2ng.mp3` (忙 máng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ma2o.mp3` (毛 máo): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ma3.mp3` (马 mǎ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ma3i.mp3` (买 mǎi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ma3lu4.mp3` (马路 mǎlù): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ma3nyi4.mp3` (满意 mǎnyì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ma3sha4ng.mp3` (马上 mǎshàng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ma4i.mp3` (卖 mài): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ma4n.mp3` (慢 màn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/me2igua1nxi.mp3` (没关系 méi guānxi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/me2ishi4.mp3` (没事 méishì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/me2iyi4si.mp3` (没意思 méi yìsi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/me2iyo3u.mp3` (没有 méiyǒu): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/me2n.mp3` (门 mén): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/me2nko3u.mp3` (门口 ménkǒu): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/me2npia4o.mp3` (门票 ménpiào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/me3i.mp3` (每 měi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/me4imei.mp3` (妹妹 mèimei): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/mi2ngbai.mp3` (明白 míngbai): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/mi2ngda1n.mp3` (名单 míngdān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/mi2ngnia2n.mp3` (明年 míngnián): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/mi2ngre2n.mp3` (名人 míngrén): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/mi2ngtia1n.mp3` (明天 míngtiān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/mi2ngzi.mp3` (名字 míngzi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/mi3.mp3` (米 mǐ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/mi3fa4n.mp3` (米饭 mǐfàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/mia4nba1o.mp3` (面包 miànbāo): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/mia4nqia2n.mp3` (面前 miànqián): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/mia4ntia2or.mp3` (面条儿 miàntiáor): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/na2.mp3` (拿 ná): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- inline `REC["na2n"]` (男 nán, 南 nán, 难 nán): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/na2nha2ir.mp3` (男孩儿 nánháir): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/na2npe2ngyou.mp3` (男朋友 nánpéngyou): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/na2nre2n.mp3` (男人 nánrén): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/na2nshe1ng.mp3` (男生 nánshēng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/na2nti1ng.mp3` (难听 nántīng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/na2nti2.mp3` (难题 nántí): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/na3.mp3` (哪 nǎ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/na3ge.mp3` (哪个 nǎge): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/na3icha2.mp3` (奶茶 nǎichá): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/na3li3.mp3` (哪里 nǎlǐ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/na3r.mp3` (哪儿 nǎr): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/na3xie1.mp3` (哪些 nǎxiē): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/na4.mp3` (那 nà): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/na4bia1n.mp3` (那边 nàbiān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/na4ge.mp3` (那个 nàge): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/na4li.mp3` (那里 nàlǐ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/na4me.mp3` (那么 nàme): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/na4r.mp3` (那儿 nàr): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/na4xie1.mp3` (那些 nàxiē): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/na4ya4ng.mp3` (那样 nàyàng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ne2ng.mp3` (能 néng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ni2n.mp3` (您 nín): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ni3.mp3` (你 nǐ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ni3men.mp3` (你们 nǐmen): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/nia2n.mp3` (年 nián): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/nia2nji2.mp3` (年级 niánjí): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/nia2nqi1ng.mp3` (年轻 niánqīng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/niu2.mp3` (牛 niú): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/niu2na3i.mp3` (牛奶 niúnǎi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/nu3li4.mp3` (努力 nǔlì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/nv3.mp3` (女 nǚ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/nv3e2r.mp3` (女儿 nǚ’ér): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/nv3ha2ir.mp3` (女孩儿 nǚháir): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/nv3pe2ngyou.mp3` (女朋友 nǚpéngyou): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/nv3she1ng.mp3` (女生 nǚshēng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/pa1izha4o.mp3` (拍照 pāizhào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/pa2.mp3` (爬 pá): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/pa2ngbia1n.mp3` (旁边 pángbiān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/pa3o.mp3` (跑 pǎo): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/pa3obu4.mp3` (跑步 pǎobù): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/pa4.mp3` (怕 pà): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/pe2ngyou.mp3` (朋友 péngyou): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/pi2jiu3.mp3` (啤酒 píjiǔ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/pi2ngguo3.mp3` (苹果 píngguǒ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/pia2nyi.mp3` (便宜 piányi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/pia4o.mp3` (票 piào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/pia4oliang.mp3` (漂亮 piàoliang): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/qi1.mp3` (七 qī): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/qi1ngchu.mp3` (清楚 qīngchu): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/qi2.mp3` (骑 qí): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/qi2ng.mp3` (晴 qíng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/qi3.mp3` (起 qǐ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/qi3chua2ng.mp3` (起床 qǐchuáng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/qi3la2i.mp3` (起来 qǐlái): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/qi3ng.mp3` (请 qǐng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/qi3ngjia4.mp3` (请假 qǐngjià): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/qi3ngwe4n.mp3` (请问 qǐngwèn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/qi4che1.mp3` (汽车 qìchē): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/qia1n.mp3` (千 qiān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/qia1nbi3.mp3` (铅笔 qiānbǐ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/qia2n.mp3` (前 qián, 钱 qián): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/qia2nnia2n.mp3` (前年 qiánnián): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/qia2ntia1n.mp3` (前天 qiántiān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/qiu1tia1n.mp3` (秋天 qiūtiān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/qiu2.mp3` (球 qiú): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/qiu2cha3ng.mp3` (球场 qiúchǎng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/qu4.mp3` (去 qù): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/qu4nia2n.mp3` (去年 qùnián): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ra2nho4u.mp3` (然后 ránhòu): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ra4ng.mp3` (让 ràng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/re2n.mp3` (人 rén): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/re4.mp3` (热 rè): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/re4nde.mp3` (认得 rènde): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/re4nshi.mp3` (认识 rènshi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/re4nwe2i.mp3` (认为 rènwéi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/re4nzhe1n.mp3` (认真 rènzhēn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/re4qi2ng.mp3` (热情 rèqíng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ri4.mp3` (日 rì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ro2ngyi4.mp3` (容易 róngyì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ro4u.mp3` (肉 ròu): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/sa1n.mp3` (三 sān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/sha1n.mp3` (山 shān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/sha1ngcha3ng.mp3` (商场 shāngchǎng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/sha1ngdia4n.mp3` (商店 shāngdiàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- inline `REC["sha3o"]` (少 shǎo): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/sha4ng.mp3` (上 shàng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/sha4ngke4.mp3` (上课 shàngkè): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/sha4ngla2i.mp3` (上来 shànglái): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/sha4ngqu4.mp3` (上去 shàngqù): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/sha4ngwu3.mp3` (上午 shàngwǔ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/sha4ngxue2.mp3` (上学 shàngxué): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/sha4ngyi1.mp3` (上衣 shàngyī): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/she1nbia1n.mp3` (身边 shēnbiān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/she1ng.mp3` (声 shēng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/she1nga1o.mp3` (身高 shēngāo): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/she1nghuo2.mp3` (生活 shēnghuó): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/she1ngri.mp3` (生日 shēngrì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/she1ngyi1n.mp3` (声音 shēngyīn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/she1nti3.mp3` (身体 shēntǐ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/she2nme.mp3` (什么 shénme): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- inline `REC["shei2"]` (谁 shéi/shuí): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/shi2.mp3` (十 shí, 时 shí): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/shi2hou.mp3` (时候 shíhou): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/shi2jia1n.mp3` (时间 shíjiān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/shi4.mp3` (事 shì, 是 shì, 市 shì, 试 shì, 室 shì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/shi4jie4.mp3` (世界 shìjiè): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/shi4qing.mp3` (事情 shìqing): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/sho1u.mp3` (收 shōu): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/sho1uda4o.mp3` (收到 shōudào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/sho3u.mp3` (手 shǒu): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/sho3ubia3o.mp3` (手表 shǒubiǎo): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/shu1.mp3` (书 shū): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/shu1ba1o.mp3` (书包 shūbāo): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/shu1fu.mp3` (舒服 shūfu): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/shu4.mp3` (树 shù): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/shu4xue2.mp3` (数学 shùxué): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/shua1ng.mp3` (双 shuāng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/shui3.mp3` (水 shuǐ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/shui3guo3.mp3` (水果 shuǐguǒ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/shui3pi2ng.mp3` (水平 shuǐpíng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/shui4.mp3` (睡 shuì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/shui4jia4o.mp3` (睡觉 shuìjiào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/shuo1.mp3` (说 shuō): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/si4.mp3` (四 sì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/si4ji4.mp3` (四季 sìjì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/so4ng.mp3` (送 sòng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/sui1ra2n.mp3` (虽然 suīrán): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/sui4.mp3` (岁 suì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/suo3yi3.mp3` (所以 suǒyǐ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ta1.mp3` (他 tā, 它 tā, 她 tā): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ta1men.mp3` (他们 tāmen, 它们 tāmen, 她们 tāmen): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ta2ng.mp3` (糖 táng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ta4i.mp3` (太 tài): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ta4iya2ng.mp3` (太阳 tàiyáng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/te2ng.mp3` (疼 téng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/te4bie2.mp3` (特别 tèbié): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ti1.mp3` (踢 tī): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ti1ng.mp3` (听 tīng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ti1ngjia4n.mp3` (听见 tīngjiàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ti1ngshuo1.mp3` (听说 tīngshuō): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ti2.mp3` (题 tí): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ti2ga1o.mp3` (提高 tígāo): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ti3ng.mp3` (挺 tǐng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ti3yu4.mp3` (体育 tǐyù): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ti3yu4gua3n.mp3` (体育馆 tǐyùguǎn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/tia1n.mp3` (天 tiān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/tia1nqi4.mp3` (天气 tiānqì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/tia2o.mp3` (条 tiáo): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/tia4o.mp3` (跳 tiào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/tia4owu3.mp3` (跳舞 tiàowǔ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/to2ngxue2.mp3` (同学 tóngxué): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/to2ngyi4.mp3` (同意 tóngyì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/to2u.mp3` (头 tóu): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/tu1ra2n.mp3` (突然 tūrán): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/tu2shu1gua3n.mp3` (图书馆 túshūguǎn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/tui3.mp3` (腿 tuǐ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/wa2n.mp3` (玩 wán, 完 wán): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/wa2nche2ng.mp3` (完成 wánchéng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/wa3n.mp3` (晚 wǎn, 碗 wǎn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/wa3ndia3n.mp3` (晚点 wǎndiǎn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/wa3nfa4n.mp3` (晚饭 wǎnfàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/wa3ng.mp3` (往 wǎng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/wa3ngshang.mp3` (网上 wǎngshang): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/wa3ngzha4n.mp3` (网站 wǎngzhàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/wa3nhui4.mp3` (晚会 wǎnhuì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/wa3nshang.mp3` (晚上 wǎnshang): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/wa4i.mp3` (外 wài): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/wa4ibia1n.mp3` (外边 wàibian): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/wa4idi4.mp3` (外地 wàidì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/wa4iguo2.mp3` (外国 wàiguó): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/wa4ima4i.mp3` (外卖 wàimài): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/wa4iyu3.mp3` (外语 wàiyǔ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/wa4n.mp3` (万 wàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/wa4ng.mp3` (忘 wàng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/we2nhua4.mp3` (文化 wénhuà): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- inline `REC["we4i"]` (喂 wèi, 位 wèi, 为 wèi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/we4ile.mp3` (为了 wèile): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/we4ishe1ngjia1n.mp3` (卫生间 wèishēngjiān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/we4ishe2nme.mp3` (为什么 wèi shénme): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/we4n.mp3` (问 wèn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/we4nti2.mp3` (问题 wèntí): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/wo3.mp3` (我 wǒ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/wo3men.mp3` (我们 wǒmen): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/wu1zi.mp3` (屋子 wūzi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/wu3.mp3` (五 wǔ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/wu3fa4n.mp3` (午饭 wǔfàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xi1.mp3` (西 xī): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/xi1be3i.mp3` (西北 xīběi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/xi1fa1ng.mp3` (西方 xīfāng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xi1n.mp3` (新 xīn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/xi1na2n.mp3` (西南 xīnán): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xi1ngqi1.mp3` (星期 xīngqī): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xi1ngqi1ri4.mp3` (星期日 xīngqīrì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/xi1ngqi1tia1n.mp3` (星期天 xīngqītiān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xi1nnia2n.mp3` (新年 xīnnián): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xi1nwe2n.mp3` (新闻 xīnwén): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xi1wa4ng.mp3` (希望 xīwàng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xi2gua4n.mp3` (习惯 xíguàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- inline `REC["xi2ng"]` (行 xíng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/xi2ngli.mp3` (行李 xíngli): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xi3.mp3` (洗 xǐ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/xi3_a4i.mp3` (喜爱 xǐ’ài): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xi3huan.mp3` (喜欢 xǐhuan): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/xi3sho3ujia1n.mp3` (洗手间 xǐshǒujiān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xi3za3o.mp3` (洗澡 xǐzǎo): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xi4n.mp3` (信 xìn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xi4ng.mp3` (姓 xìng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/xi4ngmi2ng.mp3` (姓名 xìngmíng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xia1n.mp3` (先 xiān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xia1ngjia1o.mp3` (香蕉 xiāngjiāo): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xia1ngxi4n.mp3` (相信 xiāngxìn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/xia1ngzi.mp3` (箱子 xiāngzi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xia1nsheng.mp3` (先生 xiānsheng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xia3ng.mp3` (想 xiǎng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xia3o.mp3` (小 xiǎo): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xia3oha2ir.mp3` (小孩儿 xiǎoháir): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/xia3ope2ngyo3u.mp3` (小朋友 xiǎopéngyǒu): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/xia3oqu1.mp3` (小区 xiǎoqū): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xia3oshi2.mp3` (小时 xiǎoshí): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/xia3oshi2hou.mp3` (小时候 xiǎoshíhou): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/xia3oxue2.mp3` (小学 xiǎoxué): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/xia3oxue2she1ng.mp3` (小学生 xiǎoxuéshēng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xia4.mp3` (下 xià): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xia4ke4.mp3` (下课 xiàkè): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xia4la2i.mp3` (下来 xiàlái): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/xia4mia4n.mp3` (下面 xiàmiàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/xia4ng.mp3` (向 xiàng, 像 xiàng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/xia4ngji1.mp3` (相机 xiàngjī): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xia4nza4i.mp3` (现在 xiànzài): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/xia4o.mp3` (笑 xiào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/xia4oyua2n.mp3` (校园 xiàoyuán): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xia4qu4.mp3` (下去 xiàqù): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xia4tia1n.mp3` (夏天 xiàtiān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xia4wu3.mp3` (下午 xiàwǔ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xie1.mp3` (些 xiē): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xie2.mp3` (鞋 xié): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xie3.mp3` (写 xiě): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xie4xie.mp3` (谢谢 xièxie): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/xiu1jia4.mp3` (休假 xiūjià): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xiu1xi.mp3` (休息 xiūxi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xu1ya4o.mp3` (需要 xūyào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xue2.mp3` (学 xué): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xue2sheng.mp3` (学生 xuéshēng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xue2xi2.mp3` (学习 xuéxí): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xue2xia4o.mp3` (学校 xuéxiào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xue3.mp3` (雪 xuě): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ya1oqiu2.mp3` (要求 yāoqiú): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ya2ng.mp3` (羊 yáng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ya2nse4.mp3` (颜色 yánsè): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ya2shua1.mp3` (牙刷 yáshuā): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ya3njing.mp3` (眼睛 yǎnjing): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ya4o.mp3` (要 yào, 药 yào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ya4odia4n.mp3` (药店 yàodiàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ye3.mp3` (也 yě): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ye4.mp3` (页 yè): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yi1.mp3` (一 yī): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yi1fu.mp3` (衣服 yīfu): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yi1n.mp3` (阴 yīn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yi1ngga1i.mp3` (应该 yīnggāi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yi1nyue4.mp3` (音乐 yīnyuè): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yi1she1ng.mp3` (医生 yīshēng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yi1yua4n.mp3` (医院 yīyuàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/yi2ba4n.mp3` (一半 yíbàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yi2di4ng.mp3` (一定 yídìng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yi2go4ng.mp3` (一共 yígòng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yi2hui4r.mp3` (一会儿 yíhuìr): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yi2kua4ir.mp3` (一块儿 yíkuàir): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yi2nha2ng.mp3` (银行 yínháng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/yi2nha2ngka3.mp3` (银行卡 yínhángkǎ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yi2ya4ng.mp3` (一样 yíyàng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yi3ho4u.mp3` (以后 yǐhòu): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yi3jing.mp3` (已经 yǐjīng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yi3ngxia3ng.mp3` (影响 yǐngxiǎng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yi3qia2n.mp3` (以前 yǐqián): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/yi3sha4ng.mp3` (以上 yǐshàng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/yi3wa4i.mp3` (以外 yǐwài): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yi3we2i.mp3` (以为 yǐwéi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/yi3xia4.mp3` (以下 yǐxià): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yi3zi.mp3` (椅子 yǐzi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yi4ba1n.mp3` (一般 yìbān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yi4dia3nr.mp3` (一点儿 yìdiǎnr): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yi4qi3.mp3` (一起 yìqǐ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yi4si.mp3` (意思 yìsi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yi4xie1.mp3` (一些 yìxiē): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yi4zhi2.mp3` (一直 yìzhí): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/yo2ujia4n.mp3` (邮件 yóujiàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/yo2uke4.mp3` (游客 yóukè): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/yo2uxia1ng.mp3` (邮箱 yóuxiāng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yo2uyo3ng.mp3` (游泳 yóuyǒng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yo3u.mp3` (有 yǒu): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yo3ude.mp3` (有的 yǒude): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/yo3udia3nr.mp3` (有点儿 yǒudiǎnr): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/yo3ugua1n.mp3` (有关 yǒuguān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yo3umi2ng.mp3` (有名 yǒumíng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/yo3ushi2.mp3` (有时 yǒushí): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yo3uxie1.mp3` (有些 yǒuxiē): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yo3uyi4si.mp3` (有意思 yǒu yìsi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/yo3uyo4ng.mp3` (有用 yǒuyòng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yo4ng.mp3` (用 yòng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yo4u.mp3` (右 yòu, 又 yòu): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yu2.mp3` (鱼 yú): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yu3.mp3` (雨 yǔ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yu3ya2n.mp3` (语言 yǔyán): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/yu3yi1.mp3` (雨衣 yǔyī): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yu4da4o.mp3` (遇到 yùdào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/yu4jia4n.mp3` (遇见 yùjiàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yu4ndo4ng.mp3` (运动 yùndòng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/yu4ndo4nghui4.mp3` (运动会 yùndònghuì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/yu4ndo4ngyua2n.mp3` (运动员 yùndòngyuán): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yua2n.mp3` (元 yuán, 园 yuán, 员 yuán): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yua3n.mp3` (远 yuǎn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yua4nyi4.mp3` (愿意 yuànyì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yue4.mp3` (月 yuè, 越 yuè): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/yue4liang.mp3` (月亮 yuèliang): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- inline `REC["za1ng"]` (脏 zāng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/za2nmen.mp3` (咱们 zánmen): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/za3o.mp3` (早 zǎo): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/za3ofa4n.mp3` (早饭 zǎofàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/za4i.mp3` (再 zài, 在 zài): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/za4ijia4n.mp3` (再见 zàijiàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ze3nme.mp3` (怎么 zěnme): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ze3nme_ba4n.mp3` (怎么办 zěnme bàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ze3nmeya4ng.mp3` (怎么样 zěnmeyàng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ze3nya4ng.mp3` (怎样 zěnyàng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zha1ng.mp3` (张 zhāng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zha2oji2.mp3` (着急 zháojí): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- inline `REC["zha3ng"]` (长 zhǎng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zha3o.mp3` (找 zhǎo): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/zha4n.mp3` (站 zhàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/zha4ngfu.mp3` (丈夫 zhàngfu): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zha4ogu4.mp3` (照顾 zhàogù): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zha4oxia4ng.mp3` (照相 zhàoxiàng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zhe1n.mp3` (真 zhēn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zhe4.mp3` (这 zhè): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/zhe4bia1n.mp3` (这边 zhèbiān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zhe4ge.mp3` (这个 zhège): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zhe4li.mp3` (这里 zhèlǐ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zhe4me.mp3` (这么 zhème): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zhe4ng.mp3` (正 zhèng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zhe4ngza4i.mp3` (正在 zhèngzài): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/zhe4r.mp3` (这儿 zhèr): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zhe4xie1.mp3` (这些 zhèxiē): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zhe4ya4ng.mp3` (这样 zhèyàng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zhi1da4o.mp3` (知道 zhīdào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/zhi2da4o.mp3` (直到 zhídào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- inline `REC["zhi3"]` (只 zhǐ, 纸 zhǐ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/zhi3_ne2ng.mp3` (只能 zhǐ néng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/zhi3yo3u.mp3` (只有 zhǐyǒu): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- inline `REC["zho1ng"]` (中 zhōng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zho1ngjia1n.mp3` (中间 zhōngjiān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zho1ngwe2n.mp3` (中文 Zhōngwén): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zho1ngwu3.mp3` (中午 zhōngwǔ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zho1ngxue2.mp3` (中学 zhōngxué): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/zho1ngxue2she1ng.mp3` (中学生 zhōngxuéshēng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zho1u.mp3` (周 zhōu): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zho4ngya4o.mp3` (重要 zhòngyào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zhu3nbe4i.mp3` (准备 zhǔnbèi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zhu3ya4o.mp3` (主要 zhǔyào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zhu4.mp3` (住 zhù): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zhu4yi4.mp3` (注意 zhùyì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/zhu4yua4n.mp3` (住院 zhùyuàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zhuo1zi.mp3` (桌子 zhuōzi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zi4.mp3` (字 zì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zi4ji3.mp3` (自己 zìjǐ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zi4xi2ngche1.mp3` (自行车 zìxíngchē): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/zo3ng.mp3` (总 zǒng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zo3ngshi4.mp3` (总是 zǒngshì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zo3u.mp3` (走 zǒu): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/zo3ulu4.mp3` (走路 zǒulù): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zu2qiu2.mp3` (足球 zúqiú): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zui3.mp3` (嘴 zuǐ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zui4.mp3` (最 zuì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zui4ho4u.mp3` (最后 zuìhòu): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zui4ji4n.mp3` (最近 zuìjìn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zuo2tia1n.mp3` (昨天 zuótiān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zuo3.mp3` (左 zuǒ): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zuo4.mp3` (坐 zuò, 做 zuò): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/zuo4_fa4n.mp3` (做饭 zuò fàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/zuo4ke4.mp3` (做客 zuòkè): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zuo4ye4.mp3` (作业 zuòyè): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced defective Wikimedia recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 
 ## HSK 3 Speaking — Qwen3-TTS 1.7B CustomVoice (75)
 
