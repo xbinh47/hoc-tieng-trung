@@ -2,13 +2,13 @@
 
 Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 vocabulary list (943 unique clips, MP3 `22050 Hz`, mono, `40 kbps`):
 
-- **Wikimedia Commons — Shtooka Project** (728 clips): Wei Gao & Vion Nicolas (`CC BY 2.0 FR`), Yue Tan (`CC BY-SA 3.0 US`), plus `File:Zh-zhī.ogg` by Xudong Yang (`CC BY 2.0`).
-- **Wikimedia Commons — Lingua Libre & Chinese pronunciation** (49 clips): Luilui6666 (`CC BY-SA 4.0`), CanonNi (`CC0`), and Wikimedia Commons (`CC BY-SA`).
-- **Qwen3-TTS 1.7B CustomVoice (`Serena`)** (166 clips): generated locally via `mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit` (`Apache 2.0`).
+- **Wikimedia Commons — Shtooka Project** (699 clips): Wei Gao & Vion Nicolas (`CC BY 2.0 FR`), Yue Tan (`CC BY-SA 3.0 US`), plus `File:Zh-zhī.ogg` by Xudong Yang (`CC BY 2.0`).
+- **Wikimedia Commons — Lingua Libre & Chinese pronunciation** (48 clips): Luilui6666 (`CC BY-SA 4.0`), CanonNi (`CC0`), and Wikimedia Commons (`CC BY-SA`).
+- **Qwen3-TTS 1.7B CustomVoice (`Serena`)** (196 clips): generated locally via `mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit` (`Apache 2.0`).
 
 44 multi-reading and neutral-tone syllables (including `过 guo` and `子 zi`) are embedded inline as base64 in `index.html` / `hsk3-on-tap.html` for standalone offline use; the remaining 899 clips are stored in `audio/*.mp3`.
 
-## Wikimedia Commons — Shtooka Project (728)
+## Wikimedia Commons — Shtooka Project (699)
 
 - inline `REC["a"]` (啊 a): [File:Zh-a.ogg](https://commons.wikimedia.org/wiki/File:Zh-a.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/a1nji4ng.mp3` (安静 ānjìng): [File:Zh-ānjìng.ogg](https://commons.wikimedia.org/wiki/File:Zh-%C4%81nj%C3%ACng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
@@ -29,7 +29,6 @@ Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 voca
 - `audio/ba3i.mp3` (百 bǎi): [File:Zh-bǎi.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C7%8Ei.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ba3o.mp3` (饱 bǎo): [File:Zh-bǎo.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C7%8Eo.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ba4ba.mp3` (爸爸 bàba): [File:Zh-bàba.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C3%A0ba.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ba4n.mp3` (半 bàn, 办 bàn): [File:Zh-bàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ba4nfa3.mp3` (办法 bànfǎ): [File:Zh-bànfǎ.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C3%A0nf%C7%8E.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ba4ntia1n.mp3` (半天 bàntiān): [File:Zh-bàntiān.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C3%A0nti%C4%81n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ba4ozhi3.mp3` (报纸 bàozhǐ): [File:Zh-bàozhi.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C3%A0ozhi.ogg), Yue Tan, CC BY-SA 3.0 us
@@ -48,7 +47,6 @@ Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 voca
 - `audio/bi4xu1.mp3` (必须 bìxū): [File:Zh-bìxū.ogg](https://commons.wikimedia.org/wiki/File:Zh-b%C3%ACx%C5%AB.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/bia1n.mp3` (边 biān): [File:Zh-biān.ogg](https://commons.wikimedia.org/wiki/File:Zh-bi%C4%81n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/bia3oya3n.mp3` (表演 biǎoyǎn): [File:Zh-biǎoyǎn.ogg](https://commons.wikimedia.org/wiki/File:Zh-bi%C7%8Eoy%C7%8En.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/bia4n.mp3` (变 biàn, 遍 biàn): [File:Zh-biàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-bi%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/bia4nche2ng.mp3` (变成 biànchéng): [File:Zh-biànchéng.ogg](https://commons.wikimedia.org/wiki/File:Zh-bi%C3%A0nch%C3%A9ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/bia4nhua4.mp3` (变化 biànhuà): [File:Zh-biànhuà.ogg](https://commons.wikimedia.org/wiki/File:Zh-bi%C3%A0nhu%C3%A0.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - inline `REC["bie2"]` (别 bié): [File:Zh-bié.ogg](https://commons.wikimedia.org/wiki/File:Zh-bi%C3%A9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
@@ -101,7 +99,6 @@ Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 voca
 - `audio/da3sua4n.mp3` (打算 dǎsuàn): [File:Zh-dǎsuàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C7%8Esu%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/da4.mp3` (大 dà): [File:Zh-dà.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C3%A0.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/da4ga4i.mp3` (大概 dàgài): [File:Zh-dàgài.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C3%A0g%C3%A0i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/da4i.mp3` (带 dài): [File:Zh-dài.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C3%A0i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/da4jia1.mp3` (大家 dàjiā): [File:Zh-dàjiā.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C3%A0ji%C4%81.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/da4n.mp3` (但 dàn): [File:Zh-dàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C3%A0n.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/da4nshi4.mp3` (但是 dànshì): [File:Zh-dànshì.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C3%A0nsh%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
@@ -120,7 +117,6 @@ Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 voca
 - `audio/di4tie3.mp3` (地铁 dìtiě): [File:Zh-dìtie.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C3%ACtie.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/di4tu2.mp3` (地图 dìtú): [File:Zh-dìtú.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C3%ACt%C3%BA.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/dia3n.mp3` (点 diǎn): [File:Zh-diǎn.ogg](https://commons.wikimedia.org/wiki/File:Zh-di%C7%8En.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/dia4n.mp3` (店 diàn, 电 diàn): [File:Zh-diàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-di%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/dia4nhua4.mp3` (电话 diànhuà): [File:Zh-diànhuà.ogg](https://commons.wikimedia.org/wiki/File:Zh-di%C3%A0nhu%C3%A0.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/dia4nna3o.mp3` (电脑 diànnǎo): [File:Zh-diànnao.ogg](https://commons.wikimedia.org/wiki/File:Zh-di%C3%A0nnao.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/dia4nshi4.mp3` (电视 diànshì): [File:Zh-diànshì.ogg](https://commons.wikimedia.org/wiki/File:Zh-di%C3%A0nsh%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
@@ -136,8 +132,6 @@ Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 voca
 - `audio/do4ngwu4.mp3` (动物 dòngwù): [File:Zh-dòngwù.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C3%B2ngw%C3%B9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/du2.mp3` (读 dú): [File:Zh-dú.ogg](https://commons.wikimedia.org/wiki/File:Zh-d%C3%BA.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/dua3n.mp3` (短 duǎn): [File:Zh-duǎn.ogg](https://commons.wikimedia.org/wiki/File:Zh-du%C7%8En.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/dua4n.mp3` (段 duàn): [File:Zh-duàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-du%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/dua4nlia4n.mp3` (锻炼 duànliàn): [File:Zh-duànliàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-du%C3%A0nli%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/dui4.mp3` (对 duì): [File:Zh-duì.ogg](https://commons.wikimedia.org/wiki/File:Zh-du%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/dui4buqi3.mp3` (对不起 duìbuqǐ): [File:Zh-duìbuqǐ.ogg](https://commons.wikimedia.org/wiki/File:Zh-du%C3%ACbuq%C7%90.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/dui4hua4.mp3` (对话 duìhuà): [File:Zh-duìhuà.ogg](https://commons.wikimedia.org/wiki/File:Zh-du%C3%AChu%C3%A0.ogg), Yue Tan, CC BY-SA 3.0 us
@@ -154,12 +148,9 @@ Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 voca
 - `audio/fa1ngxia4ng.mp3` (方向 fāngxiàng): [File:Zh-fāngxiàng.ogg](https://commons.wikimedia.org/wiki/File:Zh-f%C4%81ngxi%C3%A0ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/fa1sha1o.mp3` (发烧 fāshāo): [File:Zh-fāshāo.ogg](https://commons.wikimedia.org/wiki/File:Zh-f%C4%81sh%C4%81o.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/fa1she1ng.mp3` (发生 fāshēng): [File:Zh-fāshēng.ogg](https://commons.wikimedia.org/wiki/File:Zh-f%C4%81sh%C4%93ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/fa1xia4n.mp3` (发现 fāxiàn): [File:Zh-fāxiàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-f%C4%81xi%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/fa1zha3n.mp3` (发展 fāzhǎn): [File:Zh-fāzhǎn.ogg](https://commons.wikimedia.org/wiki/File:Zh-f%C4%81zh%C7%8En.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/fa2ngjia1n.mp3` (房间 fángjiān): [File:Zh-fángjiān.ogg](https://commons.wikimedia.org/wiki/File:Zh-f%C3%A1ngji%C4%81n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/fa4n.mp3` (饭 fàn): [File:Zh-fàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-f%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/fa4ndia4n.mp3` (饭店 fàndiàn): [File:Zh-fàndiàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-f%C3%A0ndi%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/fa4ng.mp3` (放 fàng): [File:Zh-fàng.ogg](https://commons.wikimedia.org/wiki/File:Zh-f%C3%A0ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/fa4ngjia4.mp3` (放假 fàngjià): [File:Zh-fàngjià.ogg](https://commons.wikimedia.org/wiki/File:Zh-f%C3%A0ngji%C3%A0.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/fa4ngua3n.mp3` (饭馆 fànguǎn): [File:Zh-fànguan.ogg](https://commons.wikimedia.org/wiki/File:Zh-f%C3%A0nguan.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/fa4ngxi1n.mp3` (放心 fàngxīn): [File:Zh-fàngxin.ogg](https://commons.wikimedia.org/wiki/File:Zh-f%C3%A0ngxin.ogg), Yue Tan, CC BY-SA 3.0 us
@@ -181,7 +172,6 @@ Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 voca
 - `audio/ga1oxi4ng.mp3` (高兴 gāoxìng): [File:Zh-gāoxìng.ogg](https://commons.wikimedia.org/wiki/File:Zh-g%C4%81ox%C3%ACng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ga3nda4o.mp3` (感到 gǎndào): [File:Zh-gǎndào.ogg](https://commons.wikimedia.org/wiki/File:Zh-g%C7%8End%C3%A0o.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ga3nma4o.mp3` (感冒 gǎnmào): [File:Zh-gǎnmào.ogg](https://commons.wikimedia.org/wiki/File:Zh-g%C7%8Enm%C3%A0o.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- inline `REC["ga4n"]` (干 gàn): [File:Zh-gàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-g%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ga4osu.mp3` (告诉 gàosu): [File:Zh-gàosu.ogg](https://commons.wikimedia.org/wiki/File:Zh-g%C3%A0osu.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ge1.mp3` (歌 gē): [File:Zh-gē.oga](https://commons.wikimedia.org/wiki/File:Zh-g%C4%93.oga), Yue Tan, CC BY-SA 3.0 us
 - `audio/ge1ge.mp3` (哥哥 gēge): [File:Zh-gēge.ogg](https://commons.wikimedia.org/wiki/File:Zh-g%C4%93ge.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
@@ -220,7 +210,6 @@ Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 voca
 - `audio/ha4o.mp3` (号 hào): [File:Zh-hào.ogg](https://commons.wikimedia.org/wiki/File:Zh-h%C3%A0o.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ha4oma3.mp3` (号码 hàomǎ): [File:Zh-hàoma.ogg](https://commons.wikimedia.org/wiki/File:Zh-h%C3%A0oma.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/he1.mp3` (喝 hē): [File:Zh-hē.ogg](https://commons.wikimedia.org/wiki/File:Zh-h%C4%93.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/he1iba3n.mp3` (黑板 hēibǎn): [File:Zh-hēibǎn.ogg](https://commons.wikimedia.org/wiki/File:Zh-h%C4%93ib%C7%8En.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - inline `REC["he2"]` (和 hé, 河 hé): [File:Zh-hé.ogg](https://commons.wikimedia.org/wiki/File:Zh-h%C3%A9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/he2shi4.mp3` (合适 héshì): [File:Zh-héshì.ogg](https://commons.wikimedia.org/wiki/File:Zh-h%C3%A9sh%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/he3n.mp3` (很 hěn): [File:Zh-hěn.ogg](https://commons.wikimedia.org/wiki/File:Zh-h%C4%9Bn.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
@@ -233,7 +222,6 @@ Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 voca
 - inline `REC["hua2n"]` (还 huán): [File:Zh-huán.ogg](https://commons.wikimedia.org/wiki/File:Zh-hu%C3%A1n.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/hua2nji4ng.mp3` (环境 huánjìng): [File:Zh-huánjìng.ogg](https://commons.wikimedia.org/wiki/File:Zh-hu%C3%A1nj%C3%ACng.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/hua4.mp3` (画 huà): [File:Zh-huà.ogg](https://commons.wikimedia.org/wiki/File:Zh-hu%C3%A0.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/hua4i.mp3` (坏 huài): [File:Zh-huài.ogg](https://commons.wikimedia.org/wiki/File:Zh-hu%C3%A0i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/hui2.mp3` (回 huí): [File:Zh-huí.ogg](https://commons.wikimedia.org/wiki/File:Zh-hu%C3%AD.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/hui2da2.mp3` (回答 huídá): [File:Zh-huídá.ogg](https://commons.wikimedia.org/wiki/File:Zh-hu%C3%ADd%C3%A1.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/hui2la2i.mp3` (回来 huílái): [File:Zh-huílái.ogg](https://commons.wikimedia.org/wiki/File:Zh-hu%C3%ADl%C3%A1i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
@@ -270,7 +258,6 @@ Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 voca
 - `audio/jia3ng.mp3` (讲 jiǎng): [File:Zh-jiǎng.ogg](https://commons.wikimedia.org/wiki/File:Zh-ji%C7%8Eng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - inline `REC["jia3o"]` (角 jiǎo, 脚 jiǎo): [File:Zh-jiǎo.ogg](https://commons.wikimedia.org/wiki/File:Zh-ji%C7%8Eo.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/jia3ozi.mp3` (饺子 jiǎozi): [File:Zh-jiǎozi.ogg](https://commons.wikimedia.org/wiki/File:Zh-ji%C7%8Eozi.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/jia4n.mp3` (见 jiàn, 件 jiàn): [File:Zh-jiàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-ji%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/jia4nka1ng.mp3` (健康 jiànkāng): [File:Zh-jiànkāng.ogg](https://commons.wikimedia.org/wiki/File:Zh-ji%C3%A0nk%C4%81ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/jia4nmia4n.mp3` (见面 jiànmiàn): [File:Zh-jiànmiàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-ji%C3%A0nmi%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/jia4o.mp3` (叫 jiào): [File:Zh-jiào.ogg](https://commons.wikimedia.org/wiki/File:Zh-ji%C3%A0o.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
@@ -299,7 +286,6 @@ Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 voca
 - `audio/ka3.mp3` (卡 kǎ): [File:Zh-ka.ogg](https://commons.wikimedia.org/wiki/File:Zh-ka.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/ka3o.mp3` (考 kǎo): [File:Zh-kao.ogg](https://commons.wikimedia.org/wiki/File:Zh-kao.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/ka3oshi4.mp3` (考试 kǎoshì): [File:Zh-kǎoshì.ogg](https://commons.wikimedia.org/wiki/File:Zh-k%C7%8Eosh%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- inline `REC["ka4n"]` (看 kàn): [File:Zh-kàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-k%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ka4nbi4ng.mp3` (看病 kànbìng): [File:Zh-kànbìng.ogg](https://commons.wikimedia.org/wiki/File:Zh-k%C3%A0nb%C3%ACng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ka4njia4n.mp3` (看见 kànjiàn): [File:Zh-kànjiàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-k%C3%A0nji%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ke3.mp3` (可 kě, 渴 kě): [File:Zh-kě.ogg](https://commons.wikimedia.org/wiki/File:Zh-k%C4%9B.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
@@ -308,12 +294,10 @@ Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 voca
 - `audio/ke3shi4.mp3` (可是 kěshì): [File:Zh-kěshì.ogg](https://commons.wikimedia.org/wiki/File:Zh-k%C4%9Bsh%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ke3yi3.mp3` (可以 kěyǐ): [File:Zh-kěyǐ.ogg](https://commons.wikimedia.org/wiki/File:Zh-k%C4%9By%C7%90.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ke4.mp3` (课 kè, 刻 kè): [File:Zh-kè.ogg](https://commons.wikimedia.org/wiki/File:Zh-k%C3%A8.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ke4be3n.mp3` (课本 kèběn): [File:Zh-kèběn.ogg](https://commons.wikimedia.org/wiki/File:Zh-k%C3%A8b%C4%9Bn.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ke4we2n.mp3` (课文 kèwén): [File:Zh-kèwén.ogg](https://commons.wikimedia.org/wiki/File:Zh-k%C3%A8w%C3%A9n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ko3u.mp3` (口 kǒu): [File:Zh-kǒu.ogg](https://commons.wikimedia.org/wiki/File:Zh-k%C7%92u.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ku1.mp3` (哭 kū): [File:Zh-kū.ogg](https://commons.wikimedia.org/wiki/File:Zh-k%C5%AB.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ku4zi.mp3` (裤子 kùzi): [File:Zh-kùzi.ogg](https://commons.wikimedia.org/wiki/File:Zh-k%C3%B9zi.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/kua4i.mp3` (块 kuài, 快 kuài): [File:Zh-kuài.ogg](https://commons.wikimedia.org/wiki/File:Zh-ku%C3%A0i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/kua4ile4.mp3` (快乐 kuàilè): [File:Zh-kuàilè.ogg](https://commons.wikimedia.org/wiki/File:Zh-ku%C3%A0il%C3%A8.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/kua4izi.mp3` (筷子 kuàizi): [File:Zh-kuàizi.ogg](https://commons.wikimedia.org/wiki/File:Zh-ku%C3%A0izi.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/la2i.mp3` (来 lái): [File:Zh-lái.ogg](https://commons.wikimedia.org/wiki/File:Zh-l%C3%A1i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
@@ -338,7 +322,6 @@ Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 voca
 - `audio/lia3ng.mp3` (两 liǎng): [File:Zh-liǎng.ogg](https://commons.wikimedia.org/wiki/File:Zh-li%C7%8Eng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/lia3ojie3.mp3` (了解 liǎojiě): [File:Zh-liǎojiě.ogg](https://commons.wikimedia.org/wiki/File:Zh-li%C7%8Eoji%C4%9B.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/lia4n.mp3` (练 liàn): [File:Zh-liàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-li%C3%A0n.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/lia4ng.mp3` (辆 liàng): [File:Zh-liàng.ogg](https://commons.wikimedia.org/wiki/File:Zh-li%C3%A0ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/lia4nxi2.mp3` (练习 liànxí): [File:Zh-liànxí.ogg](https://commons.wikimedia.org/wiki/File:Zh-li%C3%A0nx%C3%AD.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/liu2xue2.mp3` (留学 liúxué): [File:Zh-liúxué.ogg](https://commons.wikimedia.org/wiki/File:Zh-li%C3%BAxu%C3%A9.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/liu2xue2she1ng.mp3` (留学生 liúxuéshēng): [File:Zh-liúxuéshēng.ogg](https://commons.wikimedia.org/wiki/File:Zh-li%C3%BAxu%C3%A9sh%C4%93ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
@@ -355,8 +338,6 @@ Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 voca
 - `audio/ma3i.mp3` (买 mǎi): [File:Zh-mǎi.ogg](https://commons.wikimedia.org/wiki/File:Zh-m%C7%8Ei.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ma3nyi4.mp3` (满意 mǎnyì): [File:Zh-mǎnyì.ogg](https://commons.wikimedia.org/wiki/File:Zh-m%C7%8Eny%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ma3sha4ng.mp3` (马上 mǎshàng): [File:Zh-mǎshàng.ogg](https://commons.wikimedia.org/wiki/File:Zh-m%C7%8Esh%C3%A0ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ma4i.mp3` (卖 mài): [File:Zh-mài.ogg](https://commons.wikimedia.org/wiki/File:Zh-m%C3%A0i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ma4n.mp3` (慢 màn): [File:Zh-màn.ogg](https://commons.wikimedia.org/wiki/File:Zh-m%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/me2igua1nxi.mp3` (没关系 méi guānxi): [File:Zh-méiguānxi.ogg](https://commons.wikimedia.org/wiki/File:Zh-m%C3%A9igu%C4%81nxi.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/me2iyi4si.mp3` (没意思 méi yìsi): [File:Zh-méiyìsi.ogg](https://commons.wikimedia.org/wiki/File:Zh-m%C3%A9iy%C3%ACsi.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/me2iyo3u.mp3` (没有 méiyǒu): [File:Zh-méiyǒu.ogg](https://commons.wikimedia.org/wiki/File:Zh-m%C3%A9iy%C7%92u.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
@@ -435,7 +416,6 @@ Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 voca
 - `audio/qi3ng.mp3` (请 qǐng): [File:Zh-qǐng.ogg](https://commons.wikimedia.org/wiki/File:Zh-q%C7%90ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/qi3ngjia4.mp3` (请假 qǐngjià): [File:Zh-qǐngjià.ogg](https://commons.wikimedia.org/wiki/File:Zh-q%C7%90ngji%C3%A0.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/qi3ngke4.mp3` (请客 qǐngkè): [File:Zh-qingkè.ogg](https://commons.wikimedia.org/wiki/File:Zh-qingk%C3%A8.ogg), Yue Tan, CC BY-SA 3.0 us
-- `audio/qi3ngwe4n.mp3` (请问 qǐngwèn): [File:Zh-qǐngwèn.ogg](https://commons.wikimedia.org/wiki/File:Zh-q%C7%90ngw%C3%A8n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/qi4che1.mp3` (汽车 qìchē): [File:Zh-qìchē.ogg](https://commons.wikimedia.org/wiki/File:Zh-q%C3%ACch%C4%93.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/qia1n.mp3` (千 qiān): [File:Zh-qiān.ogg](https://commons.wikimedia.org/wiki/File:Zh-qi%C4%81n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/qia1nbi3.mp3` (铅笔 qiānbǐ): [File:Zh-qiānbǐ.ogg](https://commons.wikimedia.org/wiki/File:Zh-qi%C4%81nb%C7%90.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
@@ -446,7 +426,6 @@ Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 voca
 - `audio/qu4.mp3` (去 qù): [File:Zh-qù.ogg](https://commons.wikimedia.org/wiki/File:Zh-q%C3%B9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/qu4nia2n.mp3` (去年 qùnián): [File:Zh-qùnián.ogg](https://commons.wikimedia.org/wiki/File:Zh-q%C3%B9ni%C3%A1n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ra2nho4u.mp3` (然后 ránhòu): [File:Zh-ránhòu.ogg](https://commons.wikimedia.org/wiki/File:Zh-r%C3%A1nh%C3%B2u.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ra4ng.mp3` (让 ràng): [File:Zh-ràng.ogg](https://commons.wikimedia.org/wiki/File:Zh-r%C3%A0ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/re2n.mp3` (人 rén): [File:Zh-rén.ogg](https://commons.wikimedia.org/wiki/File:Zh-r%C3%A9n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/re4.mp3` (热 rè): [File:Zh-rè.ogg](https://commons.wikimedia.org/wiki/File:Zh-r%C3%A8.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/re4nshi.mp3` (认识 rènshi): [File:Zh-rènshi.ogg](https://commons.wikimedia.org/wiki/File:Zh-r%C3%A8nshi.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
@@ -464,7 +443,6 @@ Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 voca
 - `audio/sha1ngdia4n.mp3` (商店 shāngdiàn): [File:Zh-shāngdiàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C4%81ngdi%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/sha2ozi.mp3` (勺子 sháozi): [File:Zh-sháozi.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C3%A1ozi.ogg), Yue Tan, CC BY-SA 3.0 us
 - inline `REC["sha3o"]` (少 shǎo): [File:Zh-shǎo.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C7%8Eo.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/sha4ng.mp3` (上 shàng): [File:Zh-shàng.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C3%A0ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/sha4ngba1n.mp3` (上班 shàngbān): [File:Zh-shàngban.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C3%A0ngban.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/sha4ngke4.mp3` (上课 shàngkè): [File:Zh-shàngkè.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C3%A0ngk%C3%A8.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/sha4ngla2i.mp3` (上来 shànglái): [File:Zh-shànglái.ogg](https://commons.wikimedia.org/wiki/File:Zh-sh%C3%A0ngl%C3%A1i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
@@ -512,7 +490,6 @@ Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 voca
 - `audio/ta1.mp3` (他 tā, 它 tā, 她 tā): [File:Zh-tā.ogg](https://commons.wikimedia.org/wiki/File:Zh-t%C4%81.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ta1men.mp3` (他们 tāmen, 它们 tāmen, 她们 tāmen): [File:Zh-tāmen.ogg](https://commons.wikimedia.org/wiki/File:Zh-t%C4%81men.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ta2ng.mp3` (糖 táng): [File:Zh-táng.ogg](https://commons.wikimedia.org/wiki/File:Zh-t%C3%A1ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/ta4i.mp3` (太 tài): [File:Zh-tài.ogg](https://commons.wikimedia.org/wiki/File:Zh-t%C3%A0i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/ta4iya2ng.mp3` (太阳 tàiyáng): [File:Zh-tàiyáng.ogg](https://commons.wikimedia.org/wiki/File:Zh-t%C3%A0iy%C3%A1ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/te2ng.mp3` (疼 téng): [File:Zh-téng.ogg](https://commons.wikimedia.org/wiki/File:Zh-t%C3%A9ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/te4bie2.mp3` (特别 tèbié): [File:Zh-tèbié.ogg](https://commons.wikimedia.org/wiki/File:Zh-t%C3%A8bi%C3%A9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
@@ -546,12 +523,9 @@ Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 voca
 - `audio/wa3ngqiu2.mp3` (网球 wǎngqiú): [File:Zh-wǎngqiú.oga](https://commons.wikimedia.org/wiki/File:Zh-w%C7%8Engqi%C3%BA.oga), Yue Tan, CC BY-SA 3.0 us
 - `audio/wa3nhui4.mp3` (晚会 wǎnhuì): [File:Zh-wǎnhuì.ogg](https://commons.wikimedia.org/wiki/File:Zh-w%C7%8Enhu%C3%AC.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/wa3nshang.mp3` (晚上 wǎnshang): [File:Zh-wǎnshang.ogg](https://commons.wikimedia.org/wiki/File:Zh-w%C7%8Enshang.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/wa4i.mp3` (外 wài): [File:Zh-wài.ogg](https://commons.wikimedia.org/wiki/File:Zh-w%C3%A0i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/wa4ibia1n.mp3` (外边 wàibian): [File:Zh-wàibiān.ogg](https://commons.wikimedia.org/wiki/File:Zh-w%C3%A0ibi%C4%81n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/wa4iguo2.mp3` (外国 wàiguó): [File:Zh-wàiguó.ogg](https://commons.wikimedia.org/wiki/File:Zh-w%C3%A0igu%C3%B3.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/wa4iyu3.mp3` (外语 wàiyǔ): [File:Zh-wàiyǔ.ogg](https://commons.wikimedia.org/wiki/File:Zh-w%C3%A0iy%C7%94.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/wa4n.mp3` (万 wàn): [File:Zh-wàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-w%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/wa4ng.mp3` (忘 wàng): [File:Zh-wàng.ogg](https://commons.wikimedia.org/wiki/File:Zh-w%C3%A0ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/wa4ngji4.mp3` (忘记 wàngjì): [File:Zh-wàngjì.ogg](https://commons.wikimedia.org/wiki/File:Zh-w%C3%A0ngj%C3%AC.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/we2nhua4.mp3` (文化 wénhuà): [File:Zh-wénhuà.ogg](https://commons.wikimedia.org/wiki/File:Zh-w%C3%A9nhu%C3%A0.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - inline `REC["we4i"]` (喂 wèi, 位 wèi, 为 wèi): [File:Zh-wèi.ogg](https://commons.wikimedia.org/wiki/File:Zh-w%C3%A8i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
@@ -595,9 +569,7 @@ Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 voca
 - `audio/xia4.mp3` (下 xià): [File:Zh-xià.ogg](https://commons.wikimedia.org/wiki/File:Zh-xi%C3%A0.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/xia4ke4.mp3` (下课 xiàkè): [File:Zh-xiàkè.ogg](https://commons.wikimedia.org/wiki/File:Zh-xi%C3%A0k%C3%A8.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/xia4la2i.mp3` (下来 xiàlái): [File:Zh-xiàlái.ogg](https://commons.wikimedia.org/wiki/File:Zh-xi%C3%A0l%C3%A1i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/xia4ng.mp3` (向 xiàng, 像 xiàng): [File:Zh-xiàng.ogg](https://commons.wikimedia.org/wiki/File:Zh-xi%C3%A0ng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/xia4nza4i.mp3` (现在 xiànzài): [File:Zh-xiànzài.ogg](https://commons.wikimedia.org/wiki/File:Zh-xi%C3%A0nz%C3%A0i.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/xia4o.mp3` (笑 xiào): [File:Zh-xiào.ogg](https://commons.wikimedia.org/wiki/File:Zh-xi%C3%A0o.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/xia4ozha3ng.mp3` (校长 xiàozhǎng): [File:Zh-xiàozhang.ogg](https://commons.wikimedia.org/wiki/File:Zh-xi%C3%A0ozhang.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/xia4qu4.mp3` (下去 xiàqù): [File:Zh-xiàqù.ogg](https://commons.wikimedia.org/wiki/File:Zh-xi%C3%A0q%C3%B9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/xia4tia1n.mp3` (夏天 xiàtiān): [File:Zh-xiàtiān.ogg](https://commons.wikimedia.org/wiki/File:Zh-xi%C3%A0ti%C4%81n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
@@ -686,7 +658,6 @@ Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 voca
 - `audio/zha2oji2.mp3` (着急 zháojí): [File:Zh-zháojí.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C3%A1oj%C3%AD.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - inline `REC["zha3ng"]` (长 zhǎng): [File:Zh-zhǎng.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C7%8Eng.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/zha3o.mp3` (找 zhǎo): [File:Zh-zhǎo.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C7%8Eo.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
-- `audio/zha4n.mp3` (站 zhàn): [File:Zh-zhàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C3%A0n.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/zha4o.mp3` (照 zhào): [File:Zh-zhào.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C3%A0o.ogg), Yue Tan, CC BY-SA 3.0 us
 - `audio/zha4ogu4.mp3` (照顾 zhàogù): [File:Zh-zhàogù.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C3%A0og%C3%B9.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/zha4opia4n.mp3` (照片 zhàopiàn): [File:Zh-zhàopiàn.ogg](https://commons.wikimedia.org/wiki/File:Zh-zh%C3%A0opi%C3%A0n.ogg), Yue Tan, CC BY-SA 3.0 us
@@ -739,7 +710,7 @@ Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 voca
 - `audio/zuo4.mp3` (坐 zuò, 做 zuò): [File:Zh-zuò.ogg](https://commons.wikimedia.org/wiki/File:Zh-zu%C3%B2.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 - `audio/zuo4ye4.mp3` (作业 zuòyè): [File:Zh-zuòyè.ogg](https://commons.wikimedia.org/wiki/File:Zh-zu%C3%B2y%C3%A8.ogg), Wei Gao, Vion Nicolas, CC BY 2.0 fr
 
-## Wikimedia Commons — Lingua Libre & extras (49)
+## Wikimedia Commons — Lingua Libre & extras (48)
 
 - `audio/bi1ng.mp3` (冰 bīng): [File:Zh-bing1.ogg](https://commons.wikimedia.org/wiki/File:Zh-bing1.ogg), Wikimedia Commons, CC BY-SA 2.0 uk
 - `audio/bi1ngji1li2ng.mp3` (冰激凌 bīngjīlíng): [File:LL-Q9192 (cmn)-CanonNi-冰激凌.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-CanonNi-%E5%86%B0%E6%BF%80%E5%87%8C.wav), CanonNi (Lingua Libre), CC0
@@ -777,7 +748,6 @@ Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 voca
 - `audio/sho4uda4o.mp3` (受到 shòudào): [File:LL-Q9192 (cmn)-CanonNi-受到.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-CanonNi-%E5%8F%97%E5%88%B0.wav), CanonNi (Lingua Libre), CC0
 - `audio/shu1dia4n.mp3` (书店 shūdiàn): [File:LL-Q9192 (cmn)-Luilui6666-书店.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-Luilui6666-%E4%B9%A6%E5%BA%97.wav), Luilui6666 (Lingua Libre), CC BY-SA 4.0
 - `audio/shuo1hua4.mp3` (说话 shuōhuà): [File:LL-Q9192 (cmn)-CanonNi-说话.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-CanonNi-%E8%AF%B4%E8%AF%9D.wav), CanonNi (Lingua Libre), CC0
-- `audio/wa3ngzha4n.mp3` (网站 wǎngzhàn): [File:LL-Q9192 (cmn)-CanonNi-网站.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-CanonNi-%E7%BD%91%E7%AB%99.wav), CanonNi (Lingua Libre), CC0
 - `audio/wa4imia4n.mp3` (外面 wàimiàn): [File:LL-Q9192 (cmn)-Luilui6666-外面.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-Luilui6666-%E5%A4%96%E9%9D%A2.wav), Luilui6666 (Lingua Libre), CC BY-SA 4.0
 - `audio/we4ishe1ngjia1n.mp3` (卫生间 wèishēngjiān): [File:LL-Q9192 (cmn)-CanonNi-卫生间.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-CanonNi-%E5%8D%AB%E7%94%9F%E9%97%B4.wav), CanonNi (Lingua Libre), CC0
 - `audio/xi4nyo4ngka3.mp3` (信用卡 xìnyòngkǎ): [File:LL-Q9192 (cmn)-Luilui6666-信用卡.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-Luilui6666-%E4%BF%A1%E7%94%A8%E5%8D%A1.wav), Luilui6666 (Lingua Libre), CC BY-SA 4.0
@@ -791,15 +761,17 @@ Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 voca
 - `audio/zho1ngguo2.mp3` (中国 Zhōngguó): [File:LL-Q9192 (cmn)-Luilui6666-中国.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-Luilui6666-%E4%B8%AD%E5%9B%BD.wav), Luilui6666 (Lingua Libre), CC BY-SA 4.0
 - `audio/zuo3bian.mp3` (左边 zuǒbian): [File:LL-Q9192 (cmn)-Luilui6666-左边.wav](https://commons.wikimedia.org/wiki/File:LL-Q9192_%28cmn%29-Luilui6666-%E5%B7%A6%E8%BE%B9.wav), Luilui6666 (Lingua Libre), CC BY-SA 4.0
 
-## Qwen3-TTS 1.7B CustomVoice (166)
+## Qwen3-TTS 1.7B CustomVoice (196)
 
 - `audio/ba1ng.mp3` (帮 bāng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ba1nji2.mp3` (班级 bānjí): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ba1njia1.mp3` (搬家 bānjiā): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ba2ise4.mp3` (白色 báisè): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ba2itia1n.mp3` (白天 báitiān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ba4n.mp3` (半 bàn, 办 bàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ba4ngo1ngshi4.mp3` (办公室 bàngōngshì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/bi4ngre2n.mp3` (病人 bìngrén): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/bia4n.mp3` (变 biàn, 遍 biàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/bu2jia4n.mp3` (不见 bújiàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/bu4xi2ng.mp3` (不行 bùxíng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ca3odi4.mp3` (草地 cǎodì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
@@ -815,12 +787,14 @@ Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 voca
 - `audio/co2ngxia3o.mp3` (从小 cóngxiǎo): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/da3che1.mp3` (打车 dǎchē): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/da3ka1i.mp3` (打开 dǎkāi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/da4i.mp3` (带 dài): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/da4ren.mp3` (大人 dàren): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/da4xia3o.mp3` (大小 dàxiǎo): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/da4xio2ngma1o.mp3` (大熊猫 dàxióngmāo): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/da4xue2she1ng.mp3` (大学生 dàxuéshēng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/de2fe1n.mp3` (得分 défēn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/dehua4.mp3` (的话 dehuà): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/dia4n.mp3` (店 diàn, 电 diàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/dia4nyi3ngyua4n.mp3` (电影院 diànyǐngyuàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/dia4nzi3shu1.mp3` (电子书 diànzǐshū): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/do1ngbe3i.mp3` (东北 dōngběi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
@@ -830,14 +804,20 @@ Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 voca
 - `audio/do4ngwu4yua2n.mp3` (动物园 dòngwùyuán): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/du2shu1.mp3` (读书 dúshū): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/dua3nku4.mp3` (短裤 duǎnkù): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/dua4n.mp3` (段 duàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/dua4nlia4n.mp3` (锻炼 duànliàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/e3rji1.mp3` (耳机 ěrjī): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/fa1ngbia4nmia4n.mp3` (方便面 fāngbiànmiàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/fa1xia4n.mp3` (发现 fāxiàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/fa2ngzi.mp3` (房子 fángzi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/fa4n.mp3` (饭 fàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/fa4ng.mp3` (放 fàng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/fa4ngxue2.mp3` (放学 fàngxué): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/fu1qi1.mp3` (夫妻 fūqī): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ga1otie3.mp3` (高铁 gāotiě): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ga1ozho1ng.mp3` (高中 gāozhōng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ga3n_xi4ngqu4.mp3` (感兴趣 gǎn xìngqù): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- inline `REC["ga4n"]` (干 gàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/go1ngjia1oche1.mp3` (公交车 gōngjiāochē): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/go1ngzuo4ri4.mp3` (工作日 gōngzuòrì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/gua1nji1.mp3` (关机 guānjī): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
@@ -848,32 +828,41 @@ Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 voca
 - `audio/ha3oduo1.mp3` (好多 hǎoduō): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ha3oti1ng.mp3` (好听 hǎotīng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ha3owa2nr.mp3` (好玩儿 hǎowánr): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/he1iba3n.mp3` (黑板 hēibǎn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/he1ise4.mp3` (黑色 hēisè): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ho2ng_lv4de1ng.mp3` (红绿灯 hóng-lǜdēng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ho2ngcha2.mp3` (红茶 hóngchá): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ho4umia4n.mp3` (后面 hòumiàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ho4unia2n.mp3` (后年 hòunián): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/hua2ngse4.mp3` (黄色 huángsè): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/hua4i.mp3` (坏 huài): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/hua4n.mp3` (换 huàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ji1pia4o.mp3` (机票 jīpiào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/jia3npia4o.mp3` (检票 jiǎnpiào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/jia4n.mp3` (见 jiàn, 件 jiàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/jia4qi1.mp3` (假期 jiàqī): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/jie3me4i.mp3` (姐妹 jiěmèi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/jiu3dia4n.mp3` (酒店 jiǔdiàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ka1ihua1.mp3` (开花 kāihuā): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ka1ihui4.mp3` (开会 kāihuì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ka1iji1.mp3` (开机 kāijī): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- inline `REC["ka4n"]` (看 kàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ka4nla2i.mp3` (看来 kànlái): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ke4be3n.mp3` (课本 kèběn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ko1ngtia2o.mp3` (空调 kōngtiáo): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/kua4i.mp3` (块 kuài, 快 kuài): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/kua4iya4o.mp3` (快要 kuàiyào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/la3ore2n.mp3` (老人 lǎorén): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/lia2otia1nr.mp3` (聊天儿 liáotiānr): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/lia4ng.mp3` (辆 liàng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/lo2uti1.mp3` (楼梯 lóutī): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/lu4bia1n.mp3` (路边 lùbiān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/lu4ko3u.mp3` (路口 lùkǒu): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/lu4shang.mp3` (路上 lùshang): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/lv4se4.mp3` (绿色 lǜsè): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ma3lu4.mp3` (马路 mǎlù): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ma4i.mp3` (卖 mài): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ma4n.mp3` (慢 màn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/me2ishi4.mp3` (没事 méishì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/me2npia4o.mp3` (门票 ménpiào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/mi2ngbai.mp3` (明白 míngbai): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
@@ -894,22 +883,30 @@ Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 voca
 - `audio/nv3pe2ngyou.mp3` (女朋友 nǚpéngyou): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/nv3she1ng.mp3` (女生 nǚshēng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/pa1izha4o.mp3` (拍照 pāizhào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/qi3ngwe4n.mp3` (请问 qǐngwèn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/qia2nnia2n.mp3` (前年 qiánnián): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/qia2ntia1n.mp3` (前天 qiántiān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/qiu2cha3ng.mp3` (球场 qiúchǎng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ra4ng.mp3` (让 ràng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/re4nde.mp3` (认得 rènde): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/sha1ngcha3ng.mp3` (商场 shāngchǎng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/sha4ng.mp3` (上 shàng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/sha4ngyi1.mp3` (上衣 shàngyī): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/she1nbia1n.mp3` (身边 shēnbiān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/she1nga1o.mp3` (身高 shēngāo): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/sho1uda4o.mp3` (收到 shōudào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/shu1ba1o.mp3` (书包 shūbāo): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/si4ji4.mp3` (四季 sìjì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/ta4i.mp3` (太 tài): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ti3yu4gua3n.mp3` (体育馆 tǐyùguǎn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/wa3ndia3n.mp3` (晚点 wǎndiǎn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/wa3ngshang.mp3` (网上 wǎngshang): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/wa3ngzha4n.mp3` (网站 wǎngzhàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/wa4i.mp3` (外 wài): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/wa4idi4.mp3` (外地 wàidì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/wa4ima4i.mp3` (外卖 wàimài): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/wa4n.mp3` (万 wàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/wa4ng.mp3` (忘 wàng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/xi1be3i.mp3` (西北 xīběi): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/xi1fa1ng.mp3` (西方 xīfāng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/xi1na2n.mp3` (西南 xīnán): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
@@ -925,7 +922,9 @@ Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 voca
 - `audio/xia3oxue2.mp3` (小学 xiǎoxué): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/xia3oxue2she1ng.mp3` (小学生 xiǎoxuéshēng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/xia4mia4n.mp3` (下面 xiàmiàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xia4ng.mp3` (向 xiàng, 像 xiàng): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/xia4ngji1.mp3` (相机 xiàngjī): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/xia4o.mp3` (笑 xiào): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/xia4oyua2n.mp3` (校园 xiàoyuán): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/xiu1jia4.mp3` (休假 xiūjià): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ya2shua1.mp3` (牙刷 yáshuā): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
@@ -947,6 +946,7 @@ Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 voca
 - `audio/yu4ndo4nghui4.mp3` (运动会 yùndònghuì): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/yu4ndo4ngyua2n.mp3` (运动员 yùndòngyuán): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/ze3nme_ba4n.mp3` (怎么办 zěnme bàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+- `audio/zha4n.mp3` (站 zhàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena, replaced clipped recording), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/zha4ngfu.mp3` (丈夫 zhàngfu): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/zhe4bia1n.mp3` (这边 zhèbiān): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/zhe4r.mp3` (这儿 zhèr): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
@@ -959,3 +959,1197 @@ Mandarin pronunciation audio covering **100% (1000/1000)** of the HSK 1–3 voca
 - `audio/zo3ulu4.mp3` (走路 zǒulù): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/zuo4_fa4n.mp3` (做饭 zuò fàn): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
 - `audio/zuo4ke4.mp3` (做客 zuòkè): Qwen3-TTS-12Hz-1.7B-CustomVoice (Serena), Qwen3-TTS 1.7B (Alibaba Qwen), Apache 2.0
+
+## HSK 3 Speaking — Qwen3-TTS 1.7B CustomVoice (75)
+
+Generated locally via `mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit` (`Serena`, `Apache 2.0`), MP3 `22050 Hz`, mono, `32 kbps`.
+
+- `audio/sp/conn_01.mp3` (我觉得汉语很有意思。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/conn_02.mp3` (因为明天要考试，所以我不能去。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/conn_03.mp3` (首先我想说第一点，然后举个例子。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/conn_04.mp3` (这本书很有意思，而且很有用。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/conn_05.mp3` (虽然有点儿累，但是我很开心。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/conn_06.mp3` (如果有时间，我就去旅游。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/conn_07.mp3` (坐地铁比坐出租车快多了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/conn_08.mp3` (我喜欢运动，比如跑步和游泳。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/conn_09.mp3` (总的来说，健康最重要。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/conn_10.mp3` (以前我觉得很难，现在习惯了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p1_01.mp3` (我今天很高兴。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p1_02.mp3` (他在图书馆看书。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p1_03.mp3` (明天天气会很好。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p1_04.mp3` (我想喝一杯热茶。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p1_05.mp3` (她每天骑自行车上班。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p1_06.mp3` (请把窗户关上。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p1_07.mp3` (我哥哥比我高，也比我爱运动。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p1_08.mp3` (这家饭店的菜很好吃，可是有点儿贵。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p1_09.mp3` (你知道去火车站怎么走吗？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p1_10.mp3` (我一边听音乐，一边做作业。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p1_11.mp3` (老师让我们明天早上八点到学校。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p1_12.mp3` (他已经学了两年汉语了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p1_13.mp3` (因为明天要考试，所以我今天晚上不能出去玩儿。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p1_14.mp3` (如果下午不下雨，我们就去公园打篮球。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p1_15.mp3` (我的手机忘在出租车上了，现在得给司机打电话。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p1_16.mp3` (虽然这件衣服很漂亮，但是我觉得太贵了，不想买。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p1_17.mp3` (周末我常常和朋友一起去爬山，然后在山下吃饭。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p1_18.mp3` (请大家注意，飞机还有二十分钟就要起飞了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p1_19.mp3` (我觉得学习汉语最难的是声调，但是多听多说就会进步。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p1_20.mp3` (先生，您要的那本书已经卖完了，下个星期才有。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p1_21.mp3` (我家离学校不太远，走路十分钟就到了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p1_22.mp3` (他妈妈做的菜比饭店的还好吃。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p1_23.mp3` (你把这些东西放在桌子上吧。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p1_24.mp3` (我们坐地铁去，比坐出租车快多了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p2_a.mp3` (一家人坐在公园的草地上野餐，他们看起来很开心。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p2_b.mp3` (一位女士推着购物车在超市里买东西。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p2_c.mp3` (下雨了，街上的人都打着伞走路。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p2_d.mp3` (医生正在给一位病人看病。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p2_e.mp3` (他们在饭店里看菜单，准备点菜。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p2_f.mp3` (一个男人拿着行李在机场等飞机。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p2_g.mp3` (几个男孩儿在球场上打篮球，玩儿得很高兴。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p2_h.mp3` (妈妈在厨房里做饭，孩子在旁边帮忙。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p2_i.mp3` (同事们坐在办公室里，每个人都在用电脑工作。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p2_j.mp3` (老师站在黑板前，同学们在认真听课。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p3_think.mp3` (嗯，这个问题很有意思。让我想一想。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p3a_01.mp3` (大家好，我叫某某，今年二十五岁，来自越南。我是一名公司职员，每天骑摩托车上班。我的爱好是听…): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p3a_03.mp3` (我最喜欢的爱好是看电影。每个周末我都会和朋友去电影院看一部新电影，有时候也在家里用手机看。…): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p3a_05.mp3` (我最喜欢吃面条，特别是牛肉面。我家附近有一家小饭店，他们的牛肉面又便宜又好吃，我每个星期都…): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p3a_07.mp3` (我最想去中国旅游。我想先去北京看长城，再去上海看夜景，最后去成都吃火锅、看熊猫。我打算跟两…): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p3a_09.mp3` (我觉得健康非常重要。我每天晚上十一点以前睡觉，早上六点半起床。我常常去公园跑步，一个星期跑…): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p3a_11.mp3` (我学汉语有两个原因。第一，我的工作常常和中国公司联系，会说汉语对工作很有帮助。第二，我对中…): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p3a_14.mp3` (我最喜欢春节。春节的时候，全家人从各个地方回到家里，一起吃饭、聊天。孩子们会收到红包，大人…): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p3a_17.mp3` (我喜欢踢足球。我一个星期踢两次，一般是星期三晚上和星期六早上，每次踢一个小时。踢球对身体很…): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p3a_19.mp3` (明年我打算参加HSK考试，考好以后去中国学习半年。我想住在学校的宿舍，认识更多中国朋友。回…): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p3a_20.mp3` (我最难忘的一次经历是去年第一次坐飞机。那天我很早就到了机场，可是因为太紧张，差点儿忘了带护…): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p3q_01.mp3` (请介绍一下你自己。你的名字怎么写？你是哪国人？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p3q_02.mp3` (你家有几口人？你最喜欢家里的谁？为什么？他/她平时做什么？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p3q_03.mp3` (你的爱好是什么？为什么喜欢？你是怎么开始这个爱好的？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p3q_04.mp3` (你每天几点起床？一天的生活是怎么安排的？你最忙的是哪一天？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p3q_05.mp3` (你喜欢吃什么菜？你会做饭吗？你喜欢在家吃还是在外面吃？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p3q_06.mp3` (你喜欢去商店买东西还是在网上买？最近买了什么？买东西时你最看重什么？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p3q_07.mp3` (你最想去哪个国家？你去过什么地方？你喜欢跟谁一起旅游？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p3q_08.mp3` (你最喜欢哪个季节？你们那儿的天气怎么样？下雨天你一般做什么？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p3q_09.mp3` (你怎么保持健康？感冒了你会怎么办？你觉得睡觉重要吗？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p3q_10.mp3` (你怎么去上班或上学？你喜欢坐公共汽车还是骑车？路上要多长时间？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p3q_11.mp3` (你为什么学汉语？你觉得汉语哪里最难？你是怎么练习的？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p3q_12.mp3` (你做什么工作？你喜欢你的工作吗？你的同事或同学怎么样？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p3q_13.mp3` (你喜欢和什么样的人交朋友？你最好的朋友是谁？你们常常做什么？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p3q_14.mp3` (你最喜欢什么节日？这个节日怎么过？你想不想过一次中国的春节？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p3q_15.mp3` (你住在什么样的房子里？你家附近有什么？你喜欢你住的地方吗？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p3q_16.mp3` (你一天用手机几个小时？你常用手机做什么？你觉得手机有什么好处和坏处？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p3q_17.mp3` (你喜欢什么运动？你一个星期运动几次？你觉得运动对身体有什么好处？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p3q_18.mp3` (你周末一般做什么？上个周末你做了什么？你想怎么过下个周末？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p3q_19.mp3` (你以后有什么打算？你想找什么样的工作？为了这个愿望你现在做什么？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/sp/p3q_20.mp3` (说一说你最难忘的一件事。是什么时候发生的？你为什么忘不了？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+
+## Example, Grammar, Reading & Writing Sentences — Qwen3-TTS 1.7B CustomVoice (1109)
+
+Generated locally via `mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit` (`Serena`, `Apache 2.0`), MP3 `22050 Hz`, mono, `32 kbps`.
+
+- `audio/ex/00228f1f.mp3` (夏天我最爱吃西瓜。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/002f2b20.mp3` (你收到我的邮件了吗？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/005eedeb.mp3` (你需要帮忙吗？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/00717de2.mp3` (我们班有很多留学生。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/00727653.mp3` (除了周一，学校图书馆每天都开门，周末也能去。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/01f72a5e.mp3` (你在干什么呢？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/0223926e.mp3` (他是一位有名的画家。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/025e3eb9.mp3` (我学了两个小时汉语。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/026424c9.mp3` (只有多练习，才能进步。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/031f73ea.mp3` (不要总是看别人的东西。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/03576406.mp3` (天气突然变冷了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/039e9d9f.mp3` (他每天早上锻炼身体。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/03a620ef.mp3` (我家养了一只小狗。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/03b4f123.mp3` (他个子很高。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/04218916.mp3` (今天天气挺好的。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/0442bdb1.mp3` (我爱人今天加班。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/04b0c462.mp3` (他每天都学习汉语。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/0515a69c.mp3` (没关系，我不介意。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/05193e03.mp3` (这本书一千块钱。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/051ea811.mp3` (除了英语，他还会说汉语。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/0566c30d.mp3` (这件衣服太大了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/058d5079.mp3` (他比以前瘦多了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/05bd97ed.mp3` (十岁以下的孩子不用买票。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/05c8ad0a.mp3` (他一下课就去球场踢足球，连饭都忘了吃。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/05c9aea9.mp3` (这双鞋你可以试一试。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/064b03ad.mp3` (我只有一个哥哥。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/0670eb9e.mp3` (这家商店今天打折，很多东西都很便宜。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/06ad74cf.mp3` (最后他还是同意了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/06cc05e7.mp3` (他们下个月要搬家。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/0709fcc1.mp3` (这个女孩儿很可爱。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/07195804.mp3` (我刚到家，就下雨了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/0723ead7.mp3` (这件衣服太贵了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/073893b8.mp3` (他还在学校学习。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/074ce933.mp3` (我们坐地铁或者公共汽车去。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/07d6b0a4.mp3` (我坐地铁上班。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/083a50e4.mp3` (她说得很好。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/0848d961.mp3` (他昨天来了，今天又来了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/0851efba.mp3` (你暑假打算做什么？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/088f40c9.mp3` (你快下来吃饭吧。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/089e7eca.mp3` (一个星期有七天。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/08b6ae7d.mp3` (他正在打电话。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/08c90849.mp3` (我很想念我的家人。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/09547993.mp3` (请把你的邮箱告诉我。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/0962c8e8.mp3` (这个市有三百万人口。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/09bee31a.mp3` (树上有一只鸟。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/0a1c2856.mp3` (医生给我检查身体。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/0a2d6db9.mp3` (这个问题太难了，我们一起想办法解决吧。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/0a30326a.mp3` (我听到了一声大叫。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/0ac0dba8.mp3` (只要努力，就能成功。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/0ac504b5.mp3` (别急，慢慢说。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/0b9b5817.mp3` (我刚来中国的时候，不习惯吃这么辣的菜。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/0bc4eaf0.mp3` (我们在天安门前照相。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/0bd1b81a.mp3` (我对音乐很感兴趣。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/0bed5055.mp3` (今天非常热。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/0bfe7393.mp3` (我们先吃饭，然后看电影。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/0c38acb6.mp3` (祝你生日快乐！): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/0c4e72e1.mp3` (我明年去中国。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/0c61c8b7.mp3` (谢谢你帮助我学汉语。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/0ca7cc4d.mp3` (春节是中国最大的节日。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/0d7ddbc4.mp3` (会议已经结束了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/0db187fe.mp3` (她的新衣服很好看。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/0de61743.mp3` (这个菜一点儿也不辣。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/0e699bef.mp3` (我特别喜欢吃中国菜。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/0edd1756.mp3` (我什么都不想吃。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/0f9b151c.mp3` (认识你，我很高兴。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/0fc77bad.mp3` (请打开你的书。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/105a83fe.mp3` (请说慢一点儿。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/107ed986.mp3` (那些书是谁的？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/10b007db.mp3` (我一点儿都不累。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/10dcb38d.mp3` (欢迎你来我们学校！): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/10e6e687.mp3` (你想参加这次比赛吗？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/10f378cc.mp3` (这是一个好机会。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/11187b49.mp3` (他生病了，没来上课。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1122ca72.mp3` (太阳从东边升起来。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/11bd0336.mp3` (奶奶今年七十岁了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1200e43a.mp3` (她一边走路，一边听音乐。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/12152173.mp3` (周末我们一起去爬山吧。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/12268e23.mp3` (他刚出门。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/123882af.mp3` (我喜欢吃面条儿。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/123ba0fa.mp3` (你自己的事自己做。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1263b049.mp3` (请写你的名字。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/12b7c225.mp3` (他生病了，在家休息。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/131e5e0e.mp3` (你累了，休息一下吧。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1333886a.mp3` (你有什么问题吗？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/13713d4c.mp3` (请写下你的姓名。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/138d6963.mp3` (他在一家大公司工作。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/13dfb4b3.mp3` (我买了一些水果。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/144773d0.mp3` (请听这段对话。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/148e2d72.mp3` (爸爸八点上班。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/14a3a230.mp3` (你会用筷子吗？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/15b31049.mp3` (我的数学成绩不太好。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/15be1aab.mp3` (这个苹果很甜。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/169ae492.mp3` (他高兴地笑了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/16cd2cb8.mp3` (我每天早上练太极拳。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1730ea9d.mp3` (我想到一个好办法。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/176914f6.mp3` (我夏天常去游泳。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1831cd6b.mp3` (爷爷每天早上都散步。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/185038ce.mp3` (这里很安全，别担心。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/185cdfb5.mp3` (他在河里游了一会儿。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/18c20159.mp3` (牛奶在冰箱里。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/18c47453.mp3` (房间里突然没电了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/194f0a28.mp3` (我是昨天到的。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1960403e.mp3` (太晚了，我们打车回家吧。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/196df4fe.mp3` (他喜欢喝冰啤酒。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/19e0e142.mp3` (这条街上有很多商店。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1a44f31f.mp3` (这家店卖水果。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1a4542eb.mp3` (他打算明年去中国留学。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1a768612.mp3` (哥哥比我高一点儿。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1aadcb19.mp3` (这张纸的两面都有字。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1ad43ada.mp3` (这家饭馆很便宜。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1ae542be.mp3` (他今天的样子很奇怪。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1aecf99c.mp3` (今天天气阴，可能会下雨。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1b0c7384.mp3` (阿姨在厨房做饭。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1b37d11e.mp3` (妈妈很担心我的身体。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1b3ca94c.mp3` (这个主意不错。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1b4d662e.mp3` (周末我去朋友家做客。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1b5b2ee5.mp3` (他走进去了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1c4e6678.mp3` (他昨天离开了北京。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1c7df3a9.mp3` (桌子上有一些水果。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1cabfd0b.mp3` (门口有一辆红色的车。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1cb7dbae.mp3` (上课时不要说话。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1cbbc26a.mp3` (太晚了，我要回去了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1cd4bab3.mp3` (洗手间在二楼。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1cf99891.mp3` (时间不早了，我得走了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1e10b5f2.mp3` (电影马上就要开始了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1e18378e.mp3` (我的头很疼。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1e425a20.mp3` (你认得这个字吗？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1e5d71c2.mp3` (后天是周末。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1e70a66d.mp3` (他们夫妻俩都是老师。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1e8b6a4f.mp3` (夏天的晚上很热闹。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1eca02b1.mp3` (他不但聪明而且很努力。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1ef6be2e.mp3` (我有时坐公交车上班。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1f34550b.mp3` (医院离我家不远。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1f502244.mp3` (他说了一句汉语。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1f944a57.mp3` (我一般七点吃早饭。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/1faa5fbf.mp3` (你会说中文吗？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/201d7c2b.mp3` (走了一天，我很渴。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/202b35ca.mp3` (你今天感觉怎么样？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/20643351.mp3` (晚上我煮了一碗方便面。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/20768e2b.mp3` (他在北京的大学学习。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/20a7b097.mp3` (他跑得比我快。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/20aba923.mp3` (我们坐电梯上楼吧。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/20bc9e8a.mp3` (下课后我们去吃饭。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/20d1cd65.mp3` (春节我们全家一起过节。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/210cfbd3.mp3` (你住在哪里？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/221c77ce.mp3` (你弟弟个子真高。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/221d88a8.mp3` (他们明年打算结婚。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/222a02e8.mp3` (我们班级有三十个学生。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/226dd66a.mp3` (河水很干净。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/23054734.mp3` (这本书二十元。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/240ad755.mp3` (请等我一下。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2467c81e.mp3` (这个小孩儿真聪明。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/24c4f14b.mp3` (我买了两公斤苹果。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/24d784db.mp3` (你最喜欢哪个季节？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/24f04d4b.mp3` (我吃了三个包子。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/25150b0a.mp3` (爷爷的身体很好。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/25202058.mp3` (你长得像你妈妈。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/25376b60.mp3` (老师说的话你明白了吗？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/25390e44.mp3` (他在比赛中得分最多。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2571359d.mp3` (现在是八点十分。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/257a2904.mp3` (外面下雨了，你带伞了吗？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2586da51.mp3` (杯子里有很多冰。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/259087d8.mp3` (请再给我一碗米饭。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/25997fec.mp3` (新年快乐，祝你身体健康！): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/25b4e31e.mp3` (门开着，你进来吧。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2613d2e1.mp3` (别着急，慢慢说。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/262cdb0b.mp3` (我想买一杯咖啡。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/26964884.mp3` (下周我们放假三天。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/26d1ade7.mp3` (妈妈做的菜很好吃。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/270cc6c6.mp3` (这个游戏很好玩儿。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/277f8047.mp3` (这条路很宽。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/27826bd6.mp3` (王先生是我的老师。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/27cad4bc.mp3` (我的邻居是一位老师，他对我们很好。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/27f70e27.mp3` (我的床很舒服。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/280fa3d5.mp3` (他来自越南。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/28352f58.mp3` (他已经完成了作业。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/28535ddf.mp3` (孩子们在草地上跳来跳去。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/286aa005.mp3` (这里的环境很好。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/28711143.mp3` (他六点就起床了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/294f7d25.mp3` (药店就在医院旁边。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/295c641a.mp3` (他跑得很快。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/299c93ea.mp3` (我觉得这个很好。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/29be53e8.mp3` (草地上长着很多草。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2a1b2428.mp3` (咱们一起去公园玩儿吧。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2a66537a.mp3` (那是我的书。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2a679bdb.mp3` (我们明天早上八点出发。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2a80c814.mp3` (我去过两次上海。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2aec25ac.mp3` (你快上来吧。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2b022b43.mp3` (我们去超市买水果吧。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2b211a4e.mp3` (中国的西北很干燥。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2b38476d.mp3` (他不但聪明，而且努力。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2b62bd16.mp3` (你带钱了吗？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2b9dd563.mp3` (我们周六或者周日去吧。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2bfc037a.mp3` (车站离这儿不远。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2c5d130c.mp3` (你能帮我一下吗？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2c64796e.mp3` (前天我在家看了一天书。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2c65bf50.mp3` (我们走着去吧。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2c678a4a.mp3` (我的汉语没有他那么好。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2cc7aabc.mp3` (我用词典查这个词。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2cd74868.mp3` (我只想休息一会儿。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2cddd059.mp3` (他汉语说得很好。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2cefde27.mp3` (除了他以外，大家都来了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2d2190ca.mp3` (东北的冬天特别冷。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2d33d991.mp3` (谁都知道这件事。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2dd51199.mp3` (白天我在学校学习。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2e06159c.mp3` (我住在三楼。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2e0df7f4.mp3` (你是谁？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2e79d3b1.mp3` (我想吃一个苹果。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2e8710e3.mp3` (下周一就开学了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2eb5f492.mp3` (我小时候住在农村。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2ecba91d.mp3` (睡觉前要刷牙。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2f1161e1.mp3` (东方的天空红了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2f2356d5.mp3` (他是我的同学。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2f6e6542.mp3` (你是哪国人？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/2f91b2f4.mp3` (他连饭都忘了吃。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/302f116d.mp3` (你的手太脏了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/302f50bb.mp3` (山上有很多羊。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/304f2bdf.mp3` (我钥匙丢了，怎么办？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/305ed3b7.mp3` (爸爸不喝酒。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/308cf306.mp3` (前面有一家商店。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/30912a57.mp3` (我姐姐明年要去中国留学。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/3197457e.mp3` (明天见！): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/319ce2ec.mp3` (猫在椅子下面。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/31b6551a.mp3` (他在打电话呢。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/31ce3400.mp3` (A：谢谢你！B：不客气。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/32156a49.mp3` (这本书很有意思。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/32564edc.mp3` (这块手表很漂亮。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/32a2d384.mp3` (他开着汽车去上班。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/32c86332.mp3` (今天我请客，大家随便点。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/32fc7d65.mp3` (他会说汉语。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/338c7de1.mp3` (我买了一包糖。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/33c043ec.mp3` (你不是去过北京吗？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/34340f0e.mp3` (我去书店买书。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/344e90e1.mp3` (请给我一张白纸。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/34786458.mp3` (我今天早上七点就到公司了，比平时早了一个小时。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/34b3b573.mp3` (你别生气了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/34c33b2a.mp3` (他们在体育馆打篮球。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/351dfd8d.mp3` (他想出国学习。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/3540519b.mp3` (这只小狗太可爱了！): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/3543af12.mp3` (别动，我给你拍照。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/357a808c.mp3` (下个月我要休假一周。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/3584a330.mp3` (我给妈妈写了一封信。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/359be069.mp3` (她喜欢黄色的裙子。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/35af99d5.mp3` (现在是三点一刻。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/3615f670.mp3` (开会的地点在二楼。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/366bc0e8.mp3` (秋天的北京非常漂亮。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/367703da.mp3` (我在学习汉语。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/36ab24ce.mp3` (她的脸红了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/36ae569d.mp3` (我们是坐高铁去的上海，从北京出发，四个多小时就到了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/3715de92.mp3` (他很忙，但是很快乐。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/37456f2e.mp3` (明天见，再见！): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/374d2bef.mp3` (你等我一下，我马上就来。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/37d5fa29.mp3` (你没事吧？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/382ec31e.mp3` (请问，卫生间在哪儿？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/3868504e.mp3` (公园里到处都是人。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/38a7bda3.mp3` (我家后面有一座山。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/38b0c8e0.mp3` (我在准备明天的考试。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/39832f67.mp3` (同学们都来了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/39cb231f.mp3` (孩子发烧了，要去医院。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/39d6b774.mp3` (你看见我的钥匙了吗？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/3a43f665.mp3` (你应该按时吃药。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/3a5271da.mp3` (我忘了带牙刷。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/3a5ea2dc.mp3` (老师在办公室里。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/3a7a7d7d.mp3` (到前面的路口往右拐。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/3add0f12.mp3` (我们点两个菜吧。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/3b445ef1.mp3` (住在地铁站旁边，上班很方便。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/3bac6e25.mp3` (我喜欢听音乐。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/3bb0d771.mp3` (你等了很久吗？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/3c01b6fb.mp3` (他们两个人不想分开。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/3c341eb7.mp3` (这个本子是新的。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/3d10adc0.mp3` (今晚的月亮又大又圆。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/3d1b1331.mp3` (爸爸同意我去旅游。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/3d30d2b4.mp3` (我已经吃过饭了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/3d6773cd.mp3` (我家在上海。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/3d75c21c.mp3` (你想喝点儿什么？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/3dae2522.mp3` (这是一本关于中国的书。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/3db187e3.mp3` (你午饭想吃什么？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/3e070495.mp3` (这种水果很好吃。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/3e6358c9.mp3` (桌子上有一个杯子。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/3e7cc1ec.mp3` (明天有一场足球比赛。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/3eb60750.mp3` (你喜欢什么颜色？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/3f00f35c.mp3` (这位是我们的老师。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/3f3811b5.mp3` (这件衣服颜色不错，就是有点儿大，你们有没有小一点儿的？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/3f76e0ed.mp3` (其实我也不太清楚。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/3fc3bd90.mp3` (你在哪儿工作？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/3fd75cea.mp3` (健康比什么都重要。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/3ff84fdb.mp3` (我跟朋友去看电影。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/4017bcab.mp3` (他出去买东西了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/4019b951.mp3` (她总是笑着跟人说话。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/40841acf.mp3` (我本来打算周末去爬山，可是听说周末有大雨，只好在家看书了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/410732f0.mp3` (我已经习惯这里的天气了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/41348cf5.mp3` (这个问题怎么解决？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/4157e365.mp3` (我想喝一杯奶茶。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/42438df7.mp3` (奶奶在院子里养了几只鸡。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/426a9f3d.mp3` (我要一杯热茶。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/42869691.mp3` (我们正在开会。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/42a19696.mp3` (我刚到家，你就来了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/43058a36.mp3` (我会说一点儿汉语。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/43400e3a.mp3` (你先过去，我马上就来。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/434c418e.mp3` (请你等一下。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/43c5960e.mp3` (这次考试很重要，你要认真准备。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/43f13e82.mp3` (今天很冷，多穿点儿。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/440fbbe8.mp3` (你过来一下。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/440fd887.mp3` (这件衣服的颜色很难看。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/444fcb56.mp3` (周末我们去公园玩。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/44c3c39c.mp3` (请坐在这把椅子上。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/44cef21e.mp3` (我最喜欢春天。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/44d27294.mp3` (奶奶明天可以出院了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/44ed88e1.mp3` (我今天没有时间。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/453b7d1a.mp3` (他一直在等你的电话。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/454064b0.mp3` (她的声音很好听。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/45779c41.mp3` (我们的想法不同。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/458b2790.mp3` (请用铅笔写名字。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/4593428c.mp3` (你住在哪儿？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/45b547d3.mp3` (天黑了，好像要下雨了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/4627cd81.mp3` (学校下周开运动会。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/462f77d2.mp3` (我家的窗户朝南。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/46a40838.mp3` (他给我打了一个电话。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/46e14ac6.mp3` (外边很冷，多穿点儿。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/471aab28.mp3` (他有一只黑色的包。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/47230267.mp3` (我喜欢这里的生活。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/47bb0908.mp3` (这只猫很小。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/47d4de4a.mp3` (今天是我的生日。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/47d9a47b.mp3` (蛋糕被小狗吃完了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/47f14527.mp3` (书在桌子上面。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/481773d9.mp3` (她的头发又黑又长。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/48894b55.mp3` (这个难题谁也解决不了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/488d87eb.mp3` (孩子们喜欢玩儿游戏。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/48fd82ae.mp3` (我们一起吃晚饭吧。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/4908887f.mp3` (我的手机在桌子上。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/4910ebed.mp3` (学校前面有一家店。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/4921ddc3.mp3` (我家有八口人。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/493f9eb2.mp3` (他网球打得很好。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/498de42f.mp3` (这个词我读了三遍。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/49bdcd02.mp3` (他在那儿等你。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/49e122d6.mp3` (这是送给你的礼物。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/49e49e0d.mp3` (孩子哭了，快去看看。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/4a962892.mp3` (你几点回来？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/4b5d15e1.mp3` (小王，明天的会议改到下午三点了，你别忘了告诉经理。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/4b7daa11.mp3` (我也是学生。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/4bf7561f.mp3` (昨天我在超市遇见了老师。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/4bffebdf.mp3` (老师对我的成绩很满意。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/4c533b4f.mp3` (这道题太难了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/4c81bc0e.mp3` (我吃饱了，不吃了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/4c84df40.mp3` (虽然很累，但是很高兴。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/4cc28616.mp3` (我的邻居是一位老教师。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/4cd36951.mp3` (我们走错方向了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/4d140f5c.mp3` (他在办公室工作。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/4d71632c.mp3` (太阳从东边升起来了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/4d98163d.mp3` (我发现钱包不见了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/4dfe8a3a.mp3` (你等一下，我马上就来。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/4e7455df.mp3` (我和他的关系很好。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/4f817ad0.mp3` (我们明天在哪儿见面？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/4fb861f8.mp3` (喂，你好，请问你是谁？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/4fe59fa5.mp3` (他十点才起床，太晚了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/507e4b4c.mp3` (我在找我的手机。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/508cbef3.mp3` (他最喜欢踢足球。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/5092cd1c.mp3` (电影刚刚开始。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/50c4c109.mp3` (他很了解西方文化。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/5130ae51.mp3` (这张照片是去年拍的。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/51762e2f.mp3` (图书馆在学校的左边。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/519caf8f.mp3` (他的考试成绩很好。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/51d02876.mp3` (这样做不行。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/51dc4f09.mp3` (如果明天下雨，我就不去了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/51fc9637.mp3` (王经理今天不在公司。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/5227f896.mp3` (我的手机不见了！): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/525afd89.mp3` (门开着，里面没有人。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/526dfce0.mp3` (今天来的人很少。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/527908ad.mp3` (明天可能会下雨。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/5285eb01.mp3` (我是二年级的学生。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/529adfa4.mp3` (因为下雨，所以我没去。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/52a4f0dd.mp3` (这道题我不会做。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/52bc318a.mp3` (快进来吧！): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/52cc83f4.mp3` (汉语越学越有意思。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/534f72ee.mp3` (我在学汉语。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/534fd6f1.mp3` (今天我玩儿得很开心。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/536ed29f.mp3` (我们先吃饭再去看电影。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/5392a77c.mp3` (我知道他的名字。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/53f2e518.mp3` (我弟弟在上初中。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/540c38d8.mp3` (我的房间很小。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/540dc2ff.mp3` (回家要经过一个公园。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/542f1959.mp3` (会议下午三点开始。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/54541032.mp3` (他有一个五岁的儿子。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/548e5124.mp3` (飞机马上就要起飞了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/549403a5.mp3` (这条路很长。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/54cde6ab.mp3` (他在打篮球。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/54d3eca6.mp3` (外面刮大风，你出去的时候把大衣穿上吧，别感冒了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/551e9cf2.mp3` (这些小狗很可爱，它们在玩儿。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/555e6b98.mp3` (我弟弟今年十岁。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/556b32a0.mp3` (外面刮大风了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/55923a50.mp3` (绿茶对身体很好。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/55f10cf3.mp3` (我的电脑坏了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/562565ef.mp3` (我上午有两节课。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/56668841.mp3` (今晚学校有一个晚会。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/56a23303.mp3` (他教我们汉语。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/56f33a06.mp3` (请进，别客气。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/575a6d0d.mp3` (银行就在学校旁边。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/576301a4.mp3` (他每天都跑步。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/577a4b4e.mp3` (我每天走路上班。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/57a39411.mp3` (我喜欢水果，比如苹果。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/5832b6f9.mp3` (今天怎么这么冷？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/58a68bdb.mp3` (请读一下这段话。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/58de70f9.mp3` (现在几点了？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/58f04b2a.mp3` (我每天骑自行车上班。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/59026134.mp3` (河里有一条小船。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/59440428.mp3` (我不太爱吃肉。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/5947d928.mp3` (我家有一个小花园。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/5957fc01.mp3` (我们坐下来聊一聊吧。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/59e9ecfb.mp3` (这里没有那里安静。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/5a5205c7.mp3` (明天你有时间吗？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/5a61c377.mp3` (我每天早上喝咖啡。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/5a6d3370.mp3` (我家离公司不远，走路只要十分钟，所以我每天都走路去上班。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/5a7e8794.mp3` (请给我一瓶矿泉水。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/5a941930.mp3` (请把书放在桌子上。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/5ad33f2b.mp3` (你帮我扫一下地吧。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/5ad68bfa.mp3` (今天的作业很多。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/5b071de9.mp3` (爸爸开车去上班。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/5b2f6710.mp3` (电脑开机要等一会儿。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/5bb5db0e.mp3` (小鸟在天上飞。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/5bd78c3f.mp3` (这个菜真好吃。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/5cc9cb1f.mp3` (听到这个消息，我很难过。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/5cfeffa8.mp3` (这个苹果三块钱。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/5d0d214b.mp3` (我感冒了，一直咳嗽。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/5d2918f2.mp3` (这本书我明天还你。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/5d5e91aa.mp3` (我的腿有点儿疼。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/5d85b021.mp3` (要是你不舒服，就休息吧。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/5db21a73.mp3` (这个问题很简单。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/5e2f1815.mp3` (后来他去了国外工作。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/5e3db02a.mp3` (我爱吃水果。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/5f50c366.mp3` (他今年上高中。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/5f517340.mp3` (这里不能拍照。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/5f897b61.mp3` (我喜欢吃鱼。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/5fa5237f.mp3` (今天风很大。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/5fdf48c1.mp3` (他做事非常认真。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/601634f1.mp3` (你有什么爱好？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/60b0b391.mp3` (我最喜欢上体育课。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/60fd9129.mp3` (晚上我们一起看电视。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/619fd51c.mp3` (他每天都打篮球。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/61dcdda2.mp3` (明天八点上课，你别迟到了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/61e7a968.mp3` (我等了半天，他还没来。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/61f5adb3.mp3` (他受到了老师的表扬。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/62099888.mp3` (我记不住他的名字。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/62763b30.mp3` (我学了两年汉语。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/636cb79f.mp3` (这个城市有三百万人。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/637678b7.mp3` (学汉语最重要的是每天坚持。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/63e118d9.mp3` (周末我喜欢和朋友聊天儿。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/63e61e77.mp3` (这本书很旧了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/644510f4.mp3` (我们的想法不一样。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6452b179.mp3` (过马路时要看红绿灯。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/649f77f6.mp3` (工作日地铁人很多。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/64a0bd8e.mp3` (请给我一个勺子。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/64dfbd8b.mp3` (这些水果很新鲜。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/64e17f01.mp3` (我在网上买了一本书。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/64f045a9.mp3` (你先洗手，然后吃饭。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/64fb3885.mp3` (早上我吃面包和鸡蛋。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/651a43c0.mp3` (吃东西时不要张嘴说话。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6532a19c.mp3` (我花了一百元买衣服。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/654c5192.mp3` (天气会影响我们的计划。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6559b7d6.mp3` (我们的校园非常漂亮。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/659f5bed.mp3` (这个城市变化很大。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/65ae8b89.mp3` (我有一把新雨伞。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/65e6afb0.mp3` (很多人关注这个新闻。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/65ee785e.mp3` (请你读一下这个句子。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/65f695ac.mp3` (他在这件事上受了影响。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/66121acd.mp3` (这家饭馆的菜又便宜又好吃，所以每天中午人都很多。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/664376d9.mp3` (虽然我学汉语才半年，但是已经能跟中国朋友简单地聊天儿了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/66ca1788.mp3` (请给老人让座。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/670b3e26.mp3` (院子里的花开了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/673fd4c7.mp3` (他一边吃饭一边看手机。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/67689305.mp3` (我的想法和你一样。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/67c176f3.mp3` (她的丈夫是老师。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/67c24264.mp3` (孩子们在球场上踢球。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/67ed7e40.mp3` (妈妈包的饺子最好吃。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/692c665d.mp3` (我听懂了他的话。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/69300a85.mp3` (我们正在上课，外面突然下起了大雨。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/69336fb0.mp3` (我很好，你呢？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6944be07.mp3` (她是我们班的女生。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/69998aa2.mp3` (只要努力，你就能学好。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6a0d0a51.mp3` (房间打扫得很干净。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6a3999f5.mp3` (我的房间是三零五。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6a93292f.mp3` (门开着呢。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6ad8c4d5.mp3` (妈妈给我讲了一个故事。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6adbc02d.mp3` (我们坐出租车去机场吧。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6b08799a.mp3` (我后年大学毕业。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6b33ee26.mp3` (请用这个词写一个句子。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6b509fe6.mp3` (他是一个男老师。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6b51ff99.mp3` (你的衣服真漂亮！): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6b6a6eae.mp3` (他会画画儿。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6bb15991.mp3` (他看起来很年轻，其实已经四十岁了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6c560737.mp3` (他从小到大一直住在北京。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6c6aba13.mp3` (我有一个朋友。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6c98eb17.mp3` (这双鞋大小正合适，我买了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6cf06ed6.mp3` (我想多了解一下中国文化。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6cf804d2.mp3` (昨天我没去上班。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6d149e7b.mp3` (你好，很高兴认识你！): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6d186690.mp3` (我有一个新手机。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6d1bb2d6.mp3` (我早上吃了一个鸡蛋。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6d2ba64b.mp3` (今天星期几？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6d70a69b.mp3` (他今天又迟到了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6d94e0a7.mp3` (我们下个月要搬家，新房子离公司很近。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6dce9728.mp3` (这里发生了什么事？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6ddd6672.mp3` (他跟我一样高。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6e3cfce4.mp3` (这些都是我的朋友。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6e4d7166.mp3` (我常去图书馆看书。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6e763e62.mp3` (今天下大雨了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6e8cdd99.mp3` (为了身体健康，他每天早上都去锻炼。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6eed2b16.mp3` (有些学生还没来。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6f49a420.mp3` (桌子上有一张地图。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6f60ed3b.mp3` (火车几点到北京？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/6fd042e7.mp3` (这个词是什么意思？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/700e4a4c.mp3` (我害怕一个人在家。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/704a2d25.mp3` (我买了一条裤子。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/70526f87.mp3` (我用手机查一下地图。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/70d196ea.mp3` (我哥哥在北京工作。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/70e747fc.mp3` (我回家后先洗澡。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/70ec6ea5.mp3` (刚才有人找你。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/70fce17d.mp3` (这个本子只要五毛钱。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/712d42b7.mp3` (你想喝什么饮料？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/715ccce8.mp3` (我们班有三名新同学。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/71b97169.mp3` (天冷了，穿上大衣吧。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/71f23b46.mp3` (我有四个朋友。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/721ab374.mp3` (我家住在三层。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/727d9062.mp3` (孩子已经睡了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/72ddf412.mp3` (我看见他在跑步。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/72eee8a7.mp3` (我有一件事情要告诉你。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/72f179a7.mp3` (早上我去公园跑步。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/7350cc1f.mp3` (过去这里是一片草地。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/736fceb9.mp3` (路上要小心。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/737a34c5.mp3` (下雨了，快穿上雨衣。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/738c5de3.mp3` (这个字你写错了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/73a65397.mp3` (请回答我的问题。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/73b55a02.mp3` (这里很干净，而且很安静。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/73ee3541.mp3` (我在路上遇到了老同学。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/73f0a866.mp3` (除了他，大家都来了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/740419dc.mp3` (妈妈在做饭。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/743d5163.mp3` (出国要带好护照。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/743e6c66.mp3` (这个城市发展得很快。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/74a63b64.mp3` (妈妈给我一杯水。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/74e31e7e.mp3` (你想吃什么？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/7519bf1d.mp3` (我妹妹在上小学。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/7527a29c.mp3` (她买了一条红色的裙子。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/7551ec75.mp3` (我喜欢看电影。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/75838c6e.mp3` (这个字连老师也不认识。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/75aef364.mp3` (出门时别忘了带伞。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/75dd00b8.mp3` (这件衣服很好看。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/75e223f5.mp3` (请进，请坐！): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/75eef5e0.mp3` (这句话我不懂。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/75ffde86.mp3` (周末我们去动物园玩儿。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/762936c1.mp3` (我的头有点儿疼。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/7673e440.mp3` (我收到了一封信。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/77052436.mp3` (他是从外地来的学生。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/77580feb.mp3` (我爸爸是医生。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/77b89d6f.mp3` (春天到了，花都开了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/780ef707.mp3` (快起来，要迟到了！): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/7818f773.mp3` (十八岁以上的人可以参加。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/781ce5a9.mp3` (周末我们去打羽毛球吧。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/7827efc5.mp3` (我终于找到工作了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/78f9d863.mp3` (我们去公园散步吧。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/78f9df61.mp3` (他在中学教数学。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/793b630f.mp3` (我家离公司很远。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/7a1fe7c6.mp3` (我买了一个新笔记本。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/7a35854c.mp3` (这是一种常见的花。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/7a50acd9.mp3` (晚上喝咖啡会影响睡觉。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/7a5b5f5d.mp3` (这个问题不容易回答。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/7a927ae2.mp3` (这件衣服很合适你。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/7b31dc75.mp3` (他把房间打扫得很干净。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/7b6cadcf.mp3` (他唱的歌真难听。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/7b7088fe.mp3` (我只是想问问你。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/7b7a97e2.mp3` (根据天气预报，明天有雨。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/7bad0dfb.mp3` (她的男朋友很高。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/7c579270.mp3` (我的脚很疼。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/7c6aa7f9.mp3` (我们看看地图吧。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/7ca2a814.mp3` (这本书有一百页。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/7caf8a8c.mp3` (这个电视节目很有意思。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/7d5053d3.mp3` (那里有很多人。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/7e16d307.mp3` (他以前住在上海。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/7e208ab9.mp3` (这个商店在哪儿？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/7e298a29.mp3` (外面正在下雨。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/7e49ddc2.mp3` (为了学好汉语，他每天都练习。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/7e4ca4e9.mp3` (我们八点到学校。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/7efaf666.mp3` (他直到十二点才睡觉。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/7f20907e.mp3` (冬天北京很冷。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/7f7ef5e0.mp3` (开车时要注意安全。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/7f8e7bfc.mp3` (这个孩子今年五岁。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/8000c34b.mp3` (他的妻子是医生。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/80051f7b.mp3` (我们一起走吧！): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/8035a7a5.mp3` (司机开车很小心。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/805c5213.mp3` (他把书放在桌子上了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/806c887e.mp3` (你尝一下这个菜。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/80d07e8e.mp3` (同学中，他的成绩最好。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/810df403.mp3` (我晚上喜欢上网。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/81be761e.mp3` (他来中国不久。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/81c5e6a6.mp3` (我在北京住了三天。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/81c660cc.mp3` (她唱歌唱得很好。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/81d4bb8f.mp3` (那个男孩儿是我弟弟。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/81da5982.mp3` (这个房间很大。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/81ee82f9.mp3` (他躺在沙发上看电视。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/81f4bf1c.mp3` (农村的牛都在吃草。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/81ff8304.mp3` (公园里有很多花。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/8225390d.mp3` (请说得慢一点儿。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/82e939f2.mp3` (他坐在我的右边。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/83009153.mp3` (公园里有很多人。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/83131e94.mp3` (除了苹果，我也喜欢香蕉。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/8334d94f.mp3` (你什么时候回家？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/83404986.mp3` (他的箱子又大又重。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/8392fb3b.mp3` (我们去公园吧。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/83d3fd19.mp3` (经理正在开会。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/84203076.mp3` (她穿了一件白色的衣服。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/85464fb4.mp3` (他好像不太高兴。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/85d65e64.mp3` (太热了，开空调吧。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/85e7f8a6.mp3` (大人和孩子都喜欢他。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/8620b3b1.mp3` (我早上吃了两个包子。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/867e4581.mp3` (这次考试我只考了七十分，没有上次好，下次一定要更努力。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/8695639f.mp3` (孩子们在台上表演唱歌。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/86c63401.mp3` (我给你发了一封邮件。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/86c936f9.mp3` (周末我们一起打扫房间。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/86dc5fb1.mp3` (我从家走到学校。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/870e8a66.mp3` (我的自行车被弟弟骑走了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/872da3d9.mp3` (夏天我喜欢吃冰激凌。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/87be8618.mp3` (她的眼睛又大又亮。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/87e961f6.mp3` (明天我们考数学。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/87f117ef.mp3` (天黑了，请开灯。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/880facad.mp3` (我家有三口人。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/881100d2.mp3` (这本字典很有用。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/88211e46.mp3` (这间屋子又大又亮。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/885cb463.mp3` (我愿意帮你的忙。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/886763cc.mp3` (医生正在看病人。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/888d252c.mp3` (这个世界真大。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/889b013a.mp3` (他是我的好朋友。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/8955c55f.mp3` (请打开书的第十页。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/896df8ad.mp3` (太阳从西边落下去。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/89a0f599.mp3` (我去过北京，很喜欢那儿。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/89afad19.mp3` (老师很关心学生。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/89e5d776.mp3` (中午我在学校吃饭。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/8a9607b5.mp3` (这个孩子很聪明。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/8ad09dcf.mp3` (我的手机被弟弟拿走了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/8aed247f.mp3` (我给你发了一条短信。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/8b4d8a93.mp3` (我明天坐飞机去北京。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/8ba4e93d.mp3` (他从楼上走下来了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/8c6072cd.mp3` (我想去，但没时间。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/8c7292d4.mp3` (瓶子里还有一点儿水。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/8c7cac54.mp3` (今天比昨天更冷。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/8c85057b.mp3` (虽然下雨了，可是他还是来了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/8d13f70a.mp3` (今天是我第一次来中国。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/8d1f7dfa.mp3` (这条裙子有点儿短。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/8d5f2eea.mp3` (他懂得怎么照顾孩子。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/8d98b93d.mp3` (你是学生吗？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/8dc68110.mp3` (我们去吃饭吧。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/8e17e12b.mp3` (不好意思，我来晚了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/8e755c81.mp3` (他的书包很重。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/8e7c7973.mp3` (请帮我搬这个箱子。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/8eeb01c6.mp3` (学校在那边。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/8eebe617.mp3` (我们都是学生。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/8f3331cf.mp3` (我叔叔在银行工作。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/8f49d76d.mp3` (孩子们都喜爱这只小猫。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/8f4ff647.mp3` (离考试还有三天。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/8f85a69a.mp3` (南方的冬天不太冷。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/8f8f406f.mp3` (爸爸每天晚上看新闻。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/8f8f4162.mp3` (他的字写得很漂亮。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/9006693f.mp3` (现在是下午三点。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/907c753c.mp3` (你必须按时吃药。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/9094bd4c.mp3` (你会说几种外语？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/90a8fded.mp3` (四川在中国的西南。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/90de6a17.mp3` (请在这里检票。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/912821ca.mp3` (我们学校很大。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/9136cabd.mp3` (孩子们在草地上玩儿。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/91567890.mp3` (下雨了，所以我没去。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/91889a69.mp3` (你姓什么？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/91c25fe2.mp3` (路边有一家小饭馆。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/91e6dbdc.mp3` (最近我很忙。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/91eb8ed1.mp3` (我感冒了，医生让我多喝水、多休息，这几天不要去游泳。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/91fe9489.mp3` (今天是五月三号。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/92088a27.mp3` (你明天来，行吗？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/92aa13b0.mp3` (我走了十分钟。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/931f8f5d.mp3` (今天我上班迟到了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/93c6f983.mp3` (这条裤子有点儿长。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/93fe7983.mp3` (我的银行卡不见了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/94581340.mp3` (她是一名中学生。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/945fade4.mp3` (我得到了一份好工作。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/948928c1.mp3` (学汉语有很多好方法。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/94a84346.mp3` (明天就要考试了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/94c906e8.mp3` (他等你等了半个小时。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/95386918.mp3` (他和女朋友去看电影。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/9597a1bd.mp3` (她喜欢绿色的衣服。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/96f15956.mp3` (他比我矮一点儿。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/96fbba80.mp3` (我决定明天去北京。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/970c265f.mp3` (假期你有什么打算？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/97472663.mp3` (我希望你快点儿好起来。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/977426e2.mp3` (你还想吃别的吗？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/97d72124.mp3` (一年有四个季。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/981a9d7a.mp3` (我听见有人在叫我。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/9836b1bc.mp3` (请打开课本第五页。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/986c621b.mp3` (明天我一定准时到。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/98931177.mp3` (我买了一双新鞋。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/98c39a2d.mp3` (我每天骑自行车上学。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/98ee7611.mp3` (春天来了，树都开花了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/99d5923f.mp3` (我们住在一家宾馆里。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/9a23a82c.mp3` (我是学生。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/9a37e469.mp3` (这件衣服很漂亮，而且也不贵。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/9abaa7bc.mp3` (我喜欢喝热茶。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/9b9993cb.mp3` (奶奶去医院看病了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/9ba50a6a.mp3` (我想借你的词典用一下。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/9c9d6c07.mp3` (我昨天跟他见了一面。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/9ccbdaf3.mp3` (黑板上的字你看得清楚吗？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/9cd9fbdd.mp3` (我家附近有一个超市。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/9d0938e7.mp3` (谢谢你的帮助！): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/9d2716f7.mp3` (我们班有二十个男生。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/9d336d45.mp3` (今天晚上我们点外卖吧。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/9d45c7b9.mp3` (周末我在家看书或听音乐。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/9daddbd7.mp3` (一年有十二个月。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/9db6647c.mp3` (校长在会上讲了话。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/9dfefa73.mp3` (今天是我生日，有蛋糕。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/9e4ec4a1.mp3` (你还记得我吗？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/9f10a1a5.mp3` (爷爷生病了，要住院。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/9f37de29.mp3` (大熊猫喜欢吃竹子。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/9f3ca503.mp3` (他说汉语说得很好。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/9f488ee3.mp3` (太晚了，我得回家了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/9f814fcb.mp3` (我想喝一杯水。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a04b65a3.mp3` (他们买了一套新房子。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a0684234.mp3` (今天天气真好啊！): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a0a8cd46.mp3` (你想选哪一个？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a1025a39.mp3` (我喜欢看中国历史书。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a16059df.mp3` (明天我有事。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a175297c.mp3` (公共汽车站就在前面。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a18aca55.mp3` (今天家里来了客人。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a2157985.mp3` (我家有一只小狗。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a27f9566.mp3` (我听说他要去国外工作。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a2a45403.mp3` (我家住在这个小区。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a2aca876.mp3` (请再说一遍。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a2c5f0c8.mp3` (出门别忘了带雨伞。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a383e541.mp3` (你今天去哪儿？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a4849dce.mp3` (现在是八点半。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a4b5748d.mp3` (这篇课文很有意思。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a4b6d4bc.mp3` (我家附近有一个很大的超市。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a4b82e83.mp3` (今天有点儿冷，多穿点儿衣服。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a4b87858.mp3` (我们一起去看电影吧。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a4cc2a5d.mp3` (小河变成了大河。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a54e22ed.mp3` (这个城市在中国东南。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a5dcce9e.mp3` (老师给我们讲了一个故事。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a61fbe54.mp3` (我吃完饭就去。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a6d8eb95.mp3` (我今天工作很累。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a7110dc9.mp3` (我的手机被弟弟拿走了，你能不能把你的手机借我用一下？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a7238486.mp3` (这件上衣和裤子很配。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a7d5d34a.mp3` (苹果我吃了一半。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a8001e33.mp3` (谢谢你邀请我参加你的生日晚会。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a835d1bf.mp3` (我们正在上课呢。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a86215a9.mp3` (你说得对。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a8afa781.mp3` (你叫什么名字？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a8c95ca9.mp3` (放学后我去打篮球。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a8f7b490.mp3` (今天下午有两节课。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a9200e5e.mp3` (我没有哥哥。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a967209b.mp3` (下雪了，外面很冷。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/a9800876.mp3` (请告诉我你的电话号码。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/aa0cb626.mp3` (这个电影真没意思。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/aa1a0ae6.mp3` (现在是九点。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/aa287f93.mp3` (我认为这个办法很好。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/aa2d96c4.mp3` (有的人喜欢喝茶，有的人喜欢喝咖啡。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/aa52b932.mp3` (你觉得这个电影怎样？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/aa559c24.mp3` (我去过两次北京。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/aa59fb19.mp3` (我的耳朵有点儿疼。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/aa952636.mp3` (我今年二十岁。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ab94b23b.mp3` (天快要黑了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ac675d90.mp3` (这首歌真好听。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ac7a66f0.mp3` (这件事你怎么办？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ac90f11a.mp3` (我有十本书。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/acb6e0e2.mp3` (秋天到了，天气很凉快。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/accfee7f.mp3` (下午我们去看电影。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ad0c549c.mp3` (这里很安静。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ad53ed62.mp3` (汤里再加一点儿盐。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/adfe68d8.mp3` (这个房子有三间屋子。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ae0b99ae.mp3` (你的电话号码是多少？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ae1ba8b8.mp3` (他很聪明，可不努力。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ae36b05a.mp3` (我饿了，想吃饭。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ae4c0a64.mp3` (他每天六点起床。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ae55f6ff.mp3` (图书馆里很安静。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ae60cccb.mp3` (这个多少钱？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ae63dbbd.mp3` (你要努力学习汉语。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ae684132.mp3` (你今天起得真早。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ae706f45.mp3` (老师要求我们按时交作业。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ae79f9a1.mp3` (她在家照顾小孩子。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/af37a4ea.mp3` (你喝茶还是喝咖啡？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/af5f7631.mp3` (今天比较冷，多穿点儿。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/af65b8ab.mp3` (我有两个哥哥。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b00d7bd2.mp3` (请向前走五十米。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b0192c7a.mp3` (我们终于到了机场。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b01b0dce.mp3` (这是一个常用的词。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b0940b55.mp3` (我想去中国旅游。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b09808ee.mp3` (过马路要小心。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b0d2ae36.mp3` (你先走，我随后就到。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b13167d2.mp3` (因为下雨，我没出门。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b160f7de.mp3` (我以为你已经回家了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b18420b7.mp3` (这条路有一百米长。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b2068767.mp3` (你什么时候来北京？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b26a76a5.mp3` (妈妈为什么生气了？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b3c91484.mp3` (出国的时候一定要带好护照。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b3e88656.mp3` (我姐姐是老师。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b46a2d3d.mp3` (路太远了，我们只能坐车去。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b46c36c6.mp3` (门口停着一辆红色的车。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b48b3c9f.mp3` (请到这边来。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b4d64dab.mp3` (桌子上有很多东西。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b4ffc491.mp3` (我正在看书，你来了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b5445084.mp3` (我们要多练习说汉语。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b54a8300.mp3` (今天天气很好。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b562c6b2.mp3` (这是我的猫，它很可爱。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b58ff22e.mp3` (你的名字在这个名单上。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b5b4b1ed.mp3` (吃饭时不要看手机。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b5cfd3e2.mp3` (只要努力就能成功。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b5dce8ed.mp3` (请把门关上。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b5e8736d.mp3` (我一到家就洗澡。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b6010749.mp3` (请把行李放在这里。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b60e7e4c.mp3` (今天是五月一日。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b64476bd.mp3` (他六点就起床了，真早。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b67ce7a5.mp3` (你认识哪些人？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b6a1aa70.mp3` (教室里有很多学生。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b7034428.mp3` (我们九点上课。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b72f3ad2.mp3` (饭前要洗手。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b7b7d627.mp3` (她是一位好医生。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b7efa584.mp3` (我和朋友去看电影。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b8107c2f.mp3` (我越来越喜欢中国菜了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b84b67e2.mp3` (我晚上十点睡觉。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b966d683.mp3` (月光照在窗户上。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/b9b4a714.mp3` (他在用电脑工作。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ba232e33.mp3` (这里有很多选择。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ba9d18af.mp3` (你应该早点儿休息。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/bae20dc8.mp3` (这句话是什么意思？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/baf8cfca.mp3` (这些小学生都很可爱。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/baff0568.mp3` (他喜欢吃面条儿。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/bb2571e4.mp3` (他坚持每天跑步。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/bb3fb13f.mp3` (书在桌子上。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/bb61fe18.mp3` (今天是星期三。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/bb8d5324.mp3` (等了两个小时，公共汽车终于来了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/bba8394a.mp3` (上课要记笔记。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/bbad1e66.mp3` (他们在操场上踢足球。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/bbb1e708.mp3` (老王今年六十岁了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/bbdece14.mp3` (汉语是一种很美的语言。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/bc1ac7b5.mp3` (别担心，他已经到家了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/bc2f0fcb.mp3` (我在家看书。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/bc32d4d6.mp3` (你能帮我一个忙吗？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/bcf9f103.mp3` (我们先吃饭，再去看电影。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/bd058dc8.mp3` (我家旁边有一家超市。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/bd2a36f5.mp3` (我可以用一下你的笔吗？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/bd82cedf.mp3` (苹果掉在地上了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/bdaedb27.mp3` (爸爸每天早上都去公园跑步，已经坚持了十年了，所以身体很健康。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/bdb8cf7f.mp3` (请给我看一下菜单。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/bdb9fa17.mp3` (我晚饭想吃米饭。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/bdc3d145.mp3` (吃饭前要洗手。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/be61e861.mp3` (她们姐妹俩长得很像。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/be8aa1ee.mp3` (他喜欢在图书馆读书。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/beaf2bf8.mp3` (上海是一个大城市。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/bef8cb26.mp3` (睡觉前我会关机。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/bf0fcd9f.mp3` (如果有时间，我就去。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/bf35761a.mp3` (你喜欢哪个？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/bf40bad7.mp3` (那个人是我的老师。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/bf4f9ffc.mp3` (我的牙有点儿疼。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/bf631953.mp3` (这里四季如春。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c02cff33.mp3` (他带了一个新相机。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c09280cf.mp3` (雨越下越大。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c09fd9a9.mp3` (我弟弟上小学三年级。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c0ba52f7.mp3` (你在看什么？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c0eae79c.mp3` (这家饭店的菜很好吃。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c10ff7b3.mp3` (猫在桌子下面。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c14b7f7c.mp3` (我们的老师很好。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c15a2fe3.mp3` (她汉语说得很流利。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c1b6cd13.mp3` (他大概十点能到。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c1c7c71c.mp3` (那个女人是我的老师。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c1e5fcaa.mp3` (天气越来越冷了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c1ed3797.mp3` (这里每天有很多游客。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c2a3c424.mp3` (他是我的同事。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c2b03ecc.mp3` (书在书包里。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c2c5e3af.mp3` (我几乎每天都跑步。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c34ba9c4.mp3` (桌子上有一本书。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c363598e.mp3` (晚上我在家看电视。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c4a82902.mp3` (她今天穿了一条新裙子。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c4ab1606.mp3` (你该休息了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c4dc5340.mp3` (这个汉字怎么写？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c5075d38.mp3` (银行在你的右手边。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c5880ddf.mp3` (他从小就爱画画儿。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c5f332b2.mp3` (我们一块儿去吃饭吧。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c60faf49.mp3` (这个沙发很舒服。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c67a8e19.mp3` (你去过几个国家？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c6c2b2f4.mp3` (新学期从九月开始。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c72d8272.mp3` (其他同学都回家了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c7352bcb.mp3` (你怎么那么高兴？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c759c532.mp3` (周末你有什么打算？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c78d02c9.mp3` (飞机晚点了两个小时。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c7a42def.mp3` (我相信你一定能成功。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c7c60fae.mp3` (你有几个孩子？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c7d2051c.mp3` (桌子上放着一个大盘子。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c7e78b4b.mp3` (他常去图书馆看书。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c7ecdef5.mp3` (你最好明天再去。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c863ad2e.mp3` (天空是蓝色的。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c86c5387.mp3` (他的女儿很可爱。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c8a4a5ed.mp3` (我为你感到高兴。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c8ec11fc.mp3` (桌子上有很多水果。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c933363b.mp3` (学校的东边有一个公园。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c94ed320.mp3` (对不起，我来晚了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c967b03b.mp3` (多听多说能提高汉语水平。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c96f0b98.mp3` (我想送你一本书。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c98e6aa2.mp3` (我想换一件大一点儿的。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c99fa43a.mp3` (好久不见，你好吗？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c9b1d513.mp3` (你快出来看看。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/c9db270a.mp3` (我喜欢喝热红茶。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ca000a39.mp3` (她说得很流利。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ca03b4cb.mp3` (这个字怎么读？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ca52ea60.mp3` (我给妈妈打电话。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ca5974bc.mp3` (星期天你有什么打算？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ca60bcfb.mp3` (明天有一个汉语考试。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/cabbe3b1.mp3` (我喜欢在手机上看电子书。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/cae611dd.mp3` (我们明天去爬山。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/cb19ce89.mp3` (她笑起来很好看。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/cb2505c1.mp3` (北方的冬天很冷。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/cb333ae6.mp3` (这个苹果五块五角。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/cb85e0c5.mp3` (他坐在我们中间。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/cba69bb2.mp3` (你不是去过北京吗？怎么说不知道？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/cbe58d14.mp3` (她们是我的同学。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/cc694d54.mp3` (我早饭吃了一根香蕉。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/cc6b86ac.mp3` (我喜欢听轻松的音乐。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ccb05797.mp3` (那个男人是我的邻居。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ccbac21e.mp3` (我在北京出生。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ccbc1c4a.mp3` (他们都是我的朋友。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/cd051da7.mp3` (我买了三本书。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/cd4bec18.mp3` (他从楼梯上慢慢走下来。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/cd5b6aa1.mp3` (我家离学校很近。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/cd8c3e9c.mp3` (去年我去了中国。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/cdb27945.mp3` (我家有两只小猫。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/cdb3611b.mp3` (院子里有一棵大树。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/cdb38cc0.mp3` (他穿着一件白衬衫。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ce0745c6.mp3` (我从小就怕黑。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ce27f6c6.mp3` (我把作业做完了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ce54081c.mp3` (我每天都吃早饭。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/cf890e1f.mp3` (过年时全家人都回家。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/cf942529.mp3` (公园的门票是五十元。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/cfdd3c6a.mp3` (我把钥匙丢了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/cffe817d.mp3` (请开一下门。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/d06c3c58.mp3` (他是一位有名的名人。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/d08d0d10.mp3` (这个网站上有很多新闻。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/d0e80b81.mp3` (冬天下雪，天气很冷。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/d11ac748.mp3` (你说得很清楚，我听懂了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/d14dabde.mp3` (我买了一件新衣服。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/d1768e16.mp3` (这个电影很好看。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/d19ece74.mp3` (那匹马跑得非常快。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/d1d998de.mp3` (外面在下雨。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/d20229c7.mp3` (我不信他说的话。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/d28f0437.mp3` (虽然很累，但是我很高兴。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/d2b32274.mp3` (你们都是学生吗？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/d2f5ebb6.mp3` (考试前要好好复习。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/d37f0f35.mp3` (他走下去开门了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/d3805e7b.mp3` (不要在这里看手机！): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/d3cf7df5.mp3` (弟弟明天要上学。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/d3d8a4b7.mp3` (星期日我在家休息。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/d4006c9b.mp3` (谢谢你来帮忙。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/d44e0cbf.mp3` (门口站着一个人。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/d45c2068.mp3` (我的同学都很好。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/d4bcb6bd.mp3` (我家的猫很可爱。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/d4e45aae.mp3` (他已经下班回家了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/d4e91b30.mp3` (不要那样说话。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/d6719790.mp3` (我爱我的家人。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/d712cbbe.mp3` (那座山上有很多树。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/d76fbdb3.mp3` (你对音乐有兴趣吗？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/d78be99f.mp3` (爸爸六点下班。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/d832ceaf.mp3` (请给我一支笔。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/d85a728f.mp3` (我们住在这家酒店。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/d8c721d0.mp3` (请告诉我你的名字。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/d9224692.mp3` (学校离这儿不远。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/d97410e8.mp3` (我每天坐公交车上学。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/d9aa7e97.mp3` (这家店的东西很便宜。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/d9e5fa91.mp3` (你买票了吗？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/da648836.mp3` (你等一会儿，他马上来。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/da99a8db.mp3` (我是中国人。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/dac8b29a.mp3` (我平时七点起床。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/db2c1393.mp3` (请拿好你的东西。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/db4d0c67.mp3` (下午我要去开会。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/db5c91a3.mp3` (你想去哪儿？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/db69ab47.mp3` (我五点下班。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/db74b6c4.mp3` (这是我的书。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/db9c3478.mp3` (这个西瓜真甜。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/dbdfac5a.mp3` (我早上六点起床。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/dc8d0451.mp3` (请给我两斤苹果。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/dd0cfb8f.mp3` (请给我一杯水。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/dd573777.mp3` (他对中国文化很感兴趣。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ddafd21e.mp3` (我想问老师一个问题。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ddd7c5af.mp3` (我下午回家。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ddec4ffe.mp3` (夏天我常穿短裤。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ded5e3a6.mp3` (你在做什么？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/def10eff.mp3` (这里的水果很便宜。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/def64b8e.mp3` (请问，洗手间在哪儿？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/df0da942.mp3` (别忘了带钥匙。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/df500076.mp3` (我买了两张机票。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/df5f665d.mp3` (多运动对身体好。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/df7875c7.mp3` (我们正在上课。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/dfd1f2e5.mp3` (你最喜欢什么动物？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/dfed0628.mp3` (我的银行卡找不到了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/dfeff92a.mp3` (虽然今天很累，但是我很高兴。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/dff3c48c.mp3` (你当然可以来我家玩儿。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e060bf3d.mp3` (这里坐地铁很方便。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e06eb9ec.mp3` (我们在电影院门口见面。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e0c346b6.mp3` (你为什么没来？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e12e12a0.mp3` (女生们都在教室里聊天。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e17fc583.mp3` (他是这家饭店的服务员。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e1d9bdcc.mp3` (明天下雨的话，我们就不去了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e31189f6.mp3` (菜太多了，我吃不完。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e34062c3.mp3` (我忘记带手机了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e366dbb4.mp3` (学校后面有一个公园。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e3b209c0.mp3` (妹妹从小就喜欢画画儿，她希望以后能当一个画家。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e3d1e1c7.mp3` (我吃了早饭。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e3e07161.mp3` (听到这个消息，我感到很高兴。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e41c9bed.mp3` (她是我的老师。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e4595ea3.mp3` (这首歌很好听。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e45ed077.mp3` (我每天早上喝牛奶。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e4f8b255.mp3` (孩子长高了不少。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e4fb10ba.mp3` (老师，您好！): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e52f8a67.mp3` (我不喝咖啡。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e545e610.mp3` (我今天生病了，想请假。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e575700d.mp3` (从这儿到机场至少要一个小时。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e613bce4.mp3` (火车快要开了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e62667a5.mp3` (小朋友们在唱歌。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e65e4e92.mp3` (这是主要的原因。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e6b52a52.mp3` (你可以用信用卡付钱。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e6bb0008.mp3` (我经常去那家饭馆。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e71d2cc2.mp3` (请往左拐。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e798da7f.mp3` (你收到我发的邮件了吗？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e80ae138.mp3` (外面下雨了，带上雨伞。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e86da9c2.mp3` (我戴着耳机听音乐。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e8d66f78.mp3` (今天比昨天热多了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e9169b1c.mp3` (我比他高。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e9481fe3.mp3` (盒子里面有一个苹果。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e94f8d3c.mp3` (我们班有二十个学生。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e977b79b.mp3` (现在是早上六点。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/e9f07907.mp3` (他从楼梯走上去了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ea9614ca.mp3` (大家好，我叫小明。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/eadd4a9a.mp3` (你放心，我会照顾好她。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/eb045503.mp3` (你的名字真好听。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/eb253f2b.mp3` (这家饭店的服务很好。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/eb8f073e.mp3` (你最近忙不忙？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ecee36c1.mp3` (我每天早上跑步。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ed0c7966.mp3` (看来明天要下雨。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ed1a75d1.mp3` (他总爱开玩笑。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/edb6cac2.mp3` (我吃完饭了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/edcd988e.mp3` (这里可以坐吗？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ede52697.mp3` (只有多练习，才能说得好。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ee04ace2.mp3` (这些东西一共多少钱？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ee4a0437.mp3` (请向左转。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ee4a127e.mp3` (你认识这个人吗？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ee5561fa.mp3` (这本书对学习很有用。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/eebd6fa2.mp3` (这位女士是我们的经理。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ef657c43.mp3` (商场里的人很多。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/efbd1a7b.mp3` (下周我们去北京。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/efc0c12b.mp3` (以后我会常常给你打电话。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/efc48232.mp3` (我弟弟今年八岁。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f096f438.mp3` (你是怎么来的？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f0f241fa.mp3` (我对中国文化很感兴趣。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f1134c71.mp3` (我们常常一起吃午饭。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f16f9d48.mp3` (我想去海边玩儿。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f19b56a7.mp3` (他昨天晚上发烧了，今天没来上课。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f2131f9d.mp3` (过马路要看红绿灯。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f2521575.mp3` (他想去外国留学。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f279ea63.mp3` (妈妈在厨房做饭。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f2a1ce49.mp3` (这里的人都很热情。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f2eba201.mp3` (妈妈让我早点儿睡。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f3063510.mp3` (她看起来很年轻。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f30d1045.mp3` (学校在公园的北边。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f341e66a.mp3` (你要加一点儿糖吗？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f40664cd.mp3` (你这样做不对。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f40ac3bf.mp3` (我家的洗衣机坏了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f42fdff5.mp3` (我来介绍一下我的朋友。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f469226c.mp3` (我最近有点儿胖了。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f477c4eb.mp3` (坐高铁去上海很快。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f4e6df88.mp3` (我们去机场接朋友。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f588bee3.mp3` (我住在这儿。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f5cee4a6.mp3` (我想去上海旅游。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f5df5977.mp3` (这双鞋我穿着有点儿小。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f62b7e3a.mp3` (这双鞋的大小正合适。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f6734c7f.mp3` (他在门口等你。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f6dfc4b9.mp3` (你应该早点儿睡觉。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f72b098d.mp3` (我去过北京。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f72b7116.mp3` (我前年去过上海。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f7b08894.mp3` (我去机场接朋友。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f7b2a8c2.mp3` (我想去，可是没有时间。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f7ba4b65.mp3` (这件事和他有关。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f7e02390.mp3` (他的汉语不差。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f7f1b041.mp3` (今天天气晴，很暖和。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f8969b65.mp3` (孩子们在玩儿球。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f8c5563b.mp3` (她喜欢跳舞。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f91e9127.mp3` (这是一个学习的好机会，你应该参加。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f9593892.mp3` (我们俩差不多高。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/f95c5612.mp3` (他站在我面前笑了笑。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/fa37488e.mp3` (这家饭店很有名。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/fa386e44.mp3` (老师在黑板上写字。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/fa6f21f4.mp3` (你不用送我，我自己走。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/faed0a27.mp3` (我哥哥是大学生。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/fafe36b6.mp3` (商店里有好多人。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/fb27f130.mp3` (经理对你的工作很满意。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/fb33ba54.mp3` (我家有五口人。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/fb4527e3.mp3` (这个地方很漂亮。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/fb56ae02.mp3` (下一站是人民公园。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/fb94969c.mp3` (爸爸每天早上看报纸。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/fbc91504.mp3` (他是一名篮球运动员。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/fc1b28df.mp3` (他十点才起床。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/fcf5ce15.mp3` (这家饭馆的菜真好吃！): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/fd2aa49e.mp3` (今天天气好极了！): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/fde3d6a6.mp3` (他心里很高兴，但没说出来。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/fe67b503.mp3` (他在比赛中得了第一名。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/fe67bac1.mp3` (爷爷的身体很健康。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/fed7dc96.mp3` (今天有点儿冷。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ff910c97.mp3` (夏天天气很热。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ff9136a8.mp3` (妈妈一直在我身边。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ffc5d067.mp3` (你的身高是多少？): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/ffdc31c6.mp3` (他的汉语水平很高。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
+- `audio/ex/fff5c242.mp3` (请你再说一遍。): Qwen3-TTS 1.7B (`Serena`), Apache 2.0
