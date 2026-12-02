@@ -60,9 +60,16 @@ main{max-width:600px;margin:0 auto;padding:16px 16px calc(var(--nav) + env(safe-
 .tg b{position:relative;font-size:calc(var(--s) * .74);line-height:1;font-weight:400}
 
 /* Thẻ từ */
-.meta{display:flex;justify-content:space-between;align-items:center;color:var(--mu);font-size:14px;margin-bottom:10px}
-.meta .back{border:0;background:none;color:var(--jade);font:inherit;font-weight:600;padding:6px 0;cursor:pointer}
+.meta{display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--mu);font-size:14px;margin-bottom:10px}
+.meta .ml{display:inline-flex;align-items:center;gap:8px;min-width:0;flex-wrap:wrap}
+.meta .back{border:0;background:none;color:var(--jade);font:inherit;font-weight:600;padding:6px 0;cursor:pointer;white-space:nowrap;flex:none}
 .tag{font-size:12px;font-weight:600;color:var(--grid);border:1px solid var(--gridl);border-radius:4px;padding:1px 6px}
+.tag.ok{color:var(--jade);background:var(--jadet);border-color:transparent;border-radius:99px;padding:1px 8px}
+.tag.no{color:var(--bad);background:var(--badt);border-color:transparent;border-radius:99px;padding:1px 8px}
+.done{background:var(--sf);border:1px solid var(--ln);border-radius:var(--r2);padding:28px 18px;text-align:center}
+.done h3{margin:0 0 8px;font-size:20px;font-weight:700}
+.done p{margin:0 0 18px}
+.done .dacts{display:flex;flex-direction:column;gap:10px}
 .face{display:flex;flex-direction:column;align-items:center;width:100%;min-height:300px;justify-content:center;gap:10px;padding:28px 16px;background:var(--sf);border:1px solid var(--ln);border-radius:var(--r2);touch-action:pan-y;transition:transform .18s}
 .face .py{font-size:26px;font-weight:600;color:var(--jade);margin-top:6px}
 .face .vi{font-size:21px;font-weight:600;text-align:center;max-width:28ch}
@@ -535,9 +542,9 @@ const eh=exHash(t);if(EX.has(eh)){say("@ex/"+eh+"|"+t,q,onDone);return}
 tts(t,q,onDone)}
 
 /* ===== Trạng thái chung ===== */
-let S={tab:"card",i:0,fl:false,deck:[],h:[],q:null,g:null,w:null,sp:null,f:""};
+let S={tab:"card",i:0,fl:false,done:false,deck:[],h:[],q:null,g:null,w:null,sp:null,f:""};
 const lvPool=()=>W;
-function mk(){if(P.mode=="miss"){S.deck=nw();S.i=0}else{S.deck=lvPool().filter(w=>!P.unk||!K.has(w.id));S.i=Math.max(0,S.deck.findIndex(w=>w.id==P.pc))}S.fl=false;S.h=[]}
+function mk(){if(P.mode=="miss"){S.deck=nw();S.i=0}else{S.deck=lvPool().filter(w=>!P.unk||!K.has(w.id));S.i=Math.max(0,S.deck.findIndex(w=>w.id==P.pc))}S.fl=false;S.done=false;S.h=[]}
 function topV(){const p=lvPool(),k=p.filter(w=>K.has(w.id)).length;
 $("pbar").style.width=(p.length?k/p.length*100:0)+"%";$("ptxt").textContent=`Đã nhớ ${k}/${p.length} từ${N.size?`, chưa nhớ ${N.size}`:""}`}
 function setV(){const sw=(k,t,d)=>`<button class="sw" role="switch" aria-checked="${!!P[k]}" data-a="pf" data-v="${k}"><span><b>${t}</b><small>${d}</small></span><i></i></button>`;
@@ -550,15 +557,21 @@ $("dlgc").innerHTML=`<h2>Cài đặt <button class="x" data-a="dlgx" aria-label=
 function cardV(){
 const seg=`<div class="seg" role="group" aria-label="Chọn bộ thẻ"><button data-a="mode" data-v="all" aria-pressed="${P.mode!="miss"}">Tất cả từ</button><button data-a="mode" data-v="miss" aria-pressed="${P.mode=="miss"}">Chưa nhớ <b>${N.size}</b></button></div>`;
 if(!S.deck.length)return seg+(P.mode=="miss"?`<div class="empty"><p>Chưa có từ nào cần ôn lại.</p><p class="mu">Bấm “Chưa nhớ” trên thẻ, hoặc trả lời sai trong bài luyện tập, từ đó sẽ được đưa vào đây.</p><button class="btn" data-a="mode" data-v="all">Học tất cả từ</button></div>`:`<div class="empty"><p>Bạn đã nhớ hết ${W.length} từ.</p><button class="btn" data-a="unkoff">Ôn lại tất cả</button></div>`);
+if(S.done){const k=lvPool().filter(w=>K.has(w.id)).length,mm=P.mode=="miss";
+const hd=mm?"Hết 1 lượt ôn từ chưa nhớ!":`Hoàn thành 1 lượt (${S.deck.length} từ)!`;
+const sub=mm?`Còn <b>${S.deck.length}</b> từ chưa nhớ cần ôn tiếp.`:`Đã nhớ <b>${k}</b>/${W.length} từ${N.size?` · còn <b>${N.size}</b> từ chưa nhớ`:""}.`;
+const btns=mm?`<button class="btn p" data-a="crestart">Ôn tiếp ${S.deck.length} từ chưa nhớ</button><button class="btn" data-a="mode" data-v="all">Về tất cả từ</button>`:(N.size?`<button class="btn p" data-a="mode" data-v="miss">Ôn ngay ${N.size} từ chưa nhớ</button><button class="btn" data-a="crestart">Ôn lại từ đầu</button>`:`<button class="btn p" data-a="crestart">Ôn lại từ đầu</button>`);
+return seg+`<div class="meta"><span>Đã hết lượt</span>${S.h.length?`<button class="back" data-a="back">‹ Thẻ trước</button>`:""}</div><div class="done"><h3>${hd}</h3><p class="mu">${sub}</p><div class="dacts">${btns}</div></div>`}
 const w=S.deck[S.i],r=S.fl;
+const st=P.mode=="miss"?"":K.has(w.id)?`<span class="tag ok">Đã nhớ</span>`:N.has(w.id)?`<span class="tag no">Chưa nhớ</span>`:"";
 const top=P.dir==1&&!r?`<span class="vimain">${esc(w.v)}</span>`:tz(w.h);
 const sub=r?`<span class="py">${esc(w.p)}</span>${P.dir==1?"":`<span class="vi">${esc(w.v)}</span>`}`:`<span class="hint">Chạm để xem ${P.dir==1?"chữ Hán":"nghĩa"}</span>`;
-return seg+`<div class="meta"><span>${P.mode=="miss"?"Ôn từ chưa nhớ: ":"Thẻ "}${S.i+1} / ${S.deck.length}</span>${S.h.length?`<button class="back" data-a="back">‹ Thẻ trước</button>`:""}</div>
+return seg+`<div class="meta"><span class="ml"><span>${P.mode=="miss"?"Ôn từ chưa nhớ: ":"Thẻ "}${S.i+1} / ${S.deck.length}</span>${st}</span>${S.h.length?`<button class="back" data-a="back">‹ Thẻ trước</button>`:""}</div>
 <button class="face" id="face" data-a="flip" aria-live="polite">${top}${sub}</button>
 ${r&&w.e?`<div class="ex"><div><p class="zh">${esc(w.e)}</p><p class="mu">${esc(w.ev)}</p></div>${spk(w.e,"Nghe câu")}</div>`:""}
 <div class="acts"><button class="act no" data-a="no">Chưa nhớ</button><button class="act snd" data-a="say" data-t="${esc(w.s)}" aria-label="Nghe từ">${IC.snd}</button><button class="act yes" data-a="yes">Đã nhớ</button></div>
 <p class="tip">Vuốt thẻ sang phải nếu đã nhớ, sang trái nếu chưa nhớ.</p>`}
-function nextCard(){S.i=(S.i+1)%S.deck.length;S.fl=false}
+function nextCard(){if(S.i+1>=S.deck.length){S.done=true;S.fl=false}else{S.i++;S.fl=false}}
 
 /* ===== Luyện tập ===== */
 const wn=w=>`<p><span class="zh">${w.h}</span> <b style="color:var(--jade)">${esc(w.p)}</b>: ${esc(w.v)}</p>${w.e?`<p><span class="zh">${esc(w.e)}</span> ${spk(w.e)}</p><p class="mu">${esc(w.ev)}</p>`:""}`;
@@ -773,7 +786,7 @@ return `<div class="qhead"><button class="x" data-a="gx" aria-label="Thoát">${I
 
 /* ===== Điều khiển ===== */
 function render(){
-if(S.tab=="card"&&S.deck.length&&P.mode!="miss")P.pc=S.deck[S.i].id;P.tab=S.tab;svP();
+if(S.tab=="card"&&S.deck.length&&!S.done&&P.mode!="miss")P.pc=S.deck[S.i].id;P.tab=S.tab;svP();
 topV();document.querySelectorAll(".tabs button").forEach(b=>b.setAttribute("aria-selected",b.dataset.tab==S.tab));
 $("app").innerHTML=S.tab=="card"?cardV():S.tab=="quiz"?quizV():S.tab=="game"?gameV():S.tab=="list"?listV():gramV();
 const ti=$("ti");if(ti)ti.focus()}
@@ -787,10 +800,11 @@ if(a=="lv"){P.lv=v;svP();mk();spCleanup();S.q=null;S.g=null;S.w=null;S.sp=null;c
 if(spAct(a,v)){render();return}
 if(gAct(a,v))return;
 if(a=="unkoff"){P.unk=false;svP();mk()}
-else if(a=="flip"){S.fl=!S.fl;const w=S.deck[S.i];if(P.auto&&S.fl)say(w.s)}
+else if(a=="flip"){if(S.done||!S.deck.length)return;S.fl=!S.fl;const w=S.deck[S.i];if(P.auto&&S.fl)say(w.s)}
 else if(a=="mode"){P.mode=v;svP();mk();if(P.auto&&S.deck.length&&P.dir==0)say(S.deck[S.i].s)}
-else if(a=="back"){const h=S.h.pop();if(!h)return;K.delete(h.id);N.delete(h.id);if(h.k)K.add(h.id);if(h.n)N.add(h.id);save();S.deck=h.deck;S.i=h.i;S.fl=false;if(P.auto&&P.dir==0)say(S.deck[S.i].s)}
-else if(a=="no"||a=="yes"){const w=S.deck[S.i];S.h.push({id:w.id,k:K.has(w.id),n:N.has(w.id),deck:S.deck.slice(),i:S.i});if(S.h.length>50)S.h.shift();if(a=="no")miss(w.id);else{K.add(w.id);N.delete(w.id);save()}if((P.unk||P.mode=="miss")&&a=="yes"){S.deck.splice(S.i,1);if(S.i>=S.deck.length)S.i=0;S.fl=false}else nextCard();if(P.auto&&P.dir==0&&S.deck.length)say(S.deck[S.i].s)}
+else if(a=="crestart"){S.done=false;S.i=0;S.fl=false;S.h=[];if(P.auto&&P.dir==0&&S.deck.length)say(S.deck[0].s)}
+else if(a=="back"){const h=S.h.pop();if(!h)return;K.delete(h.id);N.delete(h.id);if(h.k)K.add(h.id);if(h.n)N.add(h.id);save();S.deck=h.deck;S.i=h.i;S.fl=false;S.done=false;if(P.auto&&P.dir==0)say(S.deck[S.i].s)}
+else if(a=="no"||a=="yes"){if(S.done||!S.deck.length)return;const w=S.deck[S.i];S.h.push({id:w.id,k:K.has(w.id),n:N.has(w.id),deck:S.deck.slice(),i:S.i});if(S.h.length>50)S.h.shift();if(a=="no")miss(w.id);else{K.add(w.id);N.delete(w.id);save()}if((P.unk||P.mode=="miss")&&a=="yes"){S.deck.splice(S.i,1);if(S.i>=S.deck.length){if(S.deck.length)S.done=true;S.i=0}S.fl=false}else nextCard();if(P.auto&&P.dir==0&&S.deck.length&&!S.done)say(S.deck[S.i].s)}
 else if(a=="qs"){spCleanup();S.sp=null;S.tab="quiz";S.w=null;S.qk=b.dataset.k;startQ(v,b.dataset.k);curPre();scrollTo(0,0)}
 else if(a=="qx")S.q=null;
 else if(a=="pk"){const q=S.q,it=q.list[q.n];if(q.a!=null)return;q.a=+v;if(it.o[+v]==it.ok)q.sc++;else{q.miss.push(it.w?`<li><span class="zh">${it.w.h}</span><span>${esc(it.w.p)}, ${esc(it.w.v)}</span></li>`:`<li><span class="zh" style="font-weight:400;font-size:17px">${esc(it.g||"")}</span></li>`);if(it.w){miss(it.w.id)}}
