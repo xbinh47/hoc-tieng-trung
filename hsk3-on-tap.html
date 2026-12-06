@@ -232,6 +232,19 @@ dialog h2{display:flex;justify-content:space-between;align-items:center}
 .chk[aria-checked=true] i{background:var(--jade);border-color:var(--jade)}
 .chk[aria-checked=true] span{color:var(--mu);text-decoration:line-through}
 .spbadge{display:inline-block;font-size:11.5px;font-weight:600;color:var(--jade);background:var(--jadet);border-radius:99px;padding:1px 7px;margin-left:6px;vertical-align:middle}
+.wpat{display:inline-block;max-width:100%;font-size:26px;font-weight:700;color:var(--jade);background:var(--jadet);border:1.5px solid var(--jade);border-radius:var(--r2);padding:10px 18px;line-height:1.35;word-break:keep-all}
+.wchk{list-style:none;padding:0;margin:8px 0 0;font-size:14.5px}
+.wchk li{margin:4px 0;display:flex;gap:6px;align-items:flex-start}
+.wchk .ok{color:var(--jade);font-weight:700}
+.wchk .bad{color:var(--bad);font-weight:700}
+.wchk .warn{color:#B45309;font-weight:700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .wchk .warn{color:#FBBF24}}
+:root[data-theme="dark"] .wchk .warn{color:#FBBF24}
+.wex{display:flex;align-items:flex-start;gap:10px;padding-top:8px;margin-top:8px;border-top:1px solid var(--ln)}
+.wex div{flex:1;min-width:0}
+.wex p{margin:0}
+.wrev{list-style:none;padding:0;margin:12px 0 0;display:flex;flex-direction:column;gap:10px}
+.wrev li{background:var(--sf);border:1px solid var(--ln);border-radius:var(--r2);padding:12px 14px}
 </style>
 </head>
 <body>
@@ -380,6 +393,72 @@ const ORD=`把/我/做完了/作业|我把作业做完了。|Tôi làm xong bài
 终于/我们/到了/机场|我们终于到了机场。|Cuối cùng chúng tôi cũng đến sân bay.
 给/我/打了/他/一个电话|他给我打了一个电话。|Anh ấy gọi cho tôi một cuộc điện thoại.|我给他打了一个电话。`.split("\n").map(l=>{const[c,a,v,a2]=l.split("|");return{c:c.split("/"),a,v,alt:a2?[a2]:[]}});
 
+/* ===== Đề Đặt câu HSK 3.0 (用词造句: 10 đề × 5 câu) ===== */
+const WR3_TITLES=[
+"Đề 1 · Câu chữ 把, 比 & cơ bản",
+"Đề 2 · Bị động 被, 虽然…但是 & 得",
+"Đề 3 · Biến đổi, giả thiết & dự định",
+"Đề 4 · Thứ tự, khoảng cách & 是…的",
+"Đề 5 · Song song, tăng tiến & kinh nghiệm",
+"Đề 6 · Điều kiện, loại trừ & trạng thái",
+"Đề 7 · Điều kiện duy nhất, 越…越 & 连…都",
+"Đề 8 · Thời gian, lựa chọn & mức độ",
+"Đề 9 · Lặp lại 又/再 & từ ly hợp",
+"Đề 10 · Tổng hợp HSK 3.0 nâng cao"
+];
+const WR3=[
+[1,"把","bǎ","Giới từ","đem, lấy (câu chữ 把)",[["把"]],"ba","S + 把 + O + V + thành phần khác (了 / 完 / 在…)","Động từ sau 把 không đứng trơ một mình; cần đi kèm 了, bổ ngữ kết quả (完/好/关上) hoặc vị trí (放在…).",[["我把作业做完了。","Tôi làm xong bài tập rồi."],["请把门关上。","Làm ơn đóng cửa lại."]]],
+[1,"比","bǐ","Giới từ","so với (so sánh hơn)",[["比"]],"bi","A + 比 + B + Tính từ (+ 一点儿 / 多了 / 得多)","Không dùng 很 / 非常 / 真 trước tính từ trong câu chữ 比; muốn nhấn mạnh mức độ hãy đặt 多了 / 得多 sau tính từ.",[["今天比昨天热多了。","Hôm nay nóng hơn hôm qua nhiều."],["哥哥比我高一点儿。","Anh trai cao hơn tôi một chút."]]],
+[1,"正在","zhèngzài","Phó từ","đang (hành động diễn ra)",[["正在"]],"","S + 正在 + V (+ O) (+ 呢)","Biểu thị hành động đang tiếp diễn tại thời điểm nói, có thể thêm 呢 ở cuối câu.",[["我们正在上课。","Chúng tôi đang học."],["他正在打电话。","Anh ấy đang gọi điện thoại."]]],
+[1,"因为……所以……","yīnwèi...suǒyǐ...","Liên từ","vì…nên…",[["因为"],["所以"]],"pair","因为 + nguyên nhân，所以 + kết quả","Nối hai mệnh đề nguyên nhân – kết quả; chủ ngữ có thể đặt trước hoặc sau 因为.",[["因为下雨，所以我没去。","Vì mưa nên tôi không đi."]]],
+[1,"坚持","jiānchí","Động từ","kiên trì, duy trì",[["坚持"]],"","S + 坚持 + V / cụm động từ","Theo sau thường là động từ chỉ thói quen hoặc hành động duy trì lâu dài (每天跑步, 学习汉语…).",[["他坚持每天跑步。","Anh ấy kiên trì chạy bộ mỗi ngày."]]],
+[2,"被","bèi","Giới từ","bị, được (câu bị động)",[["被"]],"bei","O (đối tượng chịu tác động) + 被 + (S) + V + thành phần khác","Động từ sau 被 cần có kết quả hoặc 了 (拿走了, 吃完了…); chủ thể gây ra hành động sau 被 có thể lược nếu không cần nêu rõ.",[["我的手机被弟弟拿走了。","Điện thoại của tôi bị em trai lấy mất."],["蛋糕被小狗吃完了。","Bánh kem bị chó con ăn hết rồi."]]],
+[2,"跟……一样","gēn...yíyàng","Cấu trúc","giống như / bằng…",[["跟","和"],["一样"]],"","A + 跟 / 和 + B + 一样 (+ Tính từ)","Dùng để so sánh bằng; tính từ đứng sau 一样 (一样高, 一样大), cũng có thể dừng ở 一样.",[["他跟我一样高。","Anh ấy cao bằng tôi."],["我的想法和你一样。","Suy nghĩ của tôi giống bạn."]]],
+[2,"虽然……但是……","suīrán...dànshì...","Liên từ","tuy…nhưng…",[["虽然"],["但是","可是"]],"pair","虽然 + A，但是 / 可是 + B","Trong tiếng Trung, 虽然 và 但是 (hoặc 可是) thường đi thành cặp cùng lúc trong một câu.",[["虽然很累，但是很高兴。","Tuy mệt nhưng rất vui."],["虽然下雨了，可是他还是来了。","Tuy trời mưa nhưng anh ấy vẫn đến."]]],
+[2,"得","de","Trợ từ","bổ ngữ trạng thái / mức độ",[["得"]],"de_st","V + 得 + (很 / 非常) + Tính từ; (O) + V + 得 + Tính từ","Đặt ngay sau động từ để miêu tả mức độ/kết quả hành động; nếu động từ có tân ngữ phải lặp động từ hoặc đảo tân ngữ lên trước.",[["她说得很流利。","Cô ấy nói rất lưu loát."],["他汉语说得很好。","Anh ấy nói tiếng Trung rất giỏi."]]],
+[2,"习惯","xíguàn","Động từ","quen với, thói quen",[["习惯"]],"","S + (已经 / 不) 习惯 + N / V (+ 了)","Dùng làm động từ mang tân ngữ trực tiếp (习惯这里的天气) hoặc danh từ (好习惯).",[["我已经习惯这里的天气了。","Tôi đã quen với thời tiết ở đây rồi."]]],
+[3,"越来越","yuèláiyuè","Phó từ","càng ngày càng",[["越来越"]],"","S + 越来越 + Tính từ / Động từ tâm lý (+ 了)","Diễn tả mức độ thay đổi theo thời gian; KHÔNG thêm 很 sau 越来越.",[["天气越来越冷了。","Trời càng ngày càng lạnh."],["我越来越喜欢中国菜了。","Tôi ngày càng thích món Trung Quốc."]]],
+[3,"如果……就……","rúguǒ...jiù...","Liên từ","nếu…thì…",[["如果","要是"],["就"]],"pair","如果 / 要是 + giả thiết，(S) 就 + kết quả","Chủ ngữ của vế sau đứng TRƯỚC 就 (我就去, không viết 就我去).",[["如果有时间，我就去。","Nếu có thời gian, tôi sẽ đi."]]],
+[3,"没有","méiyǒu","Động từ / So sánh","không bằng (so sánh kém)",[["没有"]],"meiyou","A + 没有 + B (+ 这么 / 那么) + Tính từ","Phủ định của câu chữ 比, nghĩa là A không … bằng B.",[["这里没有那里安静。","Ở đây không yên tĩnh bằng ở kia."],["我的汉语没有他那么好。","Tiếng Trung của tôi không giỏi bằng anh ấy."]]],
+[3,"快要……了","kuàiyào...le","Phó từ","sắp…rồi",[["快要"],["了"]],"","S + 快要 + V + 了","Diễn tả việc sắp xảy ra trong thời gian rất gần; khi có mốc thời gian cụ thể như 明天 hãy dùng 就要…了.",[["火车快要开了。","Tàu sắp chạy rồi."]]],
+[3,"打算","dǎsuàn","Động từ","dự định, định",[["打算"]],"","S + 打算 + V (+ O)","Biểu thị kế hoạch, dự định trong tương lai (打算去旅游, 打算做什么).",[["你暑假打算做什么？","Kỳ nghỉ hè bạn định làm gì?"]]],
+[4,"先……再……","xiān...zài...","Phó từ","trước…sau đó…",[["先"],["再","然后"]],"pair","S + 先 + V1，再 / 然后 + V2","Diễn tả trình tự hai hành động nối tiếp nhau (chưa xảy ra hoặc thói quen).",[["我们先吃饭，再去看电影。","Chúng ta ăn cơm trước rồi đi xem phim."]]],
+[4,"离","lí","Giới từ","cách (khoảng cách / thời gian)",[["离"]],"li","A + 离 + B + 很近 / 很远; 离 + mốc thời gian + 还有…","Đặt trước mốc so sánh B để nói khoảng cách không gian hoặc thời gian còn lại.",[["我家离学校很近。","Nhà tôi gần trường."],["离考试还有三天。","Còn ba ngày nữa là thi."]]],
+[4,"地","de","Trợ từ","trợ từ trạng ngữ (một cách…)",[["地"]],"de_adv","Tính từ / Từ láy + 地 + Động từ","Nối tính từ làm trạng ngữ đứng TRƯỚC động từ (khác với 的 + danh từ và động từ + 得).",[["他高兴地笑了。","Anh ấy vui vẻ cười."]]],
+[4,"是……的","shì...de","Cấu trúc","nhấn mạnh thời gian / nơi chốn / cách thức",[["是"],["的"]],"","S + 是 + thời gian / nơi chốn / cách thức + V + 的","Dùng cho sự việc ĐÃ xảy ra để nhấn mạnh chi tiết khi nào, ở đâu, bằng cách nào.",[["我是昨天到的。","Tôi đến hôm qua."],["你是怎么来的？","Bạn đến bằng cách nào?"]]],
+[4,"方便","fāngbiàn","Tính từ","thuận tiện, tiện",[["方便"]],"","S / Địa điểm / Hoạt động + (很 / 不) 方便","Dùng miêu tả giao thông, mua sắm, thời gian thuận tiện.",[["这里坐地铁很方便。","Ở đây đi tàu điện ngầm rất tiện."]]],
+[5,"一边……一边……","yìbiān...yìbiān...","Phó từ","vừa…vừa…",[["一边"],["一边"]],"yibian","S + 一边 + V1 + 一边 + V2","Diễn tả cùng một chủ ngữ làm hai hành động song song cùng lúc.",[["他一边吃饭一边看手机。","Anh ấy vừa ăn cơm vừa xem điện thoại."]]],
+[5,"不但……而且……","búdàn...érqiě...","Liên từ","không những…mà còn…",[["不但"],["而且","还"]],"pair","S + 不但 + A，而且 / 还 + B","Nếu hai vế cùng chủ ngữ thì đặt chủ ngữ TRƯỚC 不但; khác chủ ngữ thì đặt sau 不但.",[["他不但聪明，而且努力。","Anh ấy không những thông minh mà còn chăm chỉ."]]],
+[5,"一点儿也不","yìdiǎnr yě bù","Cấu trúc","không…chút nào",[["一点儿"],["也","都"],["不","没"]],"pair","S + 一点儿也 / 都 + 不 / 没 + Tính từ / V","Nhấn mạnh phủ định hoàn toàn; có thể dùng 也 hoặc 都 và phủ định 不 hoặc 没.",[["这个菜一点儿也不辣。","Món này không cay chút nào."],["我一点儿都不累。","Tôi không mệt chút nào."]]],
+[5,"过","guo","Trợ từ","đã từng (kinh nghiệm)",[["过"]],"","S + V + 过 (+ số lần) + O","Đứng ngay sau động từ diễn tả trải nghiệm từng có trong quá khứ; phủ định dùng 没 + V + 过.",[["我去过北京。","Tôi từng đến Bắc Kinh."],["我去过两次上海。","Tôi đã đến Thượng Hải hai lần."]]],
+[5,"决定","juédìng","Động từ","quyết định",[["决定"]],"","S + 决定 + V (+ O)","Theo sau thường là cụm động từ chỉ hành động đã chốt (决定明天去北京).",[["我决定明天去北京。","Tôi quyết định ngày mai đi Bắc Kinh."]]],
+[6,"只要……就……","zhǐyào...jiù...","Liên từ","chỉ cần…là / thì…",[["只要"],["就"]],"pair","只要 + điều kiện đủ，(S) 就 + kết quả","Nhấn mạnh điều kiện dễ/đủ: chỉ cần có A là sẽ đạt B (khác với 只有…才…).",[["只要努力，就能成功。","Chỉ cần cố gắng là sẽ thành công."]]],
+[6,"除了……以外","chúle...yǐwài","Giới từ","ngoài…ra",[["除了"],["都","还","也"]],"pair","除了 + A (以外)，S + 都 / 还 / 也 + B","以外 có thể lược bỏ; vế sau dùng 都 để loại trừ (trừ A ra đều…), dùng 还/也 để bổ sung (ngoài A ra còn…).",[["除了他，大家都来了。","Ngoài anh ấy ra, mọi người đều đến."],["除了英语，他还会说汉语。","Ngoài tiếng Anh, anh ấy còn biết nói tiếng Trung."]]],
+[6,"着","zhe","Trợ từ","đang ở trạng thái duy trì",[["着"]],"","S + V + 着 (+ O / 呢); Địa điểm + V + 着 + N","Đứng sau động từ biểu thị trạng thái tiếp diễn (门开着呢, 门口站着一个人).",[["门开着呢。","Cửa đang mở."],["门口站着一个人。","Ở cửa có một người đang đứng."]]],
+[6,"一……就……","yī...jiù...","Phó từ","vừa…liền… / hễ…là…",[["一"],["就"]],"yijiu","S + 一 + V1 + 就 + V2","Diễn tả hành động V2 xảy ra ngay lập tức sau V1.",[["我一到家就洗澡。","Tôi vừa về đến nhà là đi tắm."]]],
+[6,"照顾","zhàogù","Động từ","chăm sóc, trông nom",[["照顾"]],"","S + 照顾 + O (người / thú cưng / sức khỏe)","Động từ mang tân ngữ trực tiếp (照顾小孩子, 照顾好自己).",[["她在家照顾小孩子。","Cô ấy ở nhà chăm sóc con nhỏ."]]],
+[7,"只有……才……","zhǐyǒu...cái...","Liên từ","chỉ có…mới…",[["只有"],["才"]],"pair","只有 + điều kiện duy nhất，(S) 才 + kết quả","Nhấn mạnh điều kiện bắt buộc duy nhất; vế sau bắt buộc đi với 才 (không dùng 就).",[["只有多练习，才能进步。","Chỉ có luyện nhiều mới tiến bộ."]]],
+[7,"越……越……","yuè...yuè...","Phó từ","càng…càng…",[["越"],["越"]],"yueyue","S + 越 + A + 越 + B","Diễn tả mức độ B thay đổi theo sự phát triển của A (越学越有意思, 越下越大).",[["汉语越学越有意思。","Tiếng Trung càng học càng thú vị."],["雨越下越大。","Mưa càng lúc càng to."]]],
+[7,"连……也/都","lián...yě/dōu","Giới từ","đến cả…cũng…",[["连"],["也","都"]],"pair","(S) + 连 + N + 都 / 也 + V","Nhấn mạnh trường hợp cực đoan; sau thành phần được nhấn mạnh bắt buộc có 也 hoặc 都.",[["他连饭都忘了吃。","Anh ấy đến cơm cũng quên ăn."],["这个字连老师也不认识。","Chữ này đến thầy giáo cũng không biết."]]],
+[7,"还是","háishi","Liên từ","hay là (câu hỏi lựa chọn)",[["还是"]],"haishi","S + V + A + 还是 + B？","Dùng trong câu hỏi lựa chọn (kết thúc bằng ？, KHÔNG thêm 吗 ở cuối câu).",[["你喝茶还是喝咖啡？","Bạn uống trà hay cà phê?"]]],
+[7,"担心","dānxīn","Động từ","lo lắng, lo",[["担心"]],"","S + (很 / 别) 担心 + O","Có thể mang trực tiếp danh từ hoặc mệnh đề làm tân ngữ (担心我的身体, 别担心).",[["妈妈很担心我的身体。","Mẹ rất lo cho sức khỏe của tôi."]]],
+[8,"或者","huòzhě","Liên từ","hoặc là (câu trần thuật)",[["或者"]],"huozhe","A + 或者 + B (câu trần thuật / đề nghị)","Chỉ dùng trong câu kể hoặc câu đề nghị (…吧), KHÔNG dùng trong câu hỏi lựa chọn.",[["我们周六或者周日去吧。","Chúng ta đi thứ Bảy hoặc Chủ nhật nhé."]]],
+[8,"才","cái","Phó từ","mới (muộn, chậm, khó)",[["才"]],"cai","S + thời gian / điều kiện + 才 + V","Nhấn mạnh hành động xảy ra muộn hơn kỳ vọng; cuối câu thường KHÔNG thêm 了.",[["他十点才起床。","Mười giờ anh ấy mới dậy."]]],
+[8,"就","jiù","Phó từ","đã, liền (sớm, nhanh, dễ)",[["就"]],"","S + thời gian + 就 + V + 了","Nhấn mạnh hành động xảy ra sớm hoặc nhanh hơn kỳ vọng (ngược với 才).",[["他六点就起床了。","Sáu giờ anh ấy đã dậy rồi."]]],
+[8,"有点儿","yǒudiǎnr","Phó từ","hơi (thường điều không như ý)",[["有点儿"]],"youdian","S + 有点儿 + Tính từ / Động từ tâm lý","Đứng TRƯỚC tính từ/động từ, thường mang sắc thái chưa hài lòng (有点儿冷, 有点儿累).",[["今天有点儿冷。","Hôm nay hơi lạnh."]]],
+[8,"影响","yǐngxiǎng","Động từ","ảnh hưởng",[["影响"]],"","A + (会) 影响 + B","Dùng làm động từ mang tân ngữ trực tiếp (影响计划, 影响睡觉).",[["天气会影响我们的计划。","Thời tiết sẽ ảnh hưởng đến kế hoạch của chúng ta."]]],
+[9,"一点儿","yìdiǎnr","Số lượng từ","một chút, một ít",[["一点儿"]],"yidian","Tính từ + 一点儿 / V + 一点儿 + N","Đứng SAU tính từ khi so sánh/yêu cầu (慢一点儿, 便宜一点儿) hoặc TRƯỚC danh từ (一点儿水).",[["请说慢一点儿。","Xin nói chậm một chút."]]],
+[9,"又","yòu","Phó từ","lại (đã xảy ra lặp lại)",[["又"]],"","S + (thời gian) + 又 + V + 了","Dùng cho hành động lặp lại ĐÃ xảy ra trong quá khứ hoặc hiện tại.",[["他昨天来了，今天又来了。","Hôm qua anh ấy đến, hôm nay lại đến."]]],
+[9,"再","zài","Phó từ","lại, nữa (chưa xảy ra)",[["再"]],"","S + 再 + V (+ 一遍 / 一次)","Dùng cho hành động lặp lại CHƯA xảy ra (tương lai, đề nghị, mệnh lệnh).",[["请再说一遍。","Xin nói lại một lần nữa."]]],
+[9,"帮忙","bāngmáng","Từ ly hợp","giúp đỡ, giúp một tay",[["帮"],["忙"]],"bangmang","帮 + ai + (一个) 忙 / 来帮忙","Từ ly hợp KHÔNG mang tân ngữ trực tiếp sau 帮忙; phải tách ra viết 帮我一个忙 hoặc dùng 帮助我.",[["你能帮我一个忙吗？","Bạn giúp tôi một việc được không?"]]],
+[9,"解决","jiějué","Động từ","giải quyết",[["解决"]],"","S + 解决 + 问题 / 困难 / 办法","Thường kết hợp với 问题 (vấn đề), 困难 (khó khăn).",[["这个问题怎么解决？","Vấn đề này giải quyết thế nào?"]]],
+[10,"不是……吗","búshì...ma","Câu phản vấn","chẳng phải…sao?",[["不是"],["吗"]],"fanwen","S + 不是 + sự thật đã biết + 吗？","Câu hỏi phản vấn nhấn mạnh điều người nói tin là đúng, kết thúc bằng dấu hỏi chấm ？.",[["你不是去过北京吗？","Chẳng phải bạn từng đến Bắc Kinh rồi sao?"]]],
+[10,"应该","yīnggāi","Trợ động từ","nên, cần phải",[["应该"]],"","S + 应该 + V (+ O)","Biểu thị lời khuyên, bổn phận hoặc sự suy đoán hợp lý.",[["你应该早点儿休息。","Bạn nên nghỉ ngơi sớm một chút."]]],
+[10,"终于","zhōngyú","Phó từ","cuối cùng cũng",[["终于"]],"","S + 终于 + V + 了","Biểu thị kết quả mong đợi đạt được sau thời gian chờ đợi hoặc nỗ lực.",[["我终于找到工作了。","Cuối cùng tôi cũng tìm được việc làm rồi."]]],
+[10,"对……感兴趣","duì...gǎn xìngqù","Cụm giới từ","hứng thú với…",[["对"],["感兴趣"]],"","S + 对 + N + (很 / 非常) 感兴趣","Lưu ý đặt phó từ mức độ (很 / 非常) ngay TRƯỚC 感兴趣, không đặt sau.",[["我对中国文化很感兴趣。","Tôi rất hứng thú với văn hóa Trung Quốc."]]],
+[10,"什么……都","shénme...dōu","Phiếm chỉ","cái gì cũng… / gì cũng không…",[["什么","谁","哪儿","哪里"],["都","也"]],"after","S + 什么 / 谁 / 哪儿 + 都 / 也 + (不 / 没) + V","Đại từ nghi vấn kết hợp với 都 / 也 mang nghĩa bao hàm tất cả (mọi thứ đều… / chẳng gì cả).",[["我什么都不想吃。","Tôi không muốn ăn gì cả."],["谁都知道这件事。","Ai cũng biết chuyện này."]]]
+].map(([set,w,p,pos,v,req,rule,fm,tip,ex])=>({set,w,p,pos,v,req,rule,fm,tip,ex}));
+
 /* ===== Dữ liệu Luyện nói HSK 3 Speaking (HSKK – HSK 3.0) ===== */
 const SP1=`1|1|我今天很高兴。|Wǒ jīntiān hěn gāoxìng.|Hôm nay tôi rất vui.
 1|2|他在图书馆看书。|Tā zài túshūguǎn kàn shū.|Anh ấy đọc sách ở thư viện.
@@ -487,6 +566,8 @@ const P=Object.assign({slow:false,net:false,auto:true,dir:0,unk:false,lv:"3"},ld
 const svP=()=>sv("hsk3p",P);
 const SPP=Object.assign({plan:{},rub:{}},ld("hsk3sp",{}));
 const svSP=()=>sv("hsk3sp",SPP);
+const WRP=ld("hsk3wr",{});
+const svWR=()=>sv("hsk3wr",WRP);
 const IC={snd:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>',
 x:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>',
 chev:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>'};
@@ -579,7 +660,7 @@ S.q={m,k:S.qk,list,n:0,sc:0,a:null,miss:[]}}
 function menuV(){return `<h2>Luyện tập</h2><p class="lead">Các dạng bài theo đề thi HSK. Câu sai sẽ được đưa lại vào danh sách từ chưa nhớ.</p>
 <p class="grp">Từ vựng</p><div class="menu">${N.size?row("qs","v","复",`Ôn ${N.size} từ chưa nhớ`,"Chọn nghĩa đúng, chỉ với các từ bạn chưa nhớ.",'data-k="miss"'):""}${row("qs","v","义","Chọn nghĩa đúng","Nhìn chữ Hán, chọn nghĩa tiếng Việt.")}${row("qs","l","听","Nghe chọn từ","Nghe phát âm, chọn chữ Hán.")}${row("qs","py","音","Nhìn pinyin chọn chữ","Dạng 书写 phần 2: điền chữ Hán theo pinyin.")}</div>
 <p class="grp">Ngữ pháp và đọc hiểu</p><div class="menu">${row("qs","g","法","Chọn từ đúng ngữ pháp","Điền từ còn thiếu vào câu.")}${row("qs","f","填","Chọn từ điền chỗ trống","Dạng 选词填空: 6 từ cho sẵn, 5 câu.")}${row("qs","tf","判","Đọc và phán đoán đúng sai","Dạng 判断: đọc đoạn văn, xét câu ★.")}</div>
-<p class="grp">Viết</p><div class="menu">${row("ws","o","排","Sắp xếp từ thành câu","Dạng 书写 phần 1: chạm các mảnh theo thứ tự.")}${row("ws","s","造","Đặt câu với từ cho sẵn","Tự viết rồi so với câu mẫu.")}</div>
+<p class="grp">Viết (HSK 3.0)</p><div class="menu">${row("ws","e","写","Bộ 10 đề Đặt câu HSK 3.0","50 câu (10 đề × 5 câu) phủ đủ ngữ pháp HSK 3.0, chấm cấu trúc & giải thích.")}${row("ws","s","造","Đặt câu ngẫu nhiên (1000 từ)","Luyện đặt câu tự do với từng từ bất kỳ trong kho 1000 từ.")}${row("ws","o","排","Sắp xếp từ thành câu","35 câu luyện trật tự câu (dạng 书写 HSK 2.0 / bổ trợ).")}</div>
 <p class="grp">Nói (HSK 3.0 Speaking / HSKK)</p><div class="menu">${row("sps","p1","说","Phần 1: Nghe và lặp lại","24 câu (3 bộ × 8 câu), bấm giờ 10 giây & ghi âm.")}${row("sps","p2","图","Phần 2: Mô tả ảnh (看图说话)","10 tình huống ảnh A–J, bấm giờ 15 giây & câu mẫu.")}${row("sps","p3","答","Phần 3: Trả lời câu hỏi","20 chủ đề + 10 bài mẫu, 3 phút chuẩn bị & 1,5 phút nói.")}${row("sps","guide","纲","Cấu trúc thi, mẫu câu & lịch 14 ngày","Thời gian thi, kho nối ý, lịch luyện và bảng tự chấm.")}</div>`}
 function quizV(){if(S.sp)return spV();if(S.w)return wrV();const q=S.q;
 if(!q)return menuV();
@@ -715,7 +796,54 @@ return false}
 
 /* ===== Viết câu ===== */
 const nzz=s=>s.replace(/[，。？！,.?!\s]/g,"");
-function startW(m){if(m=="o"){const l=sh(ORD).slice(0,10).map(x=>({...x,c:sh(x.c)}));S.w={m,l,n:0,sc:0,pk:[],res:null}}
+const hzOf=s=>(String(s||"").match(/[\u4e00-\u9fff]/g)||[]).join("");
+let WT=null;
+function wrStopTimer(){clearInterval(WT);WT=null}
+function wrStartTimer(sec){wrStopTimer();const s=S.w;if(!s||s.m!="e")return;s.tl=sec;s.run=true;spBeep(780,0.1);render();
+WT=setInterval(()=>{if(!S.w||S.w.m!="e"||!S.w.run){wrStopTimer();return}S.w.tl--;const el=$("wtm");if(el){el.textContent=spFmt(S.w.tl);el.classList.toggle("low",S.w.tl<=60)}
+if(S.w.tl<=0){wrStopTimer();S.w.run=false;spBeep(520,0.22);render()}},1000)}
+function wrCheck(it,raw){
+const s=String(raw||"").trim();
+if(!s)return{ok:false,empty:true,checks:[[false,"Chưa nhập câu tiếng Trung."]],warns:[],hzCount:0};
+const checks=[],warns=[],hz=hzOf(s),needGap=it.w.includes("……")&&it.rule!="after";
+let pos=0,reqOk=true,betweenOk=true,matched=[],reqHz=0;
+for(let i=0;i<it.req.length;i++){const alts=it.req[i];let bi=-1,bt="";
+for(const tok of alts){const k=s.indexOf(tok,pos);if(k!=-1&&(bi==-1||k<bi)){bi=k;bt=tok}}
+if(bi==-1){reqOk=false;break}
+if(i>0&&needGap&&!hzOf(s.slice(pos,bi)).length)betweenOk=false;
+reqHz+=hzOf(bt).length;matched.push([bi,bi+bt.length,bt]);pos=bi+bt.length}
+checks.push([reqOk&&betweenOk,!reqOk?`Chưa chứa đúng từ / cặp từ khóa theo thứ tự (${it.w}).`:!betweenOk?`Cần có thêm thành phần ở giữa cặp từ (${it.w}).`:`Đã dùng đúng từ / cấu trúc khóa (${it.w}).`]);
+const lenOk=hz.length>=4&&hz.length-reqHz>=2;
+checks.push([lenOk,lenOk?`Đủ độ dài câu hoàn chỉnh (${hz.length} chữ Hán).`:`Câu quá ngắn (${hz.length} chữ Hán), hãy viết thành câu đầy đủ hơn.`]);
+if(!/[。？！?!]$/.test(s))warns.push("Nên kết thúc câu bằng dấu chấm (。) hoặc dấu hỏi (？).");
+let trapOk=true;
+if(reqOk&&betweenOk){const f0=matched[0],f1=matched[matched.length-1],before=hzOf(s.slice(0,f0[0])),after=hzOf(s.slice(f1[1]));
+if(it.rule=="ba"&&after.length<3){trapOk=false;checks.push([false,"Sau 把 cần có Tân ngữ + Động từ + thành phần bổ sung (ví dụ: 把作业做完了)."])}
+else if(it.rule=="bei"&&(!before.length||after.length<2)){trapOk=false;checks.push([false,"Câu chữ 被 cần có chủ thể chịu tác động trước 被 và động từ có kết quả sau 被."])}
+else if(it.rule=="bi"){if(!before.length||after.length<2){trapOk=false;checks.push([false,"Câu chữ 比 cần đủ 2 đối tượng so sánh và vị ngữ phía sau (A 比 B + Tính từ)."])}
+else if(/(?:很|非常|十分|真|太)/.test(s.slice(f0[1]).replace(/认真|太阳|太太/g,""))){trapOk=false;checks.push([false,"Không dùng 很 / 非常 / 真 trước tính từ trong câu chữ 比 (hãy dùng 多了 / 得多 ở cuối)."])}}
+else if(it.rule=="meiyou"){if(!before.length||after.length<2){trapOk=false;checks.push([false,"Cần có chủ ngữ trước 没有 và thành phần so sánh / vị ngữ đủ nghĩa sau 没有."])}
+else if(s.includes("比")){trapOk=false;checks.push([false,"Không trộn lẫn 比 và 没有 trong cùng một vế so sánh."])}}
+else if(it.rule=="li"&&after.length<3){trapOk=false;checks.push([false,"Sau 离 cần nêu mốc địa điểm / thời gian và khoảng cách (ví dụ: 离学校很近)."])}
+else if(it.rule=="de_st"&&(!before.length||!after.length)){trapOk=false;checks.push([false,"Trợ từ 得 đứng sau động từ và trước tính từ / bổ ngữ (ví dụ: 说得很好)."])}
+else if(it.rule=="de_adv"&&(!before.length||!after.length)){trapOk=false;checks.push([false,"Trợ từ 地 nối trạng ngữ phía trước với động từ phía sau (ví dụ: 高兴地笑了)."])}
+else if(it.rule=="youdian"&&!after.length){trapOk=false;checks.push([false,"Sau 有点儿 cần có tính từ hoặc động từ đi kèm (ví dụ: 有点儿冷)."])}
+else if(it.rule=="huozhe"){if(!after.length){trapOk=false;checks.push([false,"Sau 或者 cần có lựa chọn thứ hai."])}
+else if(/[？?]$/.test(s)||/吗[。？！?!]?$/.test(s)){trapOk=false;checks.push([false,"或者 dùng cho câu trần thuật; nếu là câu hỏi lựa chọn hãy dùng 还是."])}}
+else if(it.rule=="haishi"&&(!before.length||!after.length)){trapOk=false;checks.push([false,"Cần nêu đủ 2 phương án trước và sau 还是 (ví dụ: 喝茶还是喝咖啡？)."])}
+else if(it.rule=="haishi"||it.rule=="fanwen"){if(!/[？?]$/.test(s))warns.push("Câu hỏi nên kết thúc bằng dấu hỏi chấm (？).")}
+else if(it.rule=="cai"){if(/了[。？！?!]?$/.test(s))warns.push("Với nghĩa “mới (muộn/chậm)”, cuối câu dùng 才 thường KHÔNG thêm 了.")}
+else if(it.rule=="bangmang"){if(/帮忙(?:[我你他她它您]|我们|你们|他们|她们|大家|老师|朋友|妈妈|爸爸|哥哥|姐姐|弟弟|妹妹|同学|同事)/.test(s)){trapOk=false;checks.push([false,"帮忙 là từ ly hợp, KHÔNG đặt tân ngữ người ngay sau 帮忙 (hãy viết 帮我一个忙 hoặc 帮助我)."])}}
+else if((it.rule=="pair"||it.rule=="after"||it.rule=="yibian"||it.rule=="yijiu"||it.rule=="yueyue")&&!after.length){trapOk=false;checks.push([false,"Vế sau của cấu trúc chưa đầy đủ, hãy viết tiếp động từ / tính từ phía sau."])}}
+return{ok:reqOk&&betweenOk&&lenOk&&trapOk,empty:false,checks,warns,hzCount:hz.length}}
+
+function startW(m,setNo){wrStopTimer();
+if(m=="o"){const l=sh(ORD).slice(0,10).map(x=>({...x,c:sh(x.c)}));S.w={m,l,n:0,sc:0,pk:[],res:null}}
+else if(m=="e"){if(!setNo){S.w={m:"e",set:null};return}
+let l,set=setNo=="rand"?0:+setNo;
+if(set==0){l=sh([[1,2],[3,4],[5,6],[7,8],[9,10]].map(([a,b])=>sh(WR3.filter(x=>x.set==a||x.set==b))[0]))}
+else l=WR3.filter(x=>x.set==set);
+S.w={m:"e",set,l,n:0,sc:0,txt:"",chk:null,hist:[],tl:600,run:false}}
 else{const p=lvPool().filter(w=>w.e&&[...w.h].length>1);S.w={m,w:sh(p.length?p:W)[0],show:false,txt:""}}}
 function wrV(){const s=S.w;
 if(s.m=="o"){if(s.n>=s.l.length)return `<div class="score"><div class="n">${s.sc}<small>/${s.l.length}</small></div><p class="mu">câu đúng</p></div><div class="btns"><button class="btn" data-a="wx">Về danh sách</button><button class="btn p" data-a="ws" data-v="o">Làm lượt mới</button></div>`;
@@ -724,6 +852,33 @@ return qhead(s.n,s.l.length,"wx")+`<p class="lead">Sắp xếp các mảnh thàn
 <div class="ans ${done?(s.res?"ok":"bad"):""}">${s.pk.map(j=>`<button class="tk zh" data-a="ou" data-v="${j}" ${done?"disabled":""}>${it.c[j]}</button>`).join("")}</div>
 ${done?`<div class="fb ${s.res?"good":"wrong"}"><div class="h">${s.res?"Chính xác":"Chưa đúng"}${spk(it.a)}</div><p class="zh">${it.a}</p><p class="mu">${it.v}</p></div><div class="next"><button class="btn p" data-a="on">${s.n+1>=s.l.length?"Xem kết quả":"Tiếp tục"}</button></div>`
 :`<div class="pool">${it.c.map((x,j)=>`<button class="tk zh ${s.pk.includes(j)?"used":""}" data-a="oa" data-v="${j}">${x}</button>`).join("")}</div><div class="btns" style="margin-top:20px"><button class="btn" data-a="${s.pk.length?"or":"ok"}">${s.pk.length?"Làm lại":"Bỏ qua"}</button><button class="btn p" data-a="oc" ${s.pk.length==it.c.length?"":"disabled"}>Kiểm tra</button></div>`}`}
+if(s.m=="e"){
+if(s.set==null)return `<div class="qhead"><button class="x" data-a="wx" aria-label="Thoát">${IC.x}</button><span style="flex:1;font-weight:700;color:var(--ink)">Bộ 10 đề Đặt câu HSK 3.0</span></div>
+<p class="lead">Mỗi đề gồm 5 câu cho sẵn từ khóa / cấu trúc trọng tâm HSK 3.0 (用词造句). Hệ thống chấm từ khóa, bẫy ngữ pháp và đối chiếu câu mẫu chuẩn.</p>
+<button class="btn p" style="margin-bottom:14px" data-a="wset" data-v="rand">Thi thử ngẫu nhiên 1 đề (5 câu)</button>
+<div class="menu">${WR3_TITLES.map((t,idx)=>{const n=idx+1,ws=WR3.filter(x=>x.set==n).map(x=>x.w).join(" · "),sc=WRP[n];
+return row("wset",n,"写",`${esc(t)}${sc!=null?`<span class="spbadge">${sc}/5</span>`:""}`,ws)}).join("")}</div>`;
+if(s.n>=s.l.length){const nxt=s.set>0&&s.set<10?`<button class="btn p" data-a="wset" data-v="${s.set+1}">Làm tiếp Đề ${s.set+1} ›</button>`:"";
+return `<div class="qhead"><button class="x" data-a="wmenu" aria-label="Về danh sách đề">${IC.x}</button><span style="flex:1;font-weight:700">${s.set?"Kết quả Đề "+s.set:"Kết quả Đề ngẫu nhiên"}</span></div>
+<div class="score"><div class="n">${s.sc}<small>/${s.l.length}</small></div><p class="mu">câu đạt kiểm tra cấu trúc</p></div>
+<ul class="wrev">${s.hist.map((h,i)=>`<li><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px"><b>${i+1}. <span class="zh">${esc(h.it.w)}</span> <small class="mu">(${esc(h.it.p)})</small></b><span class="tag ${h.ok?"ok":"no"}">${h.ok?"Đạt":h.skipped?"Bỏ qua":"Chưa đạt"}</span></div>
+<p class="zh" style="margin:0 0 6px;font-size:16px">${h.txt?esc(h.txt):`<span class="mu" style="font-family:inherit;font-size:14px">(Chưa nhập câu)</span>`}</p>
+<div class="wex"><div><p class="zh">${esc(h.it.ex[0][0])}</p><p class="mu" style="font-size:14px">${esc(h.it.ex[0][1])}</p></div>${spk(h.it.ex[0][0],"Nghe câu mẫu")}</div></li>`).join("")}</ul>
+<div class="btns" style="margin-top:16px"><button class="btn" data-a="wmenu">Về danh sách 10 đề</button>${nxt||`<button class="btn p" data-a="wset" data-v="${s.set||"rand"}">Làm lại đề này</button>`}</div>
+${nxt?`<button class="btn" style="margin-top:10px" data-a="wset" data-v="${s.set}">Làm lại Đề ${s.set}</button>`:""}`}
+const it=s.l[s.n],fw0=fw(it.w),wDisp=!it.w.includes("……")&&!it.w.includes("/")&&[...it.w].length<=4?tz(it.w,"md"):`<div class="wpat zh">${esc(it.w)}</div>`;
+const hzLen=hzOf(s.txt).length,ch=s.chk;
+return qhead(s.n,s.l.length,"wmenu")+`<div class="tbar"><div><div class="mu" style="font-size:12.5px">${s.set?"Đề "+s.set:"Đề ngẫu nhiên"} · Câu ${s.n+1}/5</div><div id="wtm" class="tnum ${s.tl<=60?"low":""}">${spFmt(s.tl)}</div></div><div class="tbtns"><button class="sbtn p" data-a="wtm">${s.run?"Đặt lại 10:00":"Bấm giờ 10:00"}</button>${s.run?`<button class="sbtn" data-a="wstop">Dừng</button>`:""}</div></div>
+<div class="spbox" style="text-align:center"><div class="mu" style="font-size:13px;margin-bottom:10px">${esc(it.pos)} · Đặt 1 câu hoàn chỉnh với từ cho sẵn</div>${wDisp}<p style="margin:10px 0 0"><b style="color:var(--jade)">${esc(it.p)}</b> ${fw0?spk(fw0.s,"Nghe từ"):""}</p><p class="mu" style="margin:2px 0 0">${esc(it.v)}</p>
+${!ch?`<details style="margin-top:12px;text-align:left"><summary style="padding:10px 12px;font-size:14px">Xem gợi ý cấu trúc ngữ pháp</summary><div><p class="fm" style="margin:0">${esc(it.fm)}</p></div></details>`:""}</div>
+<textarea id="ws" class="inp zh" placeholder="Nhập câu tiếng Trung của bạn (có chứa từ trên, kết thúc bằng 。 hoặc ？)..." ${ch?"disabled":""}>${esc(s.txt)}</textarea>
+<div class="mu" style="font-size:13px;margin:4px 0 0;text-align:right" id="wcnt">${hzLen} chữ Hán</div>
+${!ch?`<div class="btns"><button class="btn" data-a="wskip">Bỏ qua / Xem mẫu</button><button class="btn p" data-a="wchk">Chấm &amp; giải thích</button></div>`
+:`<div class="fb ${ch.ok?"good":"wrong"}"><div class="h">${ch.skipped?"Câu mẫu &amp; giải thích":ch.ok?"Đạt kiểm tra cấu trúc ✓":"Chưa đạt — xem gợi ý sửa"}</div>
+${ch.checks.length||ch.warns.length?`<ul class="wchk">${ch.checks.map(([ok,msg])=>`<li><span class="${ok?"ok":"bad"}">${ok?"✓":"✗"}</span><span>${esc(msg)}</span></li>`).join("")}${ch.warns.map(msg=>`<li><span class="warn">⚠</span><span>${esc(msg)}</span></li>`).join("")}</ul>`:""}
+<p class="fm" style="margin:10px 0 6px">${esc(it.fm)}</p><p class="mu" style="margin:0 0 4px;font-size:14.5px">${esc(it.tip)}</p>
+${it.ex.map(([zh,vi])=>`<div class="wex"><div><p class="zh" style="font-size:19px">${esc(zh)}</p><p class="mu" style="font-size:14px">${esc(vi)}</p></div>${spk(zh,"Nghe câu mẫu")}</div>`).join("")}</div>
+<div class="btns"><button class="btn" data-a="wretry">Viết lại câu này</button><button class="btn p" data-a="wnext">${s.n+1>=s.l.length?"Xem tổng kết":"Câu tiếp theo ›"}</button></div>`}`}
 const w=s.w;
 return `<div class="qhead"><button class="x" data-a="wx" aria-label="Thoát">${IC.x}</button><span style="flex:1">Đặt câu với từ cho sẵn</span></div><div class="prompt">${tz(w.h,"md")}<p style="margin:10px 0 0"><b style="color:var(--jade)">${esc(w.p)}</b> ${spk(w.s)}</p><p class="mu" style="margin:2px 0 0">${esc(w.v)}</p></div><textarea id="ws" class="inp zh" placeholder="Viết câu của bạn ở đây">${esc(s.txt)}</textarea>
 ${s.show?`<div class="fb"><div class="h">Câu mẫu${spk(w.e)}</div><p class="zh">${esc(w.e)}</p><p class="mu">${esc(w.ev)}</p></div>`:""}<div class="btns">${s.show?`<button class="btn" data-a="wx">Về danh sách</button><button class="btn p" data-a="ws" data-v="s">Từ khác</button>`:`<button class="btn" data-a="ws" data-v="s">Từ khác</button><button class="btn p" data-a="wsh">Xem câu mẫu</button>`}</div>`}
@@ -782,9 +937,11 @@ function act(a,v,b){
 if(a=="say"){say(b.dataset.t);return}
 if(a=="pf"){P[v]=!P[v];if(v=="dir"){P.dir=P.dir?1:0;S.fl=false}svP();if(v=="unk")mk();setV();render();if(v=="slow")say("@ni3_ha3o|你好");else if(v=="net")say("你好");return}
 if(a=="dlgx"){$("dlg").close();return}
-if(a=="reset"){if(confirm("Xóa toàn bộ tiến độ (đã nhớ và chưa nhớ)? Việc này không hoàn tác được.")){K.clear();N.clear();save();P.pc=null;svP();mk();render()}return}
-if(a=="lv"){P.lv=v;svP();mk();spCleanup();S.q=null;S.g=null;S.w=null;S.sp=null;clearInterval(T);setV();render();return}
+if(a=="reset"){if(confirm("Xóa toàn bộ tiến độ (đã nhớ và chưa nhớ)? Việc này không hoàn tác được.")){wrStopTimer();K.clear();N.clear();save();P.pc=null;svP();mk();render()}return}
+if(a=="lv"){P.lv=v;svP();mk();spCleanup();wrStopTimer();S.q=null;S.g=null;S.w=null;S.sp=null;clearInterval(T);setV();render();return}
+if(a=="sps")wrStopTimer();
 if(spAct(a,v)){render();return}
+if(a=="gs")wrStopTimer();
 if(gAct(a,v))return;
 if(a=="unkoff"){P.unk=false;svP();mk()}
 else if(a=="flip"){if(S.done||!S.deck.length)return;S.fl=!S.fl;const w=S.deck[S.i];if(P.auto&&S.fl)say(w.s)}
@@ -792,13 +949,21 @@ else if(a=="mode"){P.mode=v;svP();mk();if(P.auto&&S.deck.length&&P.dir==0)say(S.
 else if(a=="crestart"){S.done=false;S.i=0;S.fl=false;S.h=[];if(P.auto&&P.dir==0&&S.deck.length)say(S.deck[0].s)}
 else if(a=="back"){const h=S.h.pop();if(!h)return;K.delete(h.id);N.delete(h.id);if(h.k)K.add(h.id);if(h.n)N.add(h.id);save();S.deck=h.deck;S.i=h.i;S.fl=false;S.done=false;if(P.auto&&P.dir==0)say(S.deck[S.i].s)}
 else if(a=="no"||a=="yes"){if(S.done||!S.deck.length)return;const w=S.deck[S.i];S.h.push({id:w.id,k:K.has(w.id),n:N.has(w.id),deck:S.deck.slice(),i:S.i});if(S.h.length>50)S.h.shift();if(a=="no")miss(w.id);else{K.add(w.id);N.delete(w.id);save()}if((P.unk||P.mode=="miss")&&a=="yes"){S.deck.splice(S.i,1);if(S.i>=S.deck.length){if(S.deck.length)S.done=true;S.i=0}S.fl=false}else nextCard();if(P.auto&&P.dir==0&&S.deck.length&&!S.done)say(S.deck[S.i].s)}
-else if(a=="qs"){spCleanup();S.sp=null;S.tab="quiz";S.w=null;S.qk=b.dataset.k;startQ(v,b.dataset.k);curPre();scrollTo(0,0)}
+else if(a=="qs"){spCleanup();wrStopTimer();S.sp=null;S.tab="quiz";S.w=null;S.qk=b.dataset.k;startQ(v,b.dataset.k);curPre();scrollTo(0,0)}
 else if(a=="qx")S.q=null;
 else if(a=="pk"){const q=S.q,it=q.list[q.n];if(q.a!=null)return;q.a=+v;if(it.o[+v]==it.ok)q.sc++;else{q.miss.push(it.w?`<li><span class="zh">${it.w.h}</span><span>${esc(it.w.p)}, ${esc(it.w.v)}</span></li>`:`<li><span class="zh" style="font-weight:400;font-size:17px">${esc(it.g||"")}</span></li>`);if(it.w){miss(it.w.id)}}
 if(P.auto&&it.w&&it.full==it.w.s)say(it.w.s)}
 else if(a=="nx"){S.q.n++;S.q.a=null;curPre();scrollTo(0,0)}
 else if(a=="ws"){spCleanup();S.sp=null;S.tab="quiz";S.q=null;startW(v);if(P.auto&&S.w.m=="s")say(S.w.w.s);scrollTo(0,0)}
-else if(a=="wx")S.w=null;
+else if(a=="wx"){wrStopTimer();S.w=null}
+else if(a=="wset"){startW("e",v=="rand"?"rand":+v);scrollTo(0,0)}
+else if(a=="wmenu"){wrStopTimer();S.w={m:"e",set:null};scrollTo(0,0)}
+else if(a=="wtm"){wrStartTimer(600);return}
+else if(a=="wstop"){wrStopTimer();if(S.w)S.w.run=false}
+else if(a=="wchk"){if(S.w&&S.w.m=="e")S.w.chk=wrCheck(S.w.l[S.w.n],S.w.txt)}
+else if(a=="wskip"){if(S.w&&S.w.m=="e")S.w.chk={ok:false,skipped:true,checks:[],warns:[]}}
+else if(a=="wretry"){if(S.w&&S.w.m=="e")S.w.chk=null}
+else if(a=="wnext"){if(S.w&&S.w.m=="e"){const s=S.w,it=s.l[s.n],ok=!!(s.chk&&s.chk.ok);if(ok)s.sc++;s.hist.push({it,txt:s.txt.trim(),ok,skipped:!!(s.chk&&s.chk.skipped)});s.n++;s.txt="";s.chk=null;if(s.n>=s.l.length){wrStopTimer();s.run=false;if(s.set>0){const prev=WRP[s.set]||0;if(s.sc>=prev){WRP[s.set]=s.sc;svWR()}}}scrollTo(0,0)}}
 else if(a=="wsh")S.w.show=true;
 else if(a=="oa"){const s=S.w;if(!s.pk.includes(+v))s.pk.push(+v)}
 else if(a=="ou"){const s=S.w;s.pk=s.pk.filter(j=>j!=+v)}
@@ -807,9 +972,9 @@ else if(a=="oc"||a=="ok"){const s=S.w,it=s.l[s.n];const u=nzz(s.pk.map(j=>it.c[j
 else if(a=="on"){S.w.n++;S.w.pk=[];S.w.res=null;scrollTo(0,0)}
 render()}
 document.addEventListener("keydown",e=>{if(e.key=="Enter"&&e.target.id=="ti"){e.preventDefault();gAct("ts")}});
-document.addEventListener("input",e=>{if(e.target.id=="ws"&&S.w)S.w.txt=e.target.value;if(e.target.id=="spnote"&&S.sp)S.sp.note=e.target.value;if(e.target.id=="sf"){S.f=e.target.value;$("lr").innerHTML=listR()}});
+document.addEventListener("input",e=>{if(e.target.id=="ws"&&S.w){S.w.txt=e.target.value;const wc=$("wcnt");if(wc)wc.textContent=hzOf(S.w.txt).length+" chữ Hán"}if(e.target.id=="spnote"&&S.sp)S.sp.note=e.target.value;if(e.target.id=="sf"){S.f=e.target.value;$("lr").innerHTML=listR()}});
 document.addEventListener("click",e=>{
-const t=e.target.closest("[data-tab]");if(t){clearInterval(T);spCleanup();S.g=null;S.w=null;S.q=null;S.sp=null;S.tab=t.dataset.tab;if(S.tab=="card")mk();render();scrollTo(0,0);return}
+const t=e.target.closest("[data-tab]");if(t){clearInterval(T);spCleanup();wrStopTimer();S.g=null;S.w=null;S.q=null;S.sp=null;S.tab=t.dataset.tab;if(S.tab=="card")mk();render();scrollTo(0,0);return}
 const b=e.target.closest("[data-a]");if(b)act(b.dataset.a,b.dataset.v,b)});
 $("gear").addEventListener("click",()=>{setV();$("dlg").showModal()});
 $("dlg").addEventListener("click",e=>{if(e.target.id=="dlg")$("dlg").close()});
