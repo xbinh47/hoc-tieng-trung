@@ -143,13 +143,7 @@ h2{font-size:22px;margin:4px 0 4px;font-weight:700}
 .miss li:first-child{border-top:0}
 .miss .zh{font-size:20px;font-weight:500}
 
-/* Sắp xếp câu */
-.ans{min-height:64px;display:flex;flex-wrap:wrap;align-content:flex-start;gap:6px;padding:10px;border:2px dashed var(--ln);border-radius:var(--r2);margin-bottom:14px;background:var(--sf)}
-.ans.ok{border-color:var(--jade);background:var(--okt)}.ans.bad{border-color:var(--bad);background:var(--badt)}
-.ans:empty::before{content:"Chạm vào các mảnh bên dưới theo đúng thứ tự";color:var(--mu);font-size:14px;align-self:center;margin:auto}
-.pool{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
-.tk{padding:8px 14px;border:1.5px solid var(--ln);border-bottom-width:3px;border-radius:var(--r1);background:var(--sf);font-size:22px}
-.tk.used{visibility:hidden}
+/* Viết câu */
 textarea.inp{width:100%;min-height:110px;padding:12px 14px;border:1.5px solid var(--ln);border-radius:var(--r2);background:var(--sf);font-size:20px;resize:vertical}
 .inp{width:100%;height:52px;padding:0 14px;border:1.5px solid var(--ln);border-radius:var(--r2);background:var(--sf);font-size:18px}
 .bigspk{display:grid;place-items:center;margin:4px auto 6px;width:96px;height:96px;border-radius:50%;border:2px solid var(--grid);background:var(--sf);color:var(--grid)}
@@ -355,43 +349,6 @@ const TF=[
 ["爸爸每天早上都去公园跑步，已经坚持了十年了，所以身体很健康。","爸爸很少锻炼。",0,"Bố sáng nào cũng chạy bộ ở công viên, đã kiên trì mười năm nên rất khỏe."],
 ["我的手机被弟弟拿走了，你能不能把你的手机借我用一下？","他想借手机。",1,"Điện thoại tôi bị em trai lấy rồi, bạn cho tôi mượn điện thoại một lát được không?"],
 ["外面刮大风，你出去的时候把大衣穿上吧，别感冒了。","今天天气很好。",0,"Bên ngoài gió to, lúc ra ngoài mặc áo khoác vào, kẻo bị cảm."]];
-
-/* Sắp xếp câu (书写 phần 1): "các mảnh / ... | đáp án | dịch | đáp án khác" */
-const ORD=`把/我/做完了/作业|我把作业做完了。|Tôi làm xong bài tập rồi.
-被/拿走了/我的手机/弟弟|我的手机被弟弟拿走了。|Điện thoại của tôi bị em trai lấy mất.
-比/热多了/今天/昨天|今天比昨天热多了。|Hôm nay nóng hơn hôm qua nhiều.
-越来越/天气/冷了|天气越来越冷了。|Trời càng ngày càng lạnh.
-说得/她/很流利/汉语|她汉语说得很流利。|Cô ấy nói tiếng Trung rất lưu loát.|汉语她说得很流利。
-去过/我/两次/上海|我去过两次上海。|Tôi đã đến Thượng Hải hai lần.|我去过上海两次。
-一边/他/吃饭/一边看手机|他一边吃饭一边看手机。|Anh ấy vừa ăn cơm vừa xem điện thoại.
-一到家/就/我/洗澡|我一到家就洗澡。|Tôi vừa về đến nhà là đi tắm.
-是/我/昨天/到的|我是昨天到的。|Tôi đến hôm qua.
-离/很近/学校/我家|我家离学校很近。|Nhà tôi rất gần trường.
-一点儿/这个菜/也不辣|这个菜一点儿也不辣。|Món này không cay chút nào.
-连/他/都忘了吃/饭|他连饭都忘了吃。|Anh ấy đến cơm cũng quên ăn.
-没有/这里/安静/那里|这里没有那里安静。|Ở đây không yên tĩnh bằng ở kia.|那里没有这里安静。
-跟/他/一样高/我|他跟我一样高。|Anh ấy cao bằng tôi.|我跟他一样高。
-快要/火车/开了|火车快要开了。|Tàu sắp chạy rồi.
-门口/站着/一个人|门口站着一个人。|Ở cửa có một người đang đứng.
-看得/你/清楚吗/黑板上的字|黑板上的字你看得清楚吗？|Chữ trên bảng bạn có nhìn rõ không?|你黑板上的字看得清楚吗？
-学了/我/两年/汉语|我学了两年汉语。|Tôi đã học tiếng Trung hai năm.
-请/关上/把门|请把门关上。|Làm ơn đóng cửa lại.
-除了他/都/大家/来了|除了他，大家都来了。|Ngoài anh ấy ra, mọi người đều đến.
-什么/都/我/不想吃|我什么都不想吃。|Tôi không muốn ăn gì cả.
-先/我们/吃饭/再去看电影|我们先吃饭再去看电影。|Chúng ta ăn cơm trước rồi đi xem phim.
-只要/努力/就能/成功|只要努力就能成功。|Chỉ cần cố gắng là sẽ thành công.
-已经/他/回家了/下班|他已经下班回家了。|Anh ấy đã tan làm về nhà rồi.
-被/吃完了/蛋糕/小狗|蛋糕被小狗吃完了。|Bánh kem bị chó con ăn hết rồi.
-正在/我们/开会|我们正在开会。|Chúng tôi đang họp.
-打扫得/房间/很干净|房间打扫得很干净。|Căn phòng được dọn rất sạch.
-帮/能/我/一个忙吗/你|你能帮我一个忙吗？|Bạn giúp tôi một việc được không?
-对/很感兴趣/中国文化/他|他对中国文化很感兴趣。|Anh ấy rất hứng thú với văn hóa Trung Quốc.
-应该/你/早点儿/休息|你应该早点儿休息。|Bạn nên nghỉ ngơi sớm một chút.
-把/放在/他/书/桌子上了|他把书放在桌子上了。|Anh ấy để sách lên bàn rồi.
-有点儿/今天/冷|今天有点儿冷。|Hôm nay hơi lạnh.
-不但/而且/他/聪明/很努力|他不但聪明而且很努力。|Anh ấy không những thông minh mà còn rất chăm chỉ.
-终于/我们/到了/机场|我们终于到了机场。|Cuối cùng chúng tôi cũng đến sân bay.
-给/我/打了/他/一个电话|他给我打了一个电话。|Anh ấy gọi cho tôi một cuộc điện thoại.|我给他打了一个电话。`.split("\n").map(l=>{const[c,a,v,a2]=l.split("|");return{c:c.split("/"),a,v,alt:a2?[a2]:[]}});
 
 /* ===== Đề Đặt câu HSK 3.0 (用词造句: 10 đề × 5 câu) ===== */
 const WR3_TITLES=[
@@ -660,7 +617,7 @@ S.q={m,k:S.qk,list,n:0,sc:0,a:null,miss:[]}}
 function menuV(){return `<h2>Luyện tập</h2><p class="lead">Các dạng bài theo đề thi HSK. Câu sai sẽ được đưa lại vào danh sách từ chưa nhớ.</p>
 <p class="grp">Từ vựng</p><div class="menu">${N.size?row("qs","v","复",`Ôn ${N.size} từ chưa nhớ`,"Chọn nghĩa đúng, chỉ với các từ bạn chưa nhớ.",'data-k="miss"'):""}${row("qs","v","义","Chọn nghĩa đúng","Nhìn chữ Hán, chọn nghĩa tiếng Việt.")}${row("qs","l","听","Nghe chọn từ","Nghe phát âm, chọn chữ Hán.")}${row("qs","py","音","Nhìn pinyin chọn chữ","Dạng 书写 phần 2: điền chữ Hán theo pinyin.")}</div>
 <p class="grp">Ngữ pháp và đọc hiểu</p><div class="menu">${row("qs","g","法","Chọn từ đúng ngữ pháp","Điền từ còn thiếu vào câu.")}${row("qs","f","填","Chọn từ điền chỗ trống","Dạng 选词填空: 6 từ cho sẵn, 5 câu.")}${row("qs","tf","判","Đọc và phán đoán đúng sai","Dạng 判断: đọc đoạn văn, xét câu ★.")}</div>
-<p class="grp">Viết (HSK 3.0)</p><div class="menu">${row("ws","e","写","Bộ 10 đề Đặt câu HSK 3.0","50 câu (10 đề × 5 câu) phủ đủ ngữ pháp HSK 3.0, chấm cấu trúc & giải thích.")}${row("ws","s","造","Đặt câu ngẫu nhiên (1000 từ)","Luyện đặt câu tự do với từng từ bất kỳ trong kho 1000 từ.")}${row("ws","o","排","Sắp xếp từ thành câu","35 câu luyện trật tự câu (dạng 书写 HSK 2.0 / bổ trợ).")}</div>
+<p class="grp">Viết (HSK 3.0)</p><div class="menu">${row("ws","e","写","Bộ 10 đề Đặt câu HSK 3.0","50 câu (10 đề × 5 câu) phủ đủ ngữ pháp HSK 3.0, chấm cấu trúc & giải thích.")}${row("ws","s","造","Đặt câu ngẫu nhiên (1000 từ)","Luyện đặt câu tự do với từng từ bất kỳ trong kho 1000 từ.")}</div>
 <p class="grp">Nói (HSK 3.0 Speaking / HSKK)</p><div class="menu">${row("sps","p1","说","Phần 1: Nghe và lặp lại","24 câu (3 bộ × 8 câu), bấm giờ 10 giây & ghi âm.")}${row("sps","p2","图","Phần 2: Mô tả ảnh (看图说话)","10 tình huống ảnh A–J, bấm giờ 15 giây & câu mẫu.")}${row("sps","p3","答","Phần 3: Trả lời câu hỏi","20 chủ đề + 10 bài mẫu, 3 phút chuẩn bị & 1,5 phút nói.")}${row("sps","guide","纲","Cấu trúc thi, mẫu câu & lịch 14 ngày","Thời gian thi, kho nối ý, lịch luyện và bảng tự chấm.")}</div>`}
 function quizV(){if(S.sp)return spV();if(S.w)return wrV();const q=S.q;
 if(!q)return menuV();
@@ -795,7 +752,6 @@ if(a=="sprub0"){SPP.rub={};svSP();return true}
 return false}
 
 /* ===== Viết câu ===== */
-const nzz=s=>s.replace(/[，。？！,.?!\s]/g,"");
 const hzOf=s=>(String(s||"").match(/[\u4e00-\u9fff]/g)||[]).join("");
 let WT=null;
 function wrStopTimer(){clearInterval(WT);WT=null}
@@ -838,20 +794,13 @@ else if((it.rule=="pair"||it.rule=="after"||it.rule=="yibian"||it.rule=="yijiu"|
 return{ok:reqOk&&betweenOk&&lenOk&&trapOk,empty:false,checks,warns,hzCount:hz.length}}
 
 function startW(m,setNo){wrStopTimer();
-if(m=="o"){const l=sh(ORD).slice(0,10).map(x=>({...x,c:sh(x.c)}));S.w={m,l,n:0,sc:0,pk:[],res:null}}
-else if(m=="e"){if(!setNo){S.w={m:"e",set:null};return}
+if(m=="e"){if(!setNo){S.w={m:"e",set:null};return}
 let l,set=setNo=="rand"?0:+setNo;
 if(set==0){l=sh([[1,2],[3,4],[5,6],[7,8],[9,10]].map(([a,b])=>sh(WR3.filter(x=>x.set==a||x.set==b))[0]))}
 else l=WR3.filter(x=>x.set==set);
 S.w={m:"e",set,l,n:0,sc:0,txt:"",chk:null,hist:[],tl:600,run:false}}
 else{const p=lvPool().filter(w=>w.e&&[...w.h].length>1);S.w={m,w:sh(p.length?p:W)[0],show:false,txt:""}}}
 function wrV(){const s=S.w;
-if(s.m=="o"){if(s.n>=s.l.length)return `<div class="score"><div class="n">${s.sc}<small>/${s.l.length}</small></div><p class="mu">câu đúng</p></div><div class="btns"><button class="btn" data-a="wx">Về danh sách</button><button class="btn p" data-a="ws" data-v="o">Làm lượt mới</button></div>`;
-const it=s.l[s.n],done=s.res!=null;
-return qhead(s.n,s.l.length,"wx")+`<p class="lead">Sắp xếp các mảnh thành câu đúng. Chạm mảnh trong khung để bỏ ra.</p>
-<div class="ans ${done?(s.res?"ok":"bad"):""}">${s.pk.map(j=>`<button class="tk zh" data-a="ou" data-v="${j}" ${done?"disabled":""}>${it.c[j]}</button>`).join("")}</div>
-${done?`<div class="fb ${s.res?"good":"wrong"}"><div class="h">${s.res?"Chính xác":"Chưa đúng"}${spk(it.a)}</div><p class="zh">${it.a}</p><p class="mu">${it.v}</p></div><div class="next"><button class="btn p" data-a="on">${s.n+1>=s.l.length?"Xem kết quả":"Tiếp tục"}</button></div>`
-:`<div class="pool">${it.c.map((x,j)=>`<button class="tk zh ${s.pk.includes(j)?"used":""}" data-a="oa" data-v="${j}">${x}</button>`).join("")}</div><div class="btns" style="margin-top:20px"><button class="btn" data-a="${s.pk.length?"or":"ok"}">${s.pk.length?"Làm lại":"Bỏ qua"}</button><button class="btn p" data-a="oc" ${s.pk.length==it.c.length?"":"disabled"}>Kiểm tra</button></div>`}`}
 if(s.m=="e"){
 if(s.set==null)return `<div class="qhead"><button class="x" data-a="wx" aria-label="Thoát">${IC.x}</button><span style="flex:1;font-weight:700;color:var(--ink)">Bộ 10 đề Đặt câu HSK 3.0</span></div>
 <p class="lead">Mỗi đề gồm 5 câu cho sẵn từ khóa / cấu trúc trọng tâm HSK 3.0 (用词造句). Hệ thống chấm từ khóa, bẫy ngữ pháp và đối chiếu câu mẫu chuẩn.</p>
@@ -965,11 +914,6 @@ else if(a=="wskip"){if(S.w&&S.w.m=="e")S.w.chk={ok:false,skipped:true,checks:[],
 else if(a=="wretry"){if(S.w&&S.w.m=="e")S.w.chk=null}
 else if(a=="wnext"){if(S.w&&S.w.m=="e"){const s=S.w,it=s.l[s.n],ok=!!(s.chk&&s.chk.ok);if(ok)s.sc++;s.hist.push({it,txt:s.txt.trim(),ok,skipped:!!(s.chk&&s.chk.skipped)});s.n++;s.txt="";s.chk=null;if(s.n>=s.l.length){wrStopTimer();s.run=false;if(s.set>0){const prev=WRP[s.set]||0;if(s.sc>=prev){WRP[s.set]=s.sc;svWR()}}}scrollTo(0,0)}}
 else if(a=="wsh")S.w.show=true;
-else if(a=="oa"){const s=S.w;if(!s.pk.includes(+v))s.pk.push(+v)}
-else if(a=="ou"){const s=S.w;s.pk=s.pk.filter(j=>j!=+v)}
-else if(a=="or")S.w.pk=[];
-else if(a=="oc"||a=="ok"){const s=S.w,it=s.l[s.n];const u=nzz(s.pk.map(j=>it.c[j]).join(""));s.res=a=="oc"&&[it.a,...it.alt].some(x=>nzz(x)==u);if(s.res)s.sc++}
-else if(a=="on"){S.w.n++;S.w.pk=[];S.w.res=null;scrollTo(0,0)}
 render()}
 document.addEventListener("keydown",e=>{if(e.key=="Enter"&&e.target.id=="ti"){e.preventDefault();gAct("ts")}});
 document.addEventListener("input",e=>{if(e.target.id=="ws"&&S.w){S.w.txt=e.target.value;const wc=$("wcnt");if(wc)wc.textContent=hzOf(S.w.txt).length+" chữ Hán"}if(e.target.id=="spnote"&&S.sp)S.sp.note=e.target.value;if(e.target.id=="sf"){S.f=e.target.value;$("lr").innerHTML=listR()}});
